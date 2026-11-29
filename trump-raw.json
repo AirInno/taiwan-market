@@ -1,5 +1,264 @@
 [
   {
+    "date": "20261129",
+    "fetchTime": "2026-11-29 09:26",
+    "count": 28,
+    "articles": [
+      {
+        "title": "Trump and Xi agreed to keep humans in charge of military AI - Yahoo",
+        "desc": "Trump and Xi agreed to keep humans in charge of military AI&nbsp;&nbsp;Yahoo",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOY3BuOTBNd0FzQ3lMMGFxcG5CdEgxRkhEZXNrajRoVGRua1JVY096ODhPeVlPSkhXdjFnekJJZFpwbEoyS1o5OFk2UVpobHhaRURaVEZTRmtHRTZPeWR3Mmt2RjZaQVQteDdjMW1CSzkzS2o0b2VyOGdwSDRyd0NLeVdOMDBUR1h0RXNuWjVhaEs?oc=5",
+        "pubTime": "2026-11-29 06:05",
+        "source": "news.google.com",
+        "titleZh": "川普與習近平同意由人類主導軍事人工智慧的發展 - Yahoo",
+        "descZh": "川普與習近平同意讓人類繼續主導軍事人工智慧　雅虎"
+      },
+      {
+        "title": "Trump to break ground on massive Arizona chip plant expansion projected to generate 21,000 jobs - New York Post",
+        "desc": "Trump to break ground on massive Arizona chip plant expansion projected to generate 21,000 jobs&nbsp;&nbsp;New York Post",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdXVEZzUzN1pHdG82YnhFZnlQUDVXUGtUcHRiU3JjUTRkcngyT19qNnh6QURWZGhHNXVWcFU0NnlKNGt6dUlqSzBJbmozVVYxMnhaMUVZdU5OaEdfNzAweGpuOHl2eUJUc0xsR2FGVkl0clI0eUVuTjJibVpDanVpenJqalhhWURDU3lWM2hsajcwNXEzODNQYUx1M3pQVjhSQWVXbkxWbXE3endpWFBqRlhhQ09FSE5mZ1oxYURJbXJtejdfWXhKdkQxbG1VdG8?oc=5",
+        "pubTime": "2026-11-29 03:57",
+        "source": "news.google.com",
+        "titleZh": "川普將為亞利桑那州大型晶片廠擴建計畫動工，預計將創造 21,000 個工作機會——《紐約郵報》",
+        "descZh": "川普將為亞利桑那州大型晶片廠擴建計畫動工，預計將創造 21,000 個工作機會&nbsp;&nbsp;《紐約郵報》"
+      },
+      {
+        "title": "Tech titans are turning away from Trump despite his Nvidia intervention - ABC News & Headlines – Australian Broadcasting Corporation",
+        "desc": "Tech titans are turning away from Trump despite his Nvidia intervention&nbsp;&nbsp;ABC News & Headlines – Australian Broadcasting Corporation",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdHQ5R003azdsZFdkLXo5dUVFR2tfMXM2TWdyMmFSNWZGTGg3QW40U21EbzY0d21xODBWUXk4NE9RM0pmMlZjMXl0QW1LUEVvYXJDMGhXOEwwQXlIUXdLY3ZxUzVFajRWSTN6aFZOZHY5UE1OV3FDbnAwdVowTjlqdGxFSFcyQjhlWVhfUFNadTVRV2ZGOEtIVzBzNHFwWnM?oc=5",
+        "pubTime": "2026-11-29 02:51",
+        "source": "news.google.com",
+        "titleZh": "儘管川普介入英偉達一事，科技巨頭們仍紛紛與他劃清界線——ABC新聞與頭條——澳洲廣播公司",
+        "descZh": "儘管川普介入英偉達一事，科技巨頭們仍紛紛與他劃清界線&nbsp;&nbsp;ABC 新聞與頭條 – 澳洲廣播公司"
+      },
+      {
+        "title": "Trump to Break Ground on TSMC Phoenix Expansion - Wisevoter",
+        "desc": "Trump to Break Ground on TSMC Phoenix Expansion&nbsp;&nbsp;Wisevoter",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQV2JsVFk5bWFzSDlQNXlEV1I1bUJDQkl2ZENDd0dvdXlTdXAwQ1JjSFpGWkRlaUl0VVpkRU1MVU5hRy1EVm80czhSeVVJNnZLQUtROHhjLU9ILW96M0k5ZkFWOU11ZmU2N2JOMElHdjBaU0l2UU0xQVpJLWxMUTluZTI0QW1JTnc0YTZkYjVzRXk4VWh5dU03c2xXWQ?oc=5",
+        "pubTime": "2026-11-29 00:54",
+        "source": "news.google.com",
+        "titleZh": "川普將為台積電鳳凰城擴建計畫舉行動土儀式 - Wisevoter",
+        "descZh": "川普將為台積電鳳凰城擴建計畫主持動土儀式&nbsp;&nbsp;Wisevoter"
+      },
+      {
+        "title": "Taiwan’s Fate: Off the Agenda but on the Table - Fair Observer",
+        "desc": "Taiwan’s Fate: Off the Agenda but on the Table&nbsp;&nbsp;Fair Observer",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMThRdlV0dVRsOEpoNHRzQW1qSHlLdUZFUmJWUmZhU3VhNm5pc05nVDBMbVZPbnYxZlh1RmozTFB0a19RYmRhR0RHVEpCd0hnVXQ3d0Y0QThGM0h4c2JLNzI2M01XRG04cS1UbHpsVGQyMkZ0SV9CZ1EycUs3el90UkJlS05KU2NLWnlvUGhSemlUb25VR2ZrZFVjMkdWM2M?oc=5",
+        "pubTime": "2026-11-28 22:53",
+        "source": "news.google.com",
+        "titleZh": "台灣的命運：雖未列入議程，卻仍是討論焦點 —— 《Fair Observer》",
+        "descZh": "台灣的命運：雖未列入議程，卻仍是討論焦點&nbsp;&nbsp;《Fair Observer》"
+      },
+      {
+        "title": "Trump Advances Tariff Agenda as Democratic Congressional Takeover Sets Stage for Economic Policy Battle - Grants Pass Tribune",
+        "desc": "Trump Advances Tariff Agenda as Democratic Congressional Takeover Sets Stage for Economic Policy Battle&nbsp;&nbsp;Grants Pass Tribune",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQkJKc3NvQnp0SjVYbHZGRUF4dmFZZWZwUFRBRTFoMmhPclJRZWFUS054QTE4b01vckRqT045SDdiTjczTll1QzIyRk5xQ28wOHNsNUxLMFRQNUQwQ2FIVHV6ZjYycHRGWXhkTm9TVjlfV2tDcnd5MXk1Tm1KNzMwdGJpYldqS2pfcVJrZ0hKVTZCN3dxYmZ3NzlZQ0xBYlROYjRkS0VvQk9YRDBiZFRJZ3ZSUFo5dGR0YUhQaFRNc1JXeWhMWGZvWHgyTlNMMno0NDZGTA?oc=5",
+        "pubTime": "2026-11-28 22:14",
+        "source": "news.google.com",
+        "titleZh": "民主黨掌控國會為經濟政策之爭鋪路，川普推動關稅議程 —— 《格蘭茨帕斯論壇報》",
+        "descZh": "民主黨掌控國會為經濟政策之爭鋪路，川普推動關稅議程&nbsp;&nbsp;《格蘭茨帕斯論壇報》"
+      },
+      {
+        "title": "How Trump’s Nvidia fiasco could change the 2028 race - The Times",
+        "desc": "How Trump’s Nvidia fiasco could change the 2028 race&nbsp;&nbsp;The Times",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUHphY0d5djEwa2psR3RWeUtzSU54Y1c5RlRNV2JSV2J6M3F2bEZZS2VOMC13d2wyaUN6SmVxWG1na1czQS1nZHB1RVhFREE1OGtpODJKVFhrNUM4OVhpMVp3amxCZDM0UWNVU1c1dDVDUXR3enNVNVRNU0dPVnl4d3hpNFc2YURBVzFGdg?oc=5",
+        "pubTime": "2026-11-28 22:00",
+        "source": "news.google.com",
+        "titleZh": "川普的「Nvidia 醜聞」將如何改變 2028 年大選格局——《泰晤士報》",
+        "descZh": "川普的「Nvidia 醜聞」可能如何改變 2028 年大選局勢&nbsp;&nbsp;《泰晤士報》"
+      },
+      {
+        "title": "‘Trump is not a clear thinker’: US economist Dean Baker says new tariffs will backfire | Interview - Firstpost",
+        "desc": "‘Trump is not a clear thinker’: US economist Dean Baker says new tariffs will backfire | Interview&nbsp;&nbsp;Firstpost",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPenpaRE1jNkVCSmM4MGVPQjdQMWxoRk9zaC14a0MzMW9JV2FYd0pTSEVZZm1wbHJ1UkVNRDdpYURCUzNLUC1QeGFyU3JxckQ2eVhrUU1MdXlvaXY5b3JjZk1XWUJWYUtmSjNiMXlsclJqMkFRODBXQ215TktnakNMVDdxN3V5c2R0UTd5cnVxMU0zNkRMQlpqNzlBTUkyRk9HVDFhOE1kM3B2UHBqMEdXa3ppNXhRZUVpRl9Sa0Q3OC1hUmRKdTZQYXc3enFGOXBpZjRBa0NB0gHbAUFVX3lxTFBJZ3gtWW9KZ3U4T2xUd3U3RDhsOEpMR1U1THg3aWE1TlVSMmZCZzF0ZWVrNWdEVDJBUFU2RzRKRWZxOE1fc1FTdGc3VU9FWmZhRDB0M1k0MHRuLXhTSFYxQ3lSNjEycFA1eS0zUzBselZGY1M5RkJqRnVoaGhJaWVpeXBkLVVTeGJiOUVjTm96NmdNWnB0eDFfaXAzZW9iclBvelcxeGxiWHJGVG9wREZZRjkwcDFXVkxNZExHSVNGaEJ1NkdjZ3ZHVnBMXzI5YlpRdGM3MGhlckJRSQ?oc=5",
+        "pubTime": "2026-11-28 17:58",
+        "source": "news.google.com",
+        "titleZh": "「川普思維並不清晰」：美國經濟學家迪恩·貝克表示新關稅將適得其反 | 專訪 - Firstpost",
+        "descZh": "「川普思維並不清晰」：美國經濟學家迪恩·貝克表示，新關稅將適得其反 | 專訪&nbsp;&nbsp;Firstpost"
+      },
+      {
+        "title": "Trump says he talked Nvidia’s board into reinstating Jensen Huang. It’s not the first company he’s stepped into - Fortune",
+        "desc": "Trump says he talked Nvidia’s board into reinstating Jensen Huang. It’s not the first company he’s stepped into&nbsp;&nbsp;FortuneThe Nvidia Scandal Has Been Brewing for Years. Here’s a Timeline&nbsp;",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFByYmdLMURnTXFsSTdqaUtDN3pkcVpNckk1ZjBTTlcybnlYdkNxWm44d1c2cUp3MmNhdkRiQjk5ZXB3WjlYa2tRUU9kMlpJQ3U4VWtpdVhpdUdudkx5Uml6VXNxUTFNTW53bkJoZUtTRURMZ3Q2N2MzcnNB?oc=5",
+        "pubTime": "2026-11-28 16:32",
+        "source": "news.google.com",
+        "titleZh": "川普表示，他說服了英偉達董事會讓黃仁勳復職。這並非他首次介入公司事務——《財星》",
+        "descZh": "川普表示，他說服了英偉達董事會讓黃仁勳復職。這並非他首度介入公司事務&nbsp;&nbsp;《財星》雜誌：英偉達醜聞醞釀多年。以下是事件時間軸&nbsp;"
+      },
+      {
+        "title": "Trump’s tariffs have become America’s new normal - Al Jazeera",
+        "desc": "Trump’s tariffs have become America’s new normal&nbsp;&nbsp;Al Jazeera",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVkRXTlVRWkRPclk0V1VrRkJ5eVIwUlh3YzdSVVQxb3FaLW9seFBGZEVGTVY4TzZMTFl4QU0zOURPSGdEQTBXdnUxaVNnOWdUNm03dk9CdTA5SUIxaGd1Q3BkS0t0d1ptdVlDeWV6WUtsdTZ2X0p6VUVBa1EtQ0NTVmU4RnpsVUg4UWZVTkk3TGVuN25ZWXdV0gGcAUFVX3lxTE1CbzQ4NGhaaDhwODNKdjZmT2JVaTRmTTVpQUZjVTBaYTNaVGJIbWdZVE04LUVQUkxwWlduN1VJc3dkNzRfcUIzU29FSmd4N084N1B5OUNrMzNkZlJ6LTYzMnlnRDVpRmN6S2ttdFpGRVp0Wm5OOU9sYkw2Mmpkc2dyeUpLSVhpLVpNMEc5WFJZOUc1bnhnUWZhNkJRaA?oc=5",
+        "pubTime": "2026-11-28 14:58",
+        "source": "news.google.com",
+        "titleZh": "川普的關稅已成為美國的新常態——半島電視台",
+        "descZh": "川普的關稅已成為美國的新常態&nbsp;&nbsp;半島電視台"
+      },
+      {
+        "title": "Trump’s Embrace of Xi and Huang Stuns China Critics in Washington - The New York Times",
+        "desc": "Trump’s Embrace of Xi and Huang Stuns China Critics in Washington&nbsp;&nbsp;The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSmYxX1NoYkZUb0wzQjNfMXdKUWo4Sy1wZ2w5TjVIOXl0YUJ0OEx2dnFvb3JRclVmaFE4Tk9iRW9UY2tWLTdsemNPUkZTdjV5bWRCcGJldmV2VlVGdWJSNHQwUVp2MUo3QWxuR0RuU3Nob1NaV0Q5VGp2SURJWTExRlhCZHk?oc=5",
+        "pubTime": "2026-11-28 13:01",
+        "source": "news.google.com",
+        "titleZh": "川普對習近平與黃某的擁抱令華盛頓的中國批評者大感震驚——《紐約時報》",
+        "descZh": "川普對習近平和黃某的擁抱令華盛頓的中國批評者大感震驚&nbsp;&nbsp;《紐約時報》"
+      },
+      {
+        "title": "Trump's Tariff Agenda Faces Republican Dissent As Democrats Prepare To Challenge Trade Policies In Congress - The Daily Jagran",
+        "desc": "Trump's Tariff Agenda Faces Republican Dissent As Democrats Prepare To Challenge Trade Policies In Congress&nbsp;&nbsp;The Daily Jagran",
+        "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOUkljQk8wWVFiWUNkb0FfMFZjTXBUU09sM3JBcUszak8wY2V5MVRoTjRiTXJ6eWJmck52MVBXV2U3LWREcTVSeTJIZFpCTS1aLWJ1akJ3MEpSTEY1TlI3cWU3UXcxVkhaX1NfRFlnd2s3Nnc4ZF91bHFGYkFiVUtrWHNmdnQ5c2ZnUnltaU50MUVycUlrWTZIUUE0X0xQbVQ5VnlKR2F3OFZKZ1pndFlkcEx4bXZBQ2dHT3BnME5LUllyV0VIbEVjbTE1ZG81NFI1ZUhJY2FQdE9uN19HNGI3Z3pmR1lnQ3gzN09lREg4bF91ZnFMVWVqbERUcDctUDRLd3NPQ2Y2bW_SAY8CQVVfeXFMT2RSc2xUQ09pMFB1U3NnNkRCZXUxQ3dkS0RHZTlVd3RaTUgzU0dMNGhRUktVaTBJMmplaGxwQ0d2b055TXozeTQxVnFXNmFHc0ZEeTdiaVN0cVo0TFV3eUJWTlZHN1JSOHl3RGhrT3FZdkdmQ1hNa0RoS19QOFNUaEtudmhLa1BpX1NhQ01VY0Uyc1lidVlyT2ZQOVpmQXhCOHQwTXM3Y0c2TGZJaHdWMVQ2bk81YmlXalljYy1aby1TN3RFVDdSeC1JOTJwUzVuSXQ0Ri15TzQ2djhEWl9iWlZjS21KdGRFOS1sNkxwWFR2Y013aDRCN25HQko5MERTY05ab3FVNHpwdWlNVTJncw?oc=5",
+        "pubTime": "2026-11-28 10:06",
+        "source": "news.google.com",
+        "titleZh": "川普的關稅議程面臨共和黨內異議，民主黨則準備在國會對其貿易政策提出挑戰——《每日賈格蘭報》",
+        "descZh": "川普的關稅議程面臨共和黨內異議，而民主黨則準備在國會對貿易政策提出挑戰&nbsp;&nbsp;《每日賈格蘭報》"
+      },
+      {
+        "title": "Economist labels Trump ‘the biggest loser of any president’ as he shreds key trade policy - The Independent",
+        "desc": "Economist labels Trump ‘the biggest loser of any president’ as he shreds key trade policy&nbsp;&nbsp;The Independent",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOU1A2WEI5V01wUTVEel9FRTFkRG55MklaTHBZWTdvVHBsZG1EVjhiVUZaZFJBNVByWXRyeVA4TFQ5R0xJemlvQ25zZGEwSlQ4VVV1T2lFbHlVNHZFbFhEOFByZE5OX2MyeTl3VzU0d0RIUnRMOV9yQ1EzTVFOLWFfVWxsaVFVdjd6WVo5TF8xdnlBejRyaVhHMDZOdDFRcDEyWTFXbkdoSEdtNUM4ZUtfNXhmeU5YbGFrZEJXaVQtNA?oc=5",
+        "pubTime": "2026-11-28 05:16",
+        "source": "news.google.com",
+        "titleZh": "《經濟學人》稱川普為「歷任總統中最大的輸家」，因其廢除了關鍵貿易政策——《獨立報》",
+        "descZh": "《經濟學人》稱川普為「歷任總統中最大的輸家」，因其徹底推翻關鍵貿易政策&nbsp;&nbsp;《獨立報》"
+      },
+      {
+        "title": "Trump’s New Tariffs Hit Taiwan but Spare Its Chips. That’s Good News for TSMC and Apple - TIKR.com",
+        "desc": "Trump’s New Tariffs Hit Taiwan but Spare Its Chips. That’s Good News for TSMC and Apple&nbsp;&nbsp;TIKR.com",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSWtvMTFJSThJNDMzdlFBMEJVWXhDNEhvcXlPaXl4dDJtcHp5WlhjU050RHFQaWtsQTZCSEZQbThHUndDZTZ2Z1p2QXY1dHFTdV93QzF3RWxTZlFTem5Jbms4VVhuQkpKQmw1UEs1eW1HVklBQXBPMGtDaXNVbnJDa0dVa0p4Qk1UYnVyU2Q5Q1U5NTBwR1pnRWtaMlRVN0ExbHltS0xLdHB5SWtvSVE4?oc=5",
+        "pubTime": "2026-11-28 03:05",
+        "source": "news.google.com",
+        "titleZh": "川普的新關稅措施衝擊台灣，但半導體產業卻倖免於難。這對台積電和蘋果來說是個好消息 - TIKR.com",
+        "descZh": "川普的新關稅措施衝擊台灣，但未波及其晶片產業。這對台積電和蘋果來說是個好消息&nbsp;&nbsp;TIKR.com"
+      },
+      {
+        "title": "Democrats vow to restrain Trump’s foreign policy, but foresee limits - The Washington Post",
+        "desc": "Democrats vow to restrain Trump’s foreign policy, but foresee limits&nbsp;&nbsp;The Washington Post",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQS2pPOGI3eGpsamlSRzVfcUtiZWh2LUJqSWp1WVdyNmVfRzYwMWhKcXFaeUlQSEppUGNmOEMyOWJJRHQ3ZDY5Q0x4WnBnUHY2UWVCN0JwNHA5TVZPLXhSckhVQVh6cXhLcXJiSlZnQVc0VXRsWUVhTEw2dW5qdmd4Q3kyUHY1dlRCQjFZNHpySEtJZXJKRFZibEhxbnF5RmZJbTBCeW1KbXZqblhfTmQzN01fZ0NmdVZHMC1OWg?oc=5",
+        "pubTime": "2026-11-28 03:00",
+        "source": "news.google.com",
+        "titleZh": "民主黨人誓言遏制川普的外交政策，但預見會面臨限制——《華盛頓郵報》",
+        "descZh": "民主黨人誓言遏制川普的外交政策，但預見其存在局限&nbsp;&nbsp;《華盛頓郵報》"
+      },
+      {
+        "title": "Trump to visit groundbreaking for semiconductor manufacturer that supplies Nvidia - The Hill",
+        "desc": "Trump to visit groundbreaking for semiconductor manufacturer that supplies Nvidia&nbsp;&nbsp;The Hill",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWUdjZHEtamo1cF80S3dpX1JYaWdORUJDSXhaTzlfRWJNam1CZ3pXdGVtTGJNSGR1TzJBLU5NdVlXR05za21LYWw3WGF2Z2xFTDZBc0xnUWxlZlotRWl3MVdwdUdYWmFHa1JzUEpIcVgwZWswWkU3MzBmM3phOUFYXzN0b2_SAYoBQVVfeXFMTm53MkdRcUtTRHFSVUFocWo0U2JzanlSdjFQNk1qNExfVTdlOERCSm1HU3lLdkZtb0hYM3dRNGVKWlNnSDE4X19UUnJQVUptRzlYWFF2c3lqUHQzOWpsSk4wdWgxY2ZqLW9XdmIwT2FtNUxxaGJBakI1bDhMVU9CNzR6TU1nbl92YnFR?oc=5",
+        "pubTime": "2026-11-28 02:49",
+        "source": "news.google.com",
+        "titleZh": "川普將出席為英偉達供貨的半導體製造商動工典禮 - 《The Hill》",
+        "descZh": "川普將出席為英偉達供貨的半導體製造商動工典禮&nbsp;&nbsp;《The Hill》"
+      },
+      {
+        "title": "Republican Lawmakers Signal Openness To Reviewing Trump’s Tariff Policies - Arise News",
+        "desc": "Republican Lawmakers Signal Openness To Reviewing Trump’s Tariff Policies&nbsp;&nbsp;Arise News",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRmRmSThCeTN2MWNPVE9DZERXUzhjdl92RjJpWFRQSlhuTGs4dzZFdTRNUkJKZW5wY3hvdWVXTVFPVExWZWF2RTUxYmppUzY1c1hjTVlzaVBjQUROcUtBR2ZEZU8xTVU3THhVLWRxdk5ORnRjcEpDdEYxOWhNUVVNRXV4NHlnNDFZTjdvbS1kRjRwTnliMlVBdHRR?oc=5",
+        "pubTime": "2026-11-28 01:36",
+        "source": "news.google.com",
+        "titleZh": "共和黨議員表示願意檢討川普的關稅政策 - Arise News",
+        "descZh": "共和黨議員表示願意檢討川普的關稅政策&nbsp;&nbsp;Arise News"
+      },
+      {
+        "title": "Trump Is Heading to Arizona to Break Ground on TSMC’s Newest Chip Plant - 24/7 Wall St.",
+        "desc": "Trump Is Heading to Arizona to Break Ground on TSMC’s Newest Chip Plant&nbsp;&nbsp;24/7 Wall St.",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbXBCM01wNWZqejdvRVNVNWZwQW1fNWVTb2J2dGo5aFpJZ2lVWmtrNUVvNnZaRThlX3NlYkstSjF3T2JBSy1KRDFILWt2TFJ2cW1mMEpaV3hXVzNieURJODcwNHdtTV8weTlKZWp1c3VIalRIOVZfbHdqOEtNVW04Tl9vR3RFVWJKNEhHUXNwaUdZYXhjNUtQVjZ3WnZkdEFzSnpXQVlNc2RNNk9SRl9WVC1SN0Q?oc=5",
+        "pubTime": "2026-11-27 23:48",
+        "source": "news.google.com",
+        "titleZh": "川普將前往亞利桑那州，為台積電最新晶片廠主持動工典禮 - 24/7 Wall St.",
+        "descZh": "川普將前往亞利桑那州，為台積電最新晶片廠舉行動土儀式&nbsp;&nbsp;24/7 Wall St."
+      },
+      {
+        "title": "Trump Visits TSMC Factory in Arizona to Boost Semiconductor Localization - Daily Beirut",
+        "desc": "Trump Visits TSMC Factory in Arizona to Boost Semiconductor Localization&nbsp;&nbsp;Daily Beirut",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSXdWdmJNbDNiOWM3MEc0UEtna0VrQlZmVnY0R3ZZQnRDbm1sYWNoQU1FQk1xSXQyOU9zWjBpT0RwRmNoQTd1YV9PRHpmb3dHYWNZQkllcnI2YkxObm9hMHE5OWVjcGtxRHI2akdyV1JrS3lob2pHbnUwSmcyUU5faGFnM09nZTRIREpQa1ZmLUhQLWhSekNKRUZ3?oc=5",
+        "pubTime": "2026-11-27 23:06",
+        "source": "news.google.com",
+        "titleZh": "川普造訪亞利桑那州台積電工廠，推動半導體本土化 - 《每日貝魯特報》",
+        "descZh": "川普造訪亞利桑那州台積電工廠，以推動半導體本土化&nbsp;&nbsp;《貝魯特日報》"
+      },
+      {
+        "title": "Trump embraced Xi, then slapped new tariffs on China: What’s his game plan? - Al Jazeera",
+        "desc": "Trump embraced Xi, then slapped new tariffs on China: What’s his game plan?&nbsp;&nbsp;Al Jazeera",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMXRrMjFFcHlmR0hqa0dhQ3UzLTlXZi1BdEphd1VMYVQ2Um1rMlp1bzVtNmFGcWNqdEZlZ3o0bTRLMEJoa3E5MTZRRkdITmhxQlpOM19QbnNhZ2RUZ1F1ZGdNSWdBVDk3SDRJQTc0ZHV4Z2ljU1ZRTUFUdm4zRmZiYmZoamtuYWt0cFRCWElNLVY2T2V1clVlVWdMLXltWThmZGtQZWJ2OElxd3BvTS1sSzl2Xy1ma2Zm0gG-AUFVX3lxTE05bWo1cEplMVQtNjlEaERCcXJpRU1YN3NocHEzWF9nVXUyMG1CNXhZbVR6Y215N1BQaXZ1dzZVWkRsc0lEV3p3ajZTUVRCVDdtNGR0TFVlU3NCOGFQdmhrX1FwOFdNY3RHaHAtb3hoTlcyLUt1eHRyenNZcVJDY053MDV1REFOZ1k5dDM3X0FtNWpkZ0daR2Q3QWZ2V054b2xQVnBfYVFNSDJ5ZUlHREdMLXZsazBTZXJCZ0FNV2c?oc=5",
+        "pubTime": "2026-11-27 20:56",
+        "source": "news.google.com",
+        "titleZh": "川普先與習近平親密互動，隨後又對中國加徵新關稅：他的策略究竟是什麼？——半島電視台",
+        "descZh": "川普先與習近平親密互動，隨後又對中國加徵新關稅：他的策略究竟是什麼？&nbsp;&nbsp;半島電視台"
+      },
+      {
+        "title": "Trump Can’t Rescue the Stock Market. Here’s What Can. - WSJ",
+        "desc": "Trump Can’t Rescue the Stock Market. Here’s What Can.&nbsp;&nbsp;WSJ",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUkpRejhPeEh2RnhWZndBWFpzM0pBNVBpaVVpOVBMaGVPSW9oVlgzU3hNVVBqTnZWejQ3QlpYX3BheFh2M3RwanhvdmZESll0UDI4eHRYUEJIUUtYSDB3ZmxNdDNQSVJsZWgybW1VT0RSSWpUb1drY2ozY2E5VDh0OUxxME5oenctV0lpWE1xYk9kY21Zal9jVA?oc=5",
+        "pubTime": "2026-11-27 18:30",
+        "source": "news.google.com",
+        "titleZh": "川普無法拯救股市。以下是真正能拯救股市的方法。——《華爾街日報》",
+        "descZh": "川普無法拯救股市。以下是真正能拯救股市的方法。&nbsp;&nbsp;《華爾街日報》"
+      },
+      {
+        "title": "AI agenda drives Trump to Arizona - Northwest Arkansas Democrat-Gazette",
+        "desc": "AI agenda drives Trump to Arizona&nbsp;&nbsp;Northwest Arkansas Democrat-Gazette",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNX1htcWkxUXF4Z0tpMWo4UVpLSkhJcUJyMTBqRk5QS1NVMVpaRHg0bWNWd0JfTzNPMWVfd2FVZGZ1d24tSkpWa0N1TTl4bXNPN3V2LTNnUUg2R3VqblZmUUpDOHpYaE80QlRmeHRPcmFUUUZVQ2JmWUlsZ3FVd0ZBZlFoOA?oc=5",
+        "pubTime": "2026-11-27 16:59",
+        "source": "news.google.com",
+        "titleZh": "AI 議題促使川普造訪亞利桑那州——《西北阿肯色民主公報》",
+        "descZh": "人工智慧議題推動川普造訪亞利桑那州&nbsp;&nbsp;《西北阿肯色民主公報》"
+      },
+      {
+        "title": "Trump's latest tariffs signal legal reset, not major shift in trade agenda - The Business Standard",
+        "desc": "Trump's latest tariffs signal legal reset, not major shift in trade agenda&nbsp;&nbsp;The Business Standard",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcWR1czhkTFJHNTZkOFdYa1BJeWx6T1RHRmdPdmRiMHFfRVBxQk9Dc2RnSl9OemF2WnpIWEd4NzJsQjZYZ2x6Rm9pbmFqQzN1cVdQVjJuMHZpTDhYeTI5Rk9sNkdoUkJMaXFCNWZlWTFzc0RRR1NYaTVna3dkc3VSMXZINFRNV2ZBS2p5OGhsaHRJZjRZdE1VdjlucFpPUUhqQko5ZVVwMm1wbHNJdkllWk1qbHQ?oc=5",
+        "pubTime": "2026-11-27 12:44",
+        "source": "news.google.com",
+        "titleZh": "川普最新關稅措施預示法律層面的重置，而非貿易議程的重大轉變——《商業標準報》",
+        "descZh": "川普最新關稅措施預示法律層面的重置，而非貿易議程的重大轉變&nbsp;&nbsp;《商業標準報》"
+      },
+      {
+        "title": "Trump urges Putin to halt 'military aggression' across Europe - Daily Dispatch",
+        "desc": "Trump urges Putin to halt 'military aggression' across Europe&nbsp;&nbsp;Daily Dispatch",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNY3V5aGpzWl9Ha1hnWmNYZ09pYVBPVUNhWFdmRERFbm83akNnU2Y5ZUdqaFNGNmMyZlpvSmxoemZNWGlNa3hrcUtHc3FGQTJKZFRTWnpmdXVGRndsQTZuQlVJTUlUTzA3bXExaVBxOHQxUEZaYTROMkxNY01ZYVcxU19fMUdXQnp4OXFuXzNOa0cteG9HLTJTbnhTWVhFaXNTOElFeFZod0NLdkpWMzRr?oc=5",
+        "pubTime": "2026-11-27 12:00",
+        "source": "news.google.com",
+        "titleZh": "川普敦促普丁停止在歐洲各地的「軍事侵略」——《每日快訊》",
+        "descZh": "川普敦促普丁停止在歐洲各地的「軍事侵略」&nbsp;&nbsp;《每日快訊》"
+      },
+      {
+        "title": "Trump downplays Russia, China support for Iran during talks with US troops - Al Jazeera",
+        "desc": "Trump downplays Russia, China support for Iran during talks with US troops&nbsp;&nbsp;Al Jazeera",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPd256NGN4WEpKSTFrZzlVR21VZl81clNOdVdhUzkzQTktcHhIV1VzaUppUEdxUUZISXFlRmFMaEdCWGlMcmZDMVlfSVZjbTNnMGIyS3NJUlZGZEIxYldYcThUaERlU2xvN09fRE1ta2drMWtuSXRLdGhfdFZqZG9ob2daNmFDV295dENhUlNuR2M3ZDF6UnlMMWRCcXY4MTdkQ2NnSExkUHBLSEV5bWhsd2xZOW8xZ9IBuwFBVV95cUxPa25QTFBRVHdYUE5CQS1aZDlNa3VKUlVYd2FQQTJ1SDhlbXV2LVhJM2xFQkxhN1doYnBUNDJ5V1NYMWNqOFRQV1hMSlVjNjZhVlpvdW1EY2prYkVsVmV1QkFqWHdEZVEtTDdNUDRqRXZyWlZJeVZvMjZDUFNyT1J5ZkZPbTlfNTJmeG5rY28yZDFwMTBDcUVRODF6Z2UwWFZTWFloa2NXUm5vOHFfSWJjODY4VEI5V3dFRzg4?oc=5",
+        "pubTime": "2026-11-27 11:52",
+        "source": "news.google.com",
+        "titleZh": "川普在與美軍官兵會談時淡化俄羅斯與中國對伊朗的支持 —— 半島電視台",
+        "descZh": "川普在與美軍官兵會談時淡化俄羅斯與中國對伊朗的支持　&nbsp;&nbsp;半島電視台"
+      },
+      {
+        "title": "Trump will visit the new expansion of the TSMC semiconductor plant in Arizona that manufactures chips for Nvidia - voz.us",
+        "desc": "Trump will visit the new expansion of the TSMC semiconductor plant in Arizona that manufactures chips for Nvidia&nbsp;&nbsp;voz.us",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQY3JpcU54LUE0c0xXMmtoZWJVb0U2clRPaE8yVnhydWd1cFpnVlo0NmRGeUJ5QXR1TTNGOXBzU2ZHak4xQ3BDdDVDMzJUSTJXT2dkUXNSMWd4dnlUTEFvVkJwdXFwRllyd0t3UDFHVFpiY0lfdTYxeXoxZ1BfZ3U5VlNuOVh2RFRPUDVlbFN1bm1TQ0tyeFo0SVlGMk1YQ1JGSlRZb2xJX3RPdU5SUzgtdnFZWW5sXzJEa2xYNktkWmJ6eTVIQnlOcDdIekNoQ0ZLYnJj?oc=5",
+        "pubTime": "2026-11-27 11:19",
+        "source": "news.google.com",
+        "titleZh": "川普將參觀台積電位於亞利桑那州、專門為英偉達生產晶片的新擴建半導體廠區 — voz.us",
+        "descZh": "川普將參觀台積電位於亞利桑那州的新擴建半導體廠，該廠負責為 Nvidia 生產晶片&nbsp;&nbsp;voz.us"
+      },
+      {
+        "title": "Trump Downplays Russia, China Aid to Iran - Wisevoter",
+        "desc": "Trump Downplays Russia, China Aid to Iran&nbsp;&nbsp;Wisevoter",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVmFyaktYS3dfdm8yOUJHVFV6RXNlcm9aVWNjQnhZSXB3RGpoNDhzR3ZqaVh2bmk0VFM2WXFqV29rMUpMWHhJMm5WNDQzeWE2TV9EQ0k3V1luNlE5THh4OGVZTzhydkdCaGM5bXF5eU5KVk9FbW1wbUEtMDBFQ3daNnF1QWpjX0xuNW5F?oc=5",
+        "pubTime": "2026-11-27 10:33",
+        "source": "news.google.com",
+        "titleZh": "川普淡化俄羅斯與中國對伊朗的援助 — Wisevoter",
+        "descZh": "川普淡化俄羅斯與中國對伊朗的援助&nbsp;&nbsp;Wisevoter"
+      },
+      {
+        "title": "Undeterred by Midterms Defeat, Trump Unveils New Tariffs - Politics Today",
+        "desc": "Undeterred by Midterms Defeat, Trump Unveils New Tariffs&nbsp;&nbsp;Politics Today",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUGFfcFNrelZNaTcwWHdzMmZlTGMzV1p3YXY5ZHBkbXFwanp0Qk96MUxybzI3VEt0VkVrTFlpQ1h4MzhPNjhMQXZJNTFuNzNyUmFobUQ0Qm04UWZWdWt1Qy0zamcwMDhubXBBUVpxVFZwbEdSNXd1emJQTjhOclQ2a016YjhMVWxIS1E?oc=5",
+        "pubTime": "2026-11-27 09:27",
+        "source": "news.google.com",
+        "titleZh": "儘管在中期選舉中落敗，川普仍毫不氣餒，宣布實施新關稅 —— 《今日政治》",
+        "descZh": "儘管在中期選舉中落敗，川普仍毫不氣餒，宣布實施新關稅&nbsp;&nbsp;《今日政治》"
+      }
+    ]
+  },
+  {
     "date": "20261128",
     "fetchTime": "2026-11-28 10:49",
     "count": 40,
@@ -7309,49 +7568,6 @@
         "source": "news.google.com",
         "titleZh": "澳洲農地之下價值 3.6 億美元的秘密，或可解決川普的「中國問題」——雅虎新聞澳洲版",
         "descZh": "澳洲農地之下埋藏的 3.6 億美元秘密，或許能解決川普的中國問題&nbsp;&nbsp;雅虎新聞澳洲版"
-      }
-    ]
-  },
-  {
-    "date": "20261030",
-    "fetchTime": "2026-10-30 08:00",
-    "count": 4,
-    "articles": [
-      {
-        "title": "Nvidia Chief Seen as Target of Chinese Spy Plot - The New York Times",
-        "desc": "Nvidia Chief Seen as Target of Chinese Spy Plot&nbsp;&nbsp;The New York TimesTrump ignored intel on China’s Nvidia spy to protect company’s stock, report says&nbsp;&nbsp;Ars TechnicaTrump Knew Of Chin",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbmIwejFRbkRpX2JibzE0S1NHWjdlS2lSWUJKTXVTNWYxRnVfS0ZDODhGcHdhRFBiamplX2lWSUlMRGZtdU12XzYxaUlRUGRzdmR4SU5saFJJZ3BrNUltdERoRWdoWlZuME9RMndwUi1jRmdRbzROenB0bG4wU0MtU1EtcnNyaU5lRDdz?oc=5",
-        "pubTime": "2026-10-29 17:01",
-        "source": "news.google.com",
-        "titleZh": "英偉達執行長被視為中國間諜陰謀的目標——《紐約時報》",
-        "descZh": "Nvidia 執行長被視為中國間諜陰謀的目標&nbsp;&nbsp;《紐約時報》報導稱，川普為保護該公司股價而忽視了關於中國對 Nvidia 進行間諜活動的情報&nbsp;&nbsp;Ars Technica 報導稱，川普知悉中國……"
-      },
-      {
-        "title": "Will the Next Congress Block Tariffs? - Alliance for American Manufacturing",
-        "desc": "Will the Next Congress Block Tariffs?&nbsp;&nbsp;Alliance for American Manufacturing",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOalRtQUZtX3pleG1uc053TFRqZHFtNEdMNnM2V3cxTTRKS1cySVBrNVJ1T2dnLXhiYnplWE5MbEdwX2dQblp4VHUyWDNaYTRWZUhtcEZkU21kRlZOaU5zQWxPc3lQQWpQa0k3dVJabUNrd2pTWDB1RlZpbkh2SXhKcVZvY0loNGM?oc=5",
-        "pubTime": "2026-10-29 01:50",
-        "source": "news.google.com",
-        "titleZh": "下一屆國會會阻止關稅嗎？——美國製造聯盟",
-        "descZh": "下一屆國會會阻止關稅嗎？&nbsp;&nbsp;美國製造聯盟"
-      },
-      {
-        "title": "Four investigations Democrats could launch if they win control of Congress",
-        "desc": "Democrats have promised a wave of probes into the Trump administration if they win back the House.",
-        "url": "https://www.bbc.co.uk/news/articles/cvglwg033027o?at_medium=RSS&at_campaign=rss",
-        "pubTime": "2026-10-28 19:00",
-        "source": "feeds.bbci.co.uk",
-        "titleZh": "若民主黨贏得國會控制權，可能展開的四項調查",
-        "descZh": "民主黨人承諾，若能奪回眾議院控制權，將對川普政府展開一波調查。"
-      },
-      {
-        "title": "Trump’s Tariffs Will Have Another Day in Court - Foreign Policy",
-        "desc": "Trump’s Tariffs Will Have Another Day in Court&nbsp;&nbsp;Foreign Policy",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5TVHdCWEhWODl3d3hETmx0RHI5MVptcnJBNzV3LV9qYXNzYV9UZjRDbUFSaUxkam5NdW91azJFd2JlZnl3YVVtajYzYXBuUzQ2eFFyUDFObzJnaml4VkpHdXdId3FMdUFUa2J2elhBUVZ1SE81NVBFRFlUaVh5dw?oc=5",
-        "pubTime": "2026-10-28 12:20",
-        "source": "news.google.com",
-        "titleZh": "川普的關稅措施將再度接受法庭審理——《外交政策》",
-        "descZh": "川普的關稅措施將再度接受法庭審理&nbsp;&nbsp;《外交政策》"
       }
     ]
   }
