@@ -1,5 +1,300 @@
 [
   {
+    "date": "20261201",
+    "fetchTime": "2026-12-01 17:25",
+    "count": 32,
+    "articles": [
+      {
+        "title": "Trump administration issues new warning to U.S. companies about risks in China - NBC News",
+        "desc": "Trump administration issues new warning to U.S. companies about risks in China&nbsp;&nbsp;NBC News",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaXdYdTZRNXlXUlFNdjV0OUZweGVvd0k0Qk5SbEhhbkxBWkdPN2JWTUw3d0FFV2VPeWo5TWFpbEFHTm56N0ZwTDBJZmdTT0xMMkVkenhjVnVmVkxBYnFQMHFObTZtZG1FTDZCQnBHa05jQkhiT01TSlk2emluTk4xTkhHSXppZ2FOcFVFXzJnV2ljc0ZuaEJnSUwwQ21iUDRPcmQ5b05oNGVCWk9xZThn?oc=5",
+        "pubTime": "2026-12-01 16:57",
+        "source": "news.google.com",
+        "titleZh": "川普政府就中國的風險向美國企業發出新警告——NBC新聞",
+        "descZh": "川普政府就中國的風險向美國企業發出新警告&nbsp;&nbsp;NBC新聞"
+      },
+      {
+        "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
+        "desc": "The Nvidia CEO's questioning could become a politically tricky subject for Donald Trump.",
+        "url": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
+        "pubTime": "2026-12-01 15:59",
+        "source": "feeds.bbci.co.uk",
+        "titleZh": "英偉達執行長黃仁勳因涉嫌為中國從事間諜活動，面臨國會就國家安全問題提出的質詢",
+        "descZh": "Nvidia 執行長接受質詢一事，可能會成為唐納德·川普面臨的棘手政治議題。"
+      },
+      {
+        "title": "Trump administration issues warning about dangers of doing business in China - The Washington Post",
+        "desc": "Trump administration issues warning about dangers of doing business in China&nbsp;&nbsp;The Washington Post",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNV2FxTWp6bEU1ZXE0MzczSUJkdWJjVjVacHBoOTlzZnRTV0NtTl9SLXd2dndDeTY3ZDB2Zkh2LWxuNks2ODlwWVl2blBhRVI5Y0plbHlYZjBLTWNKaE5vbk9mbE8za0dheDNxUnlJNXhNRkRzbm83VjNaRzlVdHYzTmlvUzNWOXJRcWYta3NOcjB5dzJveDlGYTBpUnREcUkzeDRNNHRsc2hzY09wZHJPUXZSTEVYMnUtXy0xRU12X2lFMGNVVDNSSDRWTQ?oc=5",
+        "pubTime": "2026-12-01 15:53",
+        "source": "news.google.com",
+        "titleZh": "川普政府就中國經商風險發出警告——《華盛頓郵報》",
+        "descZh": "川普政府就中國經商風險發出警告&nbsp;&nbsp;《華盛頓郵報》"
+      },
+      {
+        "title": "President Trump To Attend TSMC Groundbreaking After Rep. Abe Hamadeh’s Push For American Jobs - AZ FREE NEWS",
+        "desc": "President Trump To Attend TSMC Groundbreaking After Rep. Abe Hamadeh’s Push For American Jobs&nbsp;&nbsp;AZ FREE NEWS",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVkgwcVR0RTdHbEt4cUhWLVNrRXQyTGUza1FVY25MUXJmMWh3OVd6cFpBQU5wSll6b2JtSWtWVGwzQjROSjQ0S3JsM25TNUV0RXNKRkJKMndTWWFYTW90UlVyaWIwbXJfRU9UNVlVVjFhY0Mzb0pBZ016ZDVJMG9DcjA3VFhVUUlxdGY1U2ItQ2g2NXFfTDNpQ3NLUm5YQXRlR3J0MThkZXJ3d19TZ0tpcUI5aldjZ2J4OWxlV1ZFTkY?oc=5",
+        "pubTime": "2026-12-01 15:34",
+        "source": "news.google.com",
+        "titleZh": "在眾議員阿貝·哈馬德為創造美國就業機會積極推動下，川普總統將出席台積電動土儀式 - AZ FREE NEWS",
+        "descZh": "在眾議員阿貝·哈馬德為創造美國就業機會積極推動下，川普總統將出席台積電動土儀式&nbsp;&nbsp;亞利桑那自由新聞"
+      },
+      {
+        "title": "How Democrats can challenge Trump’s tariff wall - The Australian",
+        "desc": "How Democrats can challenge Trump’s tariff wall&nbsp;&nbsp;The Australian",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNzVqQ0toaXZpRmo3b0lXVnN3V1U5SzBMNGwzNUxWX1VkZ2h5dEo4TTR0VS1sSDR3aEZ6SnU4c0RrRmtrOHpBWEFYRWE0dFl3SHRYUzR4N1ZJME5FVE5uQzlJMTlFR2FNY3Z5OUt6ZVFMUG5scWhwZ2dUd2pvbjlJWFNBbmFIOENsZkpqX25lemZyUUYxejRFUHJqa2lwcXRCVW9rVVFIY0lQVWp4c0F5bDc5ZElQZE1qN0E5R191a1RrbXF3T1IwaV9YSVQ2azJabzVySEc1ZTk2aVU0Umw0TklMdw?oc=5",
+        "pubTime": "2026-12-01 09:53",
+        "source": "news.google.com",
+        "titleZh": "民主黨該如何挑戰川普的關稅高牆——《澳洲人報》",
+        "descZh": "民主黨該如何挑戰川普的關稅高牆？&nbsp;&nbsp;《澳洲人報》"
+      },
+      {
+        "title": "Congressman Hamadeh Welcomes President Trump to Arizona for TSMC’s Historic Groundbreaking - Congressman Abe Hamadeh (.gov)",
+        "desc": "Congressman Hamadeh Welcomes President Trump to Arizona for TSMC’s Historic Groundbreaking&nbsp;&nbsp;Congressman Abe Hamadeh (.gov)",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE56UkpZRUM0azNFeWJxTjlqZlJCa0wxQjExNGpVckhHWUYzcnhCR1BodEVHQTFLNlBDOGRlUWFGNDZicHhwc2gwQkh0RjZ4RmVDN0RPd3g4OFI3UVgtcmFIeDRHTFc0VlZadXd3U0NKUW9sUEhx?oc=5",
+        "pubTime": "2026-12-01 09:51",
+        "source": "news.google.com",
+        "titleZh": "國會議員哈馬德歡迎川普總統蒞臨亞利桑那州，出席台積電這場具有歷史意義的動土儀式 - 國會議員亞伯·哈馬德 (.gov)",
+        "descZh": "國會議員哈馬德歡迎川普總統蒞臨亞利桑那州，出席台積電這場具有歷史意義的動土儀式&nbsp;&nbsp;國會議員阿貝·哈馬德 (.gov)"
+      },
+      {
+        "title": "South Korea Alone Legally Binds U.S. Investment as Trump's Tariff Power Wanes - 조선일보",
+        "desc": "South Korea Alone Legally Binds U.S. Investment as Trump's Tariff Power Wanes&nbsp;&nbsp;조선일보",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWm9rbTlDSHFPQnVxYXhVa2h0eDhwX3dwNnpiRjRLOEx0cXhVeHdoYi1fMHFCOXFCbTZfZGlfdDQ0T3VWc2RIcnlRNnZPa3lmVkdLeHJtSnZ0TmdicTFsNW1iZVNEWWhhRGVheV9NMmYzNXY5R2VOdDg0VzRsVlN4TkxZTDQ?oc=5",
+        "pubTime": "2026-12-01 08:43",
+        "source": "news.google.com",
+        "titleZh": "隨著川普的關稅權力日漸式微，僅有南韓能對美國投資施加法律約束力 - 《朝鮮日報》",
+        "descZh": "隨著川普的關稅權力日漸式微，僅有南韓能對美國投資施加法律約束&nbsp;&nbsp;《朝鮮日報》"
+      },
+      {
+        "title": "The Latest: Trump administration issues new warning to US companies about risks in China - AOL.com",
+        "desc": "The Latest: Trump administration issues new warning to US companies about risks in China&nbsp;&nbsp;AOL.com",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZmVBM20wRHdUQUcyRkxDV2hGdldoYmwyQnNUQzJLaUpxdTlOQVkyYjNBMmxZMlhDeFl6ZU1ualhIdlpuWEI3dWYzeGp0QTVRbm1qUU5JUUl0UGp3czJXVlE3SU9xc0phMlNIQ3p1Mk1ybFBLdDVpRHlyUTBZcHg3THNkaHBCZw?oc=5",
+        "pubTime": "2026-12-01 08:23",
+        "source": "news.google.com",
+        "titleZh": "最新消息：川普政府就中國的風險向美國企業發出新警告 - AOL.com",
+        "descZh": "最新消息：川普政府就中國的風險向美國企業發出新警告&nbsp;&nbsp;AOL.com"
+      },
+      {
+        "title": "Trump Administration Issues Blunt Warning About China Commercial Ties - WSJ",
+        "desc": "Trump Administration Issues Blunt Warning About China Commercial Ties&nbsp;&nbsp;WSJ",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWE5abTVQRDJUVDFhdTN0blprM1pNWXd0Vlg3X0ZuVDFOdm03ZzUzaDAybHRvVEU0SGlnTWVieXBsZDZiN1dBa0dKOGMxVWZiQnViTHd5eU5xWkM4b1FYRjlhMVRXU2JPT2tuY0F1LTIxS2E5MVhsSWNfLWt2VEI3MVhrNi1TNUxtTEZUdExfeGhJMjhRYVluUUE2Ym9iUFJZTjRnWXdVdGNZWV9sc2Uw?oc=5",
+        "pubTime": "2026-12-01 07:07",
+        "source": "news.google.com",
+        "titleZh": "川普政府就與中國的商業關係發出直率警告——《華爾街日報》",
+        "descZh": "川普政府就與中國的商業關係發出直白警告&nbsp;&nbsp;《華爾街日報》"
+      },
+      {
+        "title": "Trump administration warns US companies that China has gotten riskier - Politico",
+        "desc": "Trump administration warns US companies that China has gotten riskier&nbsp;&nbsp;Politico",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOR2t5ZlFLc2dacGFzZHBkM0VlVG9fOEhUcmp4TmdYTGx1b2lDNlZGamN5bWQ5V09PTDljZnFFMUFhaE9UczJsZmZjVEFWNGVNdWJHWmdlaGJRc2xZd25nLU1uNkFEcDl3WklseFVMZ2V0aUcwQmJTbXNJdUZBR3RhX2lsT3NnRjcxcHlveA?oc=5",
+        "pubTime": "2026-12-01 06:59",
+        "source": "news.google.com",
+        "titleZh": "川普政府警告美國企業：中國的風險已然升高 —— 《Politico》",
+        "descZh": "川普政府警告美國企業：在中國的風險已日益增加&nbsp;&nbsp;《Politico》"
+      },
+      {
+        "title": "Trump admin warns US companies about doing business with China amid Huang scandal - CNN",
+        "desc": "Trump admin warns US companies about doing business with China amid Huang scandal&nbsp;&nbsp;CNN",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13QUVqZDVCQmhsNTh0MjhmbU1iTkpFTURtQ2xiYU5RakpMMnJsRHFmd0RRRU1QQ1MzdWlrLVI4ajJWdVZDelV0bmhFNmh2QXJWaHVqWW8yWjhWbnd1NUczRDJDRm5xYXJxbkduR1g4ZV81czFjT2hV?oc=5",
+        "pubTime": "2026-12-01 05:46",
+        "source": "news.google.com",
+        "titleZh": "在黃某醜聞爆發之際，川普政府警告美國企業勿與中國做生意——CNN",
+        "descZh": "在黃某醜聞爆發之際，川普政府警告美國企業勿與中國做生意&nbsp;&nbsp;CNN"
+      },
+      {
+        "title": "Trump officials warn US companies of China risks amid Nvidia scandal - The Guardian",
+        "desc": "Trump officials warn US companies of China risks amid Nvidia scandal&nbsp;&nbsp;The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObUtKc0RkLXZGdkRyeEFIWHRUbF9wMHJQLU1TQTRrYkN6WlViWlNqY1FXbjUwOXJEUzAySi1ybEJpUDBiVTdzNXNlQnNlWmdvSnI0TGV3bzNLMkZheTBJaEctMk8wS3Z0REVpeS1XMV9OZmpyYy1kMjdhUUJraTVCRw?oc=5",
+        "pubTime": "2026-12-01 05:37",
+        "source": "news.google.com",
+        "titleZh": "在英偉達醜聞爆發之際，川普政府官員警告美國企業警惕中國風險——《衛報》",
+        "descZh": "在英偉達醜聞爆發之際，川普政府官員警告美國企業警惕中國風險&nbsp;&nbsp;《衛報》"
+      },
+      {
+        "title": "Global conflicts could spill over into one big World War 3 under Trump’s watch, experts warn - The Independent",
+        "desc": "Global conflicts could spill over into one big World War 3 under Trump’s watch, experts warn&nbsp;&nbsp;The Independent",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZUphNEFxcjlrWHZCelo1Zkd5blRGWi1LMDJvckF0ekYzYmdkUUpLUWdGR3BFOVFLYzZCVnVSaTlOSnZiUGtQVmY0RTBxU2M2bHd2Vko5WlpkVTNEbVlwTmNncTFKWVdIdTJXbXFnX2lPQ0tGWVhkeUxFNmt0SWlLQ1p2ZHBKeFRTRGVZdmZhVHBGcm5HMmN0ZnFrT3h4WUhPNDhxUTkya1RCMHc?oc=5",
+        "pubTime": "2026-12-01 04:13",
+        "source": "news.google.com",
+        "titleZh": "專家警告：在川普任內，全球衝突可能演變為一場大規模的第三次世界大戰——《獨立報》",
+        "descZh": "專家警告，在川普任內，全球衝突可能演變成一場大規模的第三次世界大戰&nbsp;&nbsp;《獨立報》"
+      },
+      {
+        "title": "Liberty Justice Center Weighs Lawsuit Over Trump Tariff Plans - www.tokenpost.com",
+        "desc": "Liberty Justice Center Weighs Lawsuit Over Trump Tariff Plans&nbsp;&nbsp;www.tokenpost.com",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11QjRCVmVldnpnckJqNl9xaW9LR2UtMEJZZ3hYSEZkTG5pSnhJMEgxMG1Qa1ZIX3Nnc05BSkVFUkp4cEk2QlI3YWV2bnd4c2FWZHhMZVk1Q1NSUnc?oc=5",
+        "pubTime": "2026-12-01 03:57",
+        "source": "news.google.com",
+        "titleZh": "自由正義中心正考慮就川普的關稅計畫提起訴訟 - www.tokenpost.com",
+        "descZh": "自由正義中心正考慮就川普的關稅計畫提起訴訟&nbsp;&nbsp;www.tokenpost.com"
+      },
+      {
+        "title": "Trump and Huang: The mega rich rule the world, right? - SMH.com.au",
+        "desc": "Trump and Huang: The mega rich rule the world, right?&nbsp;&nbsp;SMH.com.au",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNRkd4Q2E0MHhfc3ByeWQ4bUxHbld2TlFuZjNFclhsTTZ0TEc2M09pN2FUZFNOOEs1dDNmT1VFNUJvWC1IQ1BqUVZ0bnRRenRpLUNXYV85TU9RU092S3NDRUd2NVZhVmE2ZGZWNGl4TmNaTzhRcTh1a0FtT2lYTVlNWnRjYnZ1YUd1dFAzX3NWQnFyVFh3b2RHX0pzMFVTYkFNX2taam5ybFFyYnF3N3ZUZ2g5WmpZaE9MM0RlMFhRcWFBRXpVMzV3bWV1ejhxdFNuc0llLTFZQXpLd0lYb2JUTm94eFZCRnpN?oc=5",
+        "pubTime": "2026-12-01 02:00",
+        "source": "news.google.com",
+        "titleZh": "川普與黃：世界是由超級富豪主宰的，對吧？ - SMH.com.au",
+        "descZh": "川普與黃：世界是由超級富豪主宰的，對吧？&nbsp;&nbsp;SMH.com.au"
+      },
+      {
+        "title": "Watch: Melania Trump unveils White House Christmas decorations",
+        "desc": "This year's display features patriotic themes, tributes to Gold Star families and references to America's 250th anniversary.",
+        "url": "https://www.bbc.co.uk/news/videos/c3qj5w2d41qno?at_medium=RSS&at_campaign=rss",
+        "pubTime": "2026-12-01 00:39",
+        "source": "feeds.bbci.co.uk",
+        "titleZh": "影片：梅拉尼婭·川普揭幕白宮聖誕裝飾",
+        "descZh": "今年的展示以愛國主題為特色，並向「金星家庭」致敬，同時也呼應美國建國250週年。"
+      },
+      {
+        "title": "Trump Family’s Ties to Nvidia Draw Questions and Criticism - The New York Times",
+        "desc": "Trump Family’s Ties to Nvidia Draw Questions and Criticism&nbsp;&nbsp;The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWWNzd29NMGh0dXY2TDN1SGpad1NpdlgxYWJ6NVRWWHhUOEtHZTBRWTM1NGZMdDJTOGNHbG04LUlTdi1ORjJuYXcyRW0tR0lxM285dVlzUmlsYTJLN2huZm1BU28wRVE5SWdabDZuR0syMEVlZEw5bVFGTkJPRThfcFJXNzdUUW9pN3hxZ1hORzRUWjRVTEtXYQ?oc=5",
+        "pubTime": "2026-12-01 00:00",
+        "source": "news.google.com",
+        "titleZh": "川普家族與英偉達的關聯引發質疑與批評——《紐約時報》",
+        "descZh": "川普家族與英偉達的關聯引發質疑與批評&nbsp;&nbsp;《紐約時報》"
+      },
+      {
+        "title": "Analysts Raise World War III Alarm Bells on Trump’s Watch - Yahoo",
+        "desc": "Analysts Raise World War III Alarm Bells on Trump’s Watch&nbsp;&nbsp;Yahoo",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQ1ppREQ3SDJ4NWlnZER0STJGQ281QUJ3TVZ3dF9qYjlscU43d0xCX1FQckNMamFIMWZnaWZkZVNscGNNZ3NFbVVKWW9Fbnhua1p2cWYxNl9wNFNibzA3ZlJHcElld3lKdy1tRWVDUWI1UU1kT3FqU2tybXpnbEczQmp3SXp4NzhaeHR1c0Rn?oc=5",
+        "pubTime": "2026-12-01 00:00",
+        "source": "news.google.com",
+        "titleZh": "分析師對川普任內可能爆發第三次世界大戰敲響警鐘 - Yahoo",
+        "descZh": "分析師對川普任內可能爆發第三次世界大戰敲響警鐘&nbsp;&nbsp;Yahoo"
+      },
+      {
+        "title": "Latest tariffs reflect Trump’s legal scars - Politico",
+        "desc": "Latest tariffs reflect Trump’s legal scars&nbsp;&nbsp;Politico",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNX2p5ME8xZG1vTTJMc2VHN0EwWkxlYlY5bG1JMW9qTXlzWW0tSzNMOFN4TlNZbTN4MW5BVWg2ZXlrX2lUWUJrVENrTW1RRXlaZHRkOUhveFYzOGdUOU94R2l3LTk2VWVGUXJQVEhDa25ZMGptSXJIYnhTVTl5UDhHRURTd1BOLWF3Y0ZzbDZTVUZrLWluZjJjVjdYRG1fWlhuTzBLWWh1cXhkTXRNWV9Fdg?oc=5",
+        "pubTime": "2026-11-30 23:00",
+        "source": "news.google.com",
+        "titleZh": "最新關稅措施反映出川普的法律陰影——《Politico》",
+        "descZh": "最新關稅措施反映了川普的法律陰影&nbsp;&nbsp;《Politico》"
+      },
+      {
+        "title": "Trump Admits He Lied to Nvidia Board About Jensen Huang - The New Republic",
+        "desc": "Trump Admits He Lied to Nvidia Board About Jensen Huang&nbsp;&nbsp;The New Republic",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQN3JXdDFxbGhGaUxYM21QUlk5Nl9DdU8tX19MVUU0UEM3bFlsdFhpNTluU1Fyb0I5bjVnU1NKZk9tcWtmQThPaTRMUFB6RHU1dU5EU0NONElpX28tSWZpcnNwZThtRy1Kc0M2SURuN0VBRU1EOVJNSkZBTUxDQjRRRlpuaFJkSzFHZ3VESg?oc=5",
+        "pubTime": "2026-11-30 21:47",
+        "source": "news.google.com",
+        "titleZh": "川普承認曾就黃仁勳一事向英偉達董事會說謊——《新共和》",
+        "descZh": "川普承認曾就黃仁勳一事向英偉達董事會說謊&nbsp;&nbsp;《新共和》"
+      },
+      {
+        "title": "Why TSMC Stock Is Climbing Today Ahead of Trump’s Arizona Plant Visit? - Benzinga",
+        "desc": "Why TSMC Stock Is Climbing Today Ahead of Trump’s Arizona Plant Visit?&nbsp;&nbsp;Benzinga",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYVJRQVlVLVQ1a3BtR05ETk1hVWpfMlc5U0x4Y2l1QmRzYy1xMW9McjV6c2ZJZnVCMHRxS1ZNQWlIUmZabGVicGt4VmtWYWViVHZITjRmS1hnWllBQkhNMWJJek5GNXlJMHJ3Ym9HWTVobVFwSHVNQUhTeW9BQ0NZRXR5RzFxUWF4aDB5dnk3RThmY3l4a0xub0tjZjkwRjAzSXRuaWRiUE9Pc1Y2VV9vMzNkcXRqTW1GREl4NXd3?oc=5",
+        "pubTime": "2026-11-30 21:26",
+        "source": "news.google.com",
+        "titleZh": "為何在川普造訪亞利桑那州工廠前夕，台積電股價今日上漲？ - Benzinga",
+        "descZh": "為何在川普造訪亞利桑那州工廠前夕，台積電股價今日上漲？&nbsp;&nbsp;Benzinga"
+      },
+      {
+        "title": "Trump, Putin and Xi Pursue Peace as China Strengthens Regional Ties - cwibc.co.id",
+        "desc": "Trump, Putin and Xi Pursue Peace as China Strengthens Regional Ties&nbsp;&nbsp;cwibc.co.id",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4wak9kNHdnR2xqVGxXZzJkR1dmMDJ3ODUwbzU5Wk96QTVHNGwyOGgzRzV2SmR0N2tnRUZLWmJBc2FKQVNtOUhJZ1dnb0x2SHk5c2dabnlnRUFXYjdMVU5RdWZOOWdlbWgtcUE?oc=5",
+        "pubTime": "2026-11-30 20:07",
+        "source": "news.google.com",
+        "titleZh": "中國加強區域關係之際，川普、普丁與習近平致力追求和平 - cwibc.co.id",
+        "descZh": "中國加強區域關係之際，川普、普丁與習近平致力追求和平&nbsp;&nbsp;cwibc.co.id"
+      },
+      {
+        "title": "Trump is rebuilding his tariff leverage but India should resist lopsided trade pact - The Indian Express",
+        "desc": "Trump is rebuilding his tariff leverage but India should resist lopsided trade pact&nbsp;&nbsp;The Indian Express",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVHlBT2xaOFhIMGJkRk16YzNHYk80bFFNcTFCSjlkRjlPSzdPcmFhS0trNHZVNVRXTG85TUpsWEU3cEthUmxzMk40eEZneExfMjFzOE5zaWFOcVN1aTZ5RmRrTkd0MlByRkU4ZmJ6MGx5dUNVa1lfWE1fRXhUMUtpUHRnM3I0Y2NsdG9uV19PWHREMkVsVmQ1eEsxdk9JMncycFBQa2diTWdJLWF0REVIM1dCM2txakYwZnpXRWZB0gHEAUFVX3lxTE9HN3RYcm5nTWZudDBfSUZydTdZLVlLNExGcjJWd3RRZlU5akU5V0FoNGtpSFZ5bVVkWDJzNk4yYXpCbGFfR21pQTk3eERSNUpRc0xieVhaeUVnWG91YU1mamRzWnk5eUlwcm1iaDRMWnBCeWJ5RUMzOTByRGpRRjZGeTlRSkNuOHBsOUhSV3JYSF8xcmx5U0xwUUJzR1lsb2h5ZDNJMkMtQUwtSkhRU1VPX3FRZFA0aEtKWGNXOVlyMHhzVTM?oc=5",
+        "pubTime": "2026-11-30 16:50",
+        "source": "news.google.com",
+        "titleZh": "川普正重振其關稅籌碼，但印度應抵制不平等的貿易協定——《印度快報》",
+        "descZh": "川普正重振其關稅籌碼，但印度應抵制不平等的貿易協定&nbsp;&nbsp;《印度快報》"
+      },
+      {
+        "title": "Trump Proposes New Tariffs on 14 Trading Partners - cwibc.co.id",
+        "desc": "Trump Proposes New Tariffs on 14 Trading Partners&nbsp;&nbsp;cwibc.co.id",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4yZzhXbVpxZjhKcHRLNlNQU29zMkJVMVJWU0p6NXBhSDZsbUUxYThwMjFDdG9zdktpUjFfYUE4cElXREo5WTk2d2hWaEVOY0dXWHVTTFMzZ1FXaEt3MHIzMFR4SnQzc1BM?oc=5",
+        "pubTime": "2026-11-30 14:41",
+        "source": "news.google.com",
+        "titleZh": "川普提議對 14 個貿易夥伴國加徵新關稅 - cwibc.co.id",
+        "descZh": "川普提議對 14 個貿易夥伴國加徵新關稅&nbsp;&nbsp;cwibc.co.id"
+      },
+      {
+        "title": "Donald Trump Restarts Tariff Turmoil Jeopardizing US Foreign Policy - https://dailyasianage.com/",
+        "desc": "Donald Trump Restarts Tariff Turmoil Jeopardizing US Foreign Policy&nbsp;&nbsp;https://dailyasianage.com/",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS0o3aUxJYW54ZXVWaUk1a1NWOHlHX256ZG5pOFpkLVpKNng5UW1YX2l5UEV1RWNNRjdFTVBhQjdxTVpCZWI3N1ljNVNFVkZxY0Fwc0J3R1hDU2FyNXFMTnVDc1dxZXZCQ21tRjA1WUhxVmFCRjk3Z25YNU1wZ2xhaGROcGluR2lPVmZjMzBqUU12eGZwWXAxSFl6Nnc0RlNDd2Fpdmd5aVItYWM?oc=5",
+        "pubTime": "2026-11-30 14:29",
+        "source": "news.google.com",
+        "titleZh": "唐納德·川普重啟關稅風波，危及美國外交政策 - https://dailyasianage.com/",
+        "descZh": "唐納德·川普重啟關稅風波，危及美國外交政策&nbsp;&nbsp;https://dailyasianage.com/"
+      },
+      {
+        "title": "Weeks before assuming control of Congress, Democrats to help Trump fund the war and extend warrantless spying - World Socialist Web Site",
+        "desc": "Weeks before assuming control of Congress, Democrats to help Trump fund the war and extend warrantless spying&nbsp;&nbsp;World Socialist Web Site",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1mX0p1eFJvUlVSa3k4LTZzS3hVM2RvaDBEVzhISTRMN2hKRHFoWE1ueGdMaWgzSWRnZi1iR1lZdTByUzNjU0JaNndxLXMzcWYwM3diMVVoSVgzVVpLM0ZJcXNmenVMS284?oc=5",
+        "pubTime": "2026-11-30 13:23",
+        "source": "news.google.com",
+        "titleZh": "在接管國會前的幾週，民主黨人竟協助川普籌措戰爭資金並延長無搜查令監控措施——《世界社會主義網站》",
+        "descZh": "在接管國會前的幾週，民主黨人竟協助川普籌措戰爭經費並延長無搜查令監控措施&nbsp;&nbsp;《世界社會主義網站》"
+      },
+      {
+        "title": "Jensen Huang’s testimony is unlikely to be good for Trump - CNN",
+        "desc": "Jensen Huang’s testimony is unlikely to be good for Trump&nbsp;&nbsp;CNNNvidia Gets Another Trump Boost. It’s Not Enough to Overcome the Congressional Overhang.&nbsp;&nbsp;Barron's'I don't think it wa",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX2QxdXVXN2RqbzVyNjE5R0V5MVl0NTRPSWdQV0dMRElwaG51S2tpYWRCTGlfdlY0enpzMFhMWGU0R2UtUEVNYUFmT2hKTmdFUWFjVUxKRGd3blQ3V1NBX0ZQYXpjSGlXT2oxYmFSdlp5QlF2MmhMandtQzc0ZDlWVk5DS2w?oc=5",
+        "pubTime": "2026-11-30 13:00",
+        "source": "news.google.com",
+        "titleZh": "黃仁勳的證詞對川普恐怕不利——CNN",
+        "descZh": "黃仁勳的證詞對川普恐怕不會有幫助&nbsp;&nbsp;CNN《Nvidia 再獲川普力挺。但這不足以克服國會的阻礙。》&nbsp;&nbsp;《巴倫周刊》「我不認為那是⋯⋯」"
+      },
+      {
+        "title": "Pro/Con: Trump's failed tariffs are making our lives more expensive - Duluth News Tribune",
+        "desc": "Pro/Con: Trump's failed tariffs are making our lives more expensive&nbsp;&nbsp;Duluth News Tribune",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQY29nYWFLcTI0TlhTSjJ6TkR1MEpoWjcxck5LVTV4a3Z6SXVYWm9ZVmp3UksxbFpHSFYyY3IxeXlOLVFLTnNMN0pQclBlWVZacUJQdzdNVWx2LVVGSmlTcVFvQ2lRcUM1STZYLTFQdW9rMmFNTWtsTTQ4WFRUOVYwbTRsZUp0bEhLNDNEX1BUTWFhemRVVGhZNFpMV29iWjcwcC1NOFRBbXI0Zm43X0U2R1NMUGNiUQ?oc=5",
+        "pubTime": "2026-11-30 01:01",
+        "source": "news.google.com",
+        "titleZh": "利弊分析：川普失敗的關稅政策正讓我們的日常生活成本上升——《德盧斯新聞論壇報》",
+        "descZh": "利弊分析：川普失敗的關稅政策正讓我們的日常生活成本上升&nbsp;&nbsp;《德盧斯新聞論壇報》"
+      },
+      {
+        "title": "From Obama to Trump: How America's reception in China changed, and why it matters - opinion - The Jerusalem Post",
+        "desc": "From Obama to Trump: How America's reception in China changed, and why it matters - opinion&nbsp;&nbsp;The Jerusalem Post",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBGR0JjdGU4cXpJdzA5a1hwYlRIdHJEazNZd2otaFBMZkpKLXI2dG1kU090THBZVnJKeW15ckJ4VTZycGRCamg3RC1JY2I1RVpSWnZoRTN4MA?oc=5",
+        "pubTime": "2026-11-29 23:21",
+        "source": "news.google.com",
+        "titleZh": "從歐巴馬到川普：美國在中國的形象如何改變，以及這為何重要——評論——《耶路撒冷郵報》",
+        "descZh": "從歐巴馬到川普：美國在中國的形象如何改變，以及這為何重要——評論&nbsp;&nbsp;《耶路撒冷郵報》"
+      },
+      {
+        "title": "Donald Trump, Foreign-Policy Intellectual - The Atlantic",
+        "desc": "Donald Trump, Foreign-Policy Intellectual&nbsp;&nbsp;The Atlantic",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZmdzYm03ZUtSUHlMdlFnM3EwQ3lna29PTEZCZUZ2QjNiZVprUzF2UHljYnRldGVYYzlQdHFvaGZnR0s1SDNIOXlEcXp4ZWt4U1NkU3BGaFp4ektLOG5HNUZBeEQzYXJVTHJaejV2RmR0QjNEWnJDQWtoaDFRSGl4QUszM1AydGgyWGc?oc=5",
+        "pubTime": "2026-11-29 20:00",
+        "source": "news.google.com",
+        "titleZh": "唐納德·川普：外交政策思想家——《大西洋月刊》",
+        "descZh": "唐納德·川普，外交政策思想家&nbsp;&nbsp;《大西洋月刊》"
+      },
+      {
+        "title": "The Trump Tariffs, Round IV - Paul Krugman | Substack",
+        "desc": "The Trump Tariffs, Round IV&nbsp;&nbsp;Paul Krugman | Substack",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ic3BrM2xIU1hhWlRhM1RVLUVQT0dESXVUeHNUOXhxeFplekxUWDB1MDQ1bDJLak0zVTQzUVgzSHh0WFZsbmhXMVk2R0lPT0o4NTQwYThHMmRBUGRQeU5HOGlodFRZYjhjeXN2Wjhn?oc=5",
+        "pubTime": "2026-11-29 19:31",
+        "source": "news.google.com",
+        "titleZh": "川普關稅，第四輪——保羅·克魯格曼 | Substack",
+        "descZh": "川普關稅，第四輪  保羅·克魯格曼 | Substack"
+      },
+      {
+        "title": "Trump just made it harder for Congress to investigate government contractors like Nvidia - MS NOW",
+        "desc": "Trump just made it harder for Congress to investigate government contractors like Nvidia&nbsp;&nbsp;MS NOW",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYkdSY1NtTTRub3d5SkVuaVFUWUFBMjdGdDV6SVVFcGgwbm9tek1fZ0M1eHRUX3l1MWdPYXRfT0llRXFZX3pkZTZpU3FOcFZZUkhDUnhISmFuMkI3YTNhaG52and4NjJwaFVSVU8wRVU1ZGtqemNSY2lHQ1NPXzhOUGg0YnM?oc=5",
+        "pubTime": "2026-11-29 19:00",
+        "source": "news.google.com",
+        "titleZh": "川普剛讓國會更難調查像英偉達這樣的政府承包商 —— MS NOW",
+        "descZh": "川普剛才讓國會更難調查像 Nvidia 這樣的政府承包商&nbsp;&nbsp;MS NOW"
+      }
+    ]
+  },
+  {
     "date": "20261130",
     "fetchTime": "2026-11-30 10:03",
     "count": 19,
@@ -7471,130 +7766,6 @@
         "source": "news.google.com",
         "titleZh": "與英偉達執行長黃仁勳有關聯的中國間諜令白宮感到擔憂 - 《朝鮮日報》",
         "descZh": "與英偉達執行長黃仁勳有關聯的中國間諜引發白宮警覺&nbsp;&nbsp;《朝鮮日報》"
-      }
-    ]
-  },
-  {
-    "date": "20261101",
-    "fetchTime": "2026-11-01 07:29",
-    "count": 13,
-    "articles": [
-      {
-        "title": "President Donald Trump Claims, \"Tariffs Are Making Us Much Richer,\" but Economists Show They Have Unintended Consequences - The Globe and Mail",
-        "desc": "President Donald Trump Claims, \"Tariffs Are Making Us Much Richer,\" but Economists Show They Have Unintended Consequences&nbsp;&nbsp;The Globe and Mail",
-        "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNNUE1T1YwLVNQMjhCRGlBS0VPeGZpT0w1NUU4UFQzcVdSNlF2UThmaFg3ZFVydDRGZHdLQUZxUW82UzFxX2huYmZicjJEUm9XWWh0cjZlakpfRmZRdmo0NTVDR2JJSC1FQ01Cck52YU15bzdWWnlrSEozdUZGYm16TE9mdmdKWnpGUVhDTi1UaVJDZlZZQUZsSGFicWJqN0lXUnhCNERwU3R4WFRPRUhxS2owdmVkb2JpZUU0RnNHQ0JIZ0JSSDQ3TjJXcDRxcGROR3BUS3E0WVhicUpyQTFFdEJkbm5nWGdEVlNGWUlPNDhfLXExblJBRXRKbmVrb1A0QnIwVXdPNU4yVklCVnhWZlphMENwZFlHMk1obFoxelVxdw?oc=5",
-        "pubTime": "2026-10-31 16:28",
-        "source": "news.google.com",
-        "titleZh": "總統唐納德·川普聲稱：「關稅讓我們變得更加富裕」，但經濟學家指出關稅帶來了意想不到的後果——《環球郵報》",
-        "descZh": "總統唐納德·川普聲稱：「關稅讓我們變得更加富裕」，但經濟學家指出關稅帶來了意想不到的後果&nbsp;&nbsp;《環球郵報》"
-      },
-      {
-        "title": "The fight to save Canadian town threatened by Trump's tariffs",
-        "desc": "A century-old paper mill in Témiscaming, Quebec is indefinitely closed after the US imposed 50% tariffs on its products, putting hundreds out of work.",
-        "url": "https://www.bbc.co.uk/news/articles/cmly016ep243o?at_medium=RSS&at_campaign=rss",
-        "pubTime": "2026-10-31 10:39",
-        "source": "feeds.bbci.co.uk",
-        "titleZh": "為拯救面臨川普關稅威脅的加拿大小鎮而展開的抗爭",
-        "descZh": "魁北克省泰米斯卡明市一家擁有百年歷史的造紙廠，因美國對其產品徵收 50% 的關稅，現已無限期停產，導致數百人失業。"
-      },
-      {
-        "title": "Trump’s engagement with Kim falls flat as North Korea’s nuclear arsenal grows - The Washington Post",
-        "desc": "Trump’s engagement with Kim falls flat as North Korea’s nuclear arsenal grows&nbsp;&nbsp;The Washington Post",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX09vU011MGc4anRkQ3Z4eDlWc0d2Y3l6ZUl4bm5rcGVvT194cWgxTFU0MjlHYUhPNTVwSllNd1JzVVJuY1hxYm5XTFJVaGRpckt6Ym1FY3c1ZXR1U2JhLVZ0MS1kWmRNQjlDek4xekNmOWM4bzRDazM0ZjF0Z2FtUm9sS1ZsVzJBTzR4bnNfbkxRcDZBUzdwbG1wVjRfaEFEZENYZERaOWhxUU1qbVA4VkRZM2t4Z1drREk1enoxS1hRcnNFSklxQlp2THl0UQ?oc=5",
-        "pubTime": "2026-10-31 08:24",
-        "source": "news.google.com",
-        "titleZh": "隨著北韓核武庫不斷擴張，川普與金正恩的接觸成效不彰——《華盛頓郵報》",
-        "descZh": "隨著北韓核武庫不斷擴張，川普與金正恩的接觸成效不彰&nbsp;&nbsp;《華盛頓郵報》"
-      },
-      {
-        "title": "Judge investigating whether Trump administration lied about golf course renovations",
-        "desc": "A judge grilled Trump lawyers about what they knew of plans to close the golf course next month and said .",
-        "url": "https://www.bbc.co.uk/news/articles/cmj6jpn8px28o?at_medium=RSS&at_campaign=rss",
-        "pubTime": "2026-10-31 05:19",
-        "source": "feeds.bbci.co.uk",
-        "titleZh": "法官正在調查川普政府是否就高爾夫球場翻新一事說謊",
-        "descZh": "一名法官嚴厲質詢川普的律師，詢問他們對下個月關閉高爾夫球場的計畫知情多少，並表示……"
-      },
-      {
-        "title": "Trump Tariffs Retain Support Despite Rising Consumer Costs - Demokratis.co.id",
-        "desc": "Trump Tariffs Retain Support Despite Rising Consumer Costs&nbsp;&nbsp;Demokratis.co.id",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9jdzMtUFBPN2tTd0tKRUF3VkJOaXItQkJBa0NrOWRwM1JfTUdreEpFWjJ5VUw4Y3BIV0xpQnc5eHhQNjY4QldLMDBRU0ZRM3p1d1Frc2NpQ0owODVTM2RTSVJJdld4b0hsbmY3VVFlS0s?oc=5",
-        "pubTime": "2026-10-31 03:33",
-        "source": "news.google.com",
-        "titleZh": "儘管消費者成本上升，川普的關稅政策仍獲支持 - Demokratis.co.id",
-        "descZh": "儘管消費者成本上升，川普的關稅政策仍獲支持&nbsp;&nbsp;Demokratis.co.id"
-      },
-      {
-        "title": "Trump’s foreign policy, from Ukraine to Iran, raised fears of world war three. Americans are about to have their say - The Guardian",
-        "desc": "Trump’s foreign policy, from Ukraine to Iran, raised fears of world war three. Americans are about to have their say&nbsp;&nbsp;The Guardian",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTXR5bFdUc1ZVTWJ1aXVaLWFjekF4LXRXYXdqLWN6WDhQekxBQXhzV0kyb0VteEpGNnU0N2xkOF9fUURFMU5wMzU4UzQ2M2JkeWJKM1BuTU5oV3pVS0NiUGZXb0JWcGc0NWo0UnJyRmtIdEhhQ3JVbjhSbzB3ZXhlaHhYRDFQdDBYVXpCSm9iYU1hWkZMOFE?oc=5",
-        "pubTime": "2026-10-31 00:47",
-        "source": "news.google.com",
-        "titleZh": "從烏克蘭到伊朗，川普的外交政策引發了對第三次世界大戰的擔憂。美國民眾即將表達他們的意見——《衛報》",
-        "descZh": "從烏克蘭到伊朗，川普的外交政策引發了對第三次世界大戰的擔憂。美國人民即將發表他們的看法&nbsp;&nbsp;《衛報》"
-      },
-      {
-        "title": "Pope Leo XIV becomes first pontiff to vote in a US election",
-        "desc": "The Chicago-born pontiff, who has a tense relationship with Trump, mailed in a ballot for the midterm elections that will decide control of the US Congress.",
-        "url": "https://www.bbc.co.uk/news/articles/ckwyq2509p7xo?at_medium=RSS&at_campaign=rss",
-        "pubTime": "2026-10-30 22:48",
-        "source": "feeds.bbci.co.uk",
-        "titleZh": "教宗利奧十四世成為首位在美國大選中投票的教宗",
-        "descZh": "這位出生於芝加哥的教宗與川普關係緊張，他已郵寄了中期選舉的選票，此次選舉將決定美國國會的控制權歸屬。"
-      },
-      {
-        "title": "The Surprising Staying Power of Trump’s Tariffs - Council on Foreign Relations",
-        "desc": "The Surprising Staying Power of Trump’s Tariffs&nbsp;&nbsp;Council on Foreign Relations",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPV005LWdFdzZKckY4UFY0bE03X1phbm02MGc2MVlFZFViUDVoMnUtTXZoa1ExQW1ZcURuS2hNbWFMUjlqNXp4NDZyS2l2YUtoMkFycjZzVDJGUjhpNlktRWxrOTlIay1iSEx6NE94bGZWQ2pkWmc2Um5Bb1VvQ2MzZw?oc=5",
-        "pubTime": "2026-10-30 21:55",
-        "source": "news.google.com",
-        "titleZh": "川普關稅令人驚訝的持久力——美國外交關係協會",
-        "descZh": "川普關稅令人驚訝的持久力&nbsp;&nbsp;外交關係協會"
-      },
-      {
-        "title": "Why did anyone think Trump’s tariffs would be popular? - Washington Examiner",
-        "desc": "Why did anyone think Trump’s tariffs would be popular?&nbsp;&nbsp;Washington Examiner",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVXBtQUpfTXRZQlZLQm1MVnhBZnQtelE1WkxCYlU0MFRzZ3Boa2hrSndMYjJhWkJTLWRYb0M5RmlSTWh6eW1fbGhsckx2dk9PRkdvVU10NVB2bEt3SDVrczB4SS1RUW45MW92MFluLWR6ZUIyZDV0cUZvUnVPQ09zTTF0X2loLXdPbGNSenVZd1A3ZTVYODlESUlVWkpWRV9VZ3l2VW14U1F3bFdFMDVJ?oc=5",
-        "pubTime": "2026-10-30 20:14",
-        "source": "news.google.com",
-        "titleZh": "為什麼有人會認為川普的關稅會受到歡迎？——《華盛頓觀察家報》",
-        "descZh": "為什麼有人會認為川普的關稅措施會受到歡迎？&nbsp;&nbsp;《華盛頓觀察家報》"
-      },
-      {
-        "title": "Trump says Taiwan to double Arizona chip fab scale; Taiwan minister defers to TSMC - Rti 中央廣播電臺",
-        "desc": "Trump says Taiwan to double Arizona chip fab scale; Taiwan minister defers to TSMC&nbsp;&nbsp;Rti 中央廣播電臺",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mZkFUaE9LSmlMVzZjSkF1ODQ2c3BFNnYwU3M5cFJaMWxaSS10dU5FUk9mXy1yUTdsWmNyR1Z1Y3FFQkczYUhEWmZ1VnBuNmJZYkNRVmpGUnNmS0U?oc=5",
-        "pubTime": "2026-10-30 18:36",
-        "source": "news.google.com",
-        "titleZh": "川普表示台灣將把亞利桑那州晶圓廠規模擴大一倍；台灣部長將決定權交由台積電 - Rti 中央廣播電臺",
-        "descZh": "川普表示台灣將把亞利桑那州晶圓廠規模擴大一倍；台灣部長表示將聽從台積電的意見&nbsp;&nbsp;Rti 中央廣播電臺"
-      },
-      {
-        "title": "Trump mentions US$500 billion Taiwanese chip investment in US-News-Radio Taiwan International - Rti 中央廣播電臺",
-        "desc": "Trump mentions US$500 billion Taiwanese chip investment in US-News-Radio Taiwan International&nbsp;&nbsp;Rti 中央廣播電臺",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yUHB5anRjVHFhMGVVc3ZDWVhjQVNZdjVFR2VFdGhYVU9JMnliUUtvM3dCVEVJRTlpamVhOU1HalBPVktMTm9TT0FNLTByeHl0SVlJRHhaM0VCdm8?oc=5",
-        "pubTime": "2026-10-30 18:35",
-        "source": "news.google.com",
-        "titleZh": "川普提及台灣在美投資5,000億美元發展半導體產業｜美國新聞｜國際台灣廣播電台 - Rti 中央廣播電台",
-        "descZh": "川普提及台灣在美投資5,000億美元發展半導體產業——美國新聞——國際台灣廣播電台&nbsp;&nbsp;Rti 中央廣播電台"
-      },
-      {
-        "title": "What's at stake for Trump in the US midterms?",
-        "desc": "Anthony Zurcher explains how the results of the midterm elections could reshape the rest of Trump's presidency.",
-        "url": "https://www.bbc.co.uk/news/videos/cq77pm2jmmd5o?at_medium=RSS&at_campaign=rss",
-        "pubTime": "2026-10-30 18:19",
-        "source": "feeds.bbci.co.uk",
-        "titleZh": "美國中期選舉對川普而言意味著什麼？",
-        "descZh": "安東尼·祖切爾闡述了中期選舉的結果將如何重塑川普總統任期剩餘時間的局勢。"
-      },
-      {
-        "title": "Trump's tariffs fail to cut US trade deficit, IW report shows - Yahoo Finance",
-        "desc": "Trump's tariffs fail to cut US trade deficit, IW report shows&nbsp;&nbsp;Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMEt0aDBsQU5jbTdpUE9ZYWVEcnNWU182bkJ2ZDkxZGVxWWREcW5PSkd0Q01iVG9ncWhiUnl4Sm45WVp4WHNzZ2lmd1N6cnJRb3pTc2ZRV2FmV21DMjZyUnNvS0JxamNYaDhLb2xNQzUwajhnc1pTdWc1ZnU2V01ad2NNaHFmRURGU2lfR3VJcE5FMU04VHc?oc=5",
-        "pubTime": "2026-10-30 15:03",
-        "source": "news.google.com",
-        "titleZh": "IW報告顯示，川普的關稅未能縮減美國貿易逆差 —— 雅虎財經",
-        "descZh": "IW報告顯示，川普的關稅未能縮減美國貿易逆差&nbsp;&nbsp;雅虎財經"
       }
     ]
   }
