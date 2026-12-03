@@ -54218,6 +54218,10 @@
       "狀態": "分歧警戒",
       "現貨": "買超",
       "期貨淨口": -106688
-    }
+    },
+    "tsmc_hold": null,
+    "etf0050_hold": null,
+    "delta_hold": null,
+    "margin": null
   }
 ]
