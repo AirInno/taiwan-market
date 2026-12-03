@@ -54192,22 +54192,32 @@
       }
     ],
     "global": {
-      "jpytwd": 0.2,
-      "jpytwd_chg": -1.79,
-      "vix": 19.0,
-      "vix_chg": -20.2,
-      "sp500": 7401.26,
-      "sp500_chg": 2.78,
+      "vix": 18.67,
+      "vix_chg": -21.59,
+      "sp500": 7397.73,
+      "sp500_chg": 2.99,
       "us10y": 5.08,
       "us10y_chg": 4.7,
-      "usdtwd": 32.96,
-      "usdtwd_chg": 0.13,
-      "sox": 9626.8,
-      "sox_chg": 8.99,
-      "nasdaq": 24689.01,
-      "nasdaq_chg": 4.03,
-      "gold": 3680.3,
-      "gold_chg": 0.4
+      "sox": 9940.77,
+      "sox_chg": 13.29,
+      "oil": 84.24,
+      "oil_chg": 2.23,
+      "gold": 3773.8,
+      "gold_chg": 2.95,
+      "usdtwd": 32.92,
+      "usdtwd_chg": 0.02,
+      "xle": 62.87,
+      "xle_chg": 3.23,
+      "jpytwd": 0.2,
+      "jpytwd_chg": -1.98,
+      "tsm_adr": 372.93,
+      "tsm_adr_chg": 8.94,
+      "smh": 466.63,
+      "smh_chg": 10.46,
+      "qqq": 670.71,
+      "qqq_chg": 5.8,
+      "nasdaq": 24735.81,
+      "nasdaq_chg": 4.88
     },
     "futures": {
       "自營": -3980,
@@ -54222,6 +54232,7 @@
     "tsmc_hold": null,
     "etf0050_hold": null,
     "delta_hold": null,
-    "margin": null
+    "margin": null,
+    "us_close_date": "12/03"
   }
 ]
