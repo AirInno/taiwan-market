@@ -1,5 +1,372 @@
 [
   {
+    "date": "20261205",
+    "fetchTime": "2026-12-05 10:31",
+    "count": 40,
+    "articles": [
+      {
+        "title": "TSMC says it has not increased investment in Arizona factory - Reuters",
+        "desc": "TSMC says it has not increased investment in Arizona factory&nbsp;&nbsp;Reuters",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaWZaWndQbDNHem5HaGxkUzMwd2FVcnNwcldiY0ZkM2hLVjBTVy1mS09wcEdfczFRVFdTMGtWMV9ocE1UQWlpUkNuQzVLdGNDV2p3UkE3V3U3UTRXVTU1OGxUbEM4dWRWUlFaM1hIVVRQVjkzNWRnQkhMY2JoVU9YU2xNTzBzQ3lTLXkwYWFPTkRja3V1b2d3QUdJWjhrM1FWNWdneVFjWnBNTVhaZE5Lay13?oc=5",
+        "pubTime": "2026-12-05 09:47",
+        "source": "news.google.com",
+        "titleZh": "台積電表示並未增加對亞利桑那州工廠的投資——路透社",
+        "descZh": "台積電表示，並未增加對亞利桑那州工廠的投資&nbsp;&nbsp;路透社"
+      },
+      {
+        "title": "Trump to Tout TSMC Plant Even as Nvidia Scandal Clouds AI Bet - Bloomberg.com",
+        "desc": "Trump to Tout TSMC Plant Even as Nvidia Scandal Clouds AI Bet&nbsp;&nbsp;Bloomberg.com",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVnR4ZHE2eU9GOEI0UlU5TWt3QUhfbkpDd3Zyc19VYlF3aXhuWVk4Wjd3T01HRU9uT29XZkhoQk9jT0NjUXVWdHp4UXRMWnUxU2dqZ19pQ3FSeVd5VUtEWk5XN2NJUE5lNGpVZXVTd1AydWdqajNEU3M3OHIyU0I3RERwU2RiZlpOa0FQMUJ1NFRRdjNCQ1hsMUVnMHozTnlqamFHNVlRM0tNR0U2ckhwS3N3?oc=5",
+        "pubTime": "2026-12-05 09:38",
+        "source": "news.google.com",
+        "titleZh": "儘管英偉達醜聞為人工智慧布局蒙上陰影，川普仍將大力宣傳台積電廠區 - Bloomberg.com",
+        "descZh": "儘管英偉達醜聞為人工智慧布局蒙上陰影，川普仍將大力宣傳台積電廠區&nbsp;&nbsp;Bloomberg.com"
+      },
+      {
+        "title": "Second US judge blocks Trump's plan to build giant arch",
+        "desc": "The judge's order places a temporary ban on construction, adding to another ban already in place from a separate judge.",
+        "url": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss",
+        "pubTime": "2026-12-05 09:32",
+        "source": "feeds.bbci.co.uk",
+        "titleZh": "第二位美國法官阻止川普興建巨型拱門的計畫",
+        "descZh": "法官的命令對施工下達了臨時禁令，這項禁令與另一位法官先前頒布的禁令疊加生效。"
+      },
+      {
+        "title": "Trump uses Reagan forum speech to defend foreign policy record - Breaking Defense",
+        "desc": "Trump uses Reagan forum speech to defend foreign policy record&nbsp;&nbsp;Breaking Defense",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZ09UU1JZbHhsNHQyZVM5Mzl3ZW8wRElmZ3E0eVpMcXh0U2dLb3pueEtnem1PVVBiQ1F0cHNkLWFCamFXeEZHT2FNN2tNMnhMRGh2eE94T0FhSWV1Qmg2aU92V21zMld6SlB3VUtQM3lGQ0I4U1dUNHFxR2tiZVBXOENRdW1MQUlkcXRQTTlyZ3lXRkxJekZKazFkcGhHcnBy?oc=5",
+        "pubTime": "2026-12-05 09:30",
+        "source": "news.google.com",
+        "titleZh": "川普藉雷根論壇演說為其外交政策紀錄辯護 —— 《Breaking Defense》",
+        "descZh": "川普藉里根論壇演說為其外交政策紀錄辯護&nbsp;&nbsp;《Breaking Defense》"
+      },
+      {
+        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+        "desc": "Trump said the pilot \"is in great shape\" but that \"nobody knows exactly what happened to the plane\".",
+        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+        "pubTime": "2026-12-05 09:10",
+        "source": "feeds.bbci.co.uk",
+        "titleZh": "美國戰機在霍爾木茲海峽墜毀，飛行員獲救",
+        "descZh": "川普表示，這名飛行員「狀況極佳」，但「沒有人確切知道飛機究竟發生了什麼事」。"
+      },
+      {
+        "title": "Trump: “Whoever Dominates Semiconductors Dominates the Future” ... TSMC Breaks Ground on a 1.4-Nanometer Plant in Arizona - 매일경제",
+        "desc": "Trump: “Whoever Dominates Semiconductors Dominates the Future” ... TSMC Breaks Ground on a 1.4-Nanometer Plant in Arizona&nbsp;&nbsp;매일경제",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5YRXJXQVlNMmJnZnRIZWo4MjNvTFdHYWl1NDBCTzBFcFJEMzFmLXZaZnlkc0RDRThwRDhNdFMyS25TcE43ZElGWWRJQQ?oc=5",
+        "pubTime": "2026-12-05 09:08",
+        "source": "news.google.com",
+        "titleZh": "川普：「誰主宰半導體，誰就主宰未來」……台積電在亞利桑那州動工興建1.4奈米廠區 - 每日經濟新聞",
+        "descZh": "川普：「誰主宰半導體，誰就主宰未來」……台積電在亞利桑那州動工興建 1.4 奈米製程廠&nbsp;&nbsp;《每日經濟新聞》"
+      },
+      {
+        "title": "Trump touts his tariffs at TSMC Arizona expansion as Taiwan firm to invest additional $100 billion - ANI News",
+        "desc": "Trump touts his tariffs at TSMC Arizona expansion as Taiwan firm to invest additional $100 billion&nbsp;&nbsp;ANI News",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOY3NneDdvWVJ1LVNQaVIzbFoyaVpGdlZ1Q0lneVhFSG8zNlh1bnJ5Q29SQ19tWC1Ga3h2MU9iWXZmZE1ndkFleEVtUzlUeUxNd1Rvc0plWlVkejNrZHFTVWo2MTFZWVIycnBQdWIwOTFlY1lrRmppU29ndURWZmRkcEtjUGExNXhTWWNRbzBIaV9hcVE4QTVveS10OElxb01YR3FlQm5kS1FfRFRFLTR6a3VCa2ZUSzZsYlpGMFFsdm5IV1JLUmFjSlRyb1A1WVRyQ2J5RzlQVm9jelFZSDI0VmJR?oc=5",
+        "pubTime": "2026-12-05 08:26",
+        "source": "news.google.com",
+        "titleZh": "川普在台積電亞利桑那州擴建現場大肆宣傳其關稅政策，該台灣企業將額外投資1,000億美元——ANI新聞",
+        "descZh": "川普在台積電亞利桑那州擴建現場大肆宣傳其關稅政策，該台灣企業將額外投資1,000億美元&nbsp;&nbsp;ANI新聞"
+      },
+      {
+        "title": "Trump: \"TSMC Will Also Build a Factory in Texas\"... TSMC Expands U.S. Investment - 아시아경제",
+        "desc": "Trump: \"TSMC Will Also Build a Factory in Texas\"... TSMC Expands U.S. Investment&nbsp;&nbsp;아시아경제",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5sbHlmbG5tU01FT0FlOF8ycEZnOFBaVVZmODRjUEg5RWtESXk4UFdybkJadUttcTQ4NGRxNGNXSi12aU9jQjN2S0c4ZG9MMXRubm1KUVE0MERQUVQzQ0ZyOXUtaVY?oc=5",
+        "pubTime": "2026-12-05 08:20",
+        "source": "news.google.com",
+        "titleZh": "川普：「台積電也將在德州建廠」……台積電擴大對美投資 - 亞洲經濟",
+        "descZh": "川普：「台積電也將在德州建廠」……台積電擴大對美投資&nbsp;&nbsp;《亞洲經濟》"
+      },
+      {
+        "title": "Trump joins TSMC for groundbreaking of massive $265 billion Arizona expansion - 12News",
+        "desc": "Trump joins TSMC for groundbreaking of massive $265 billion Arizona expansion&nbsp;&nbsp;12News",
+        "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOMFI0ZkJBak9Rb0ZaQjZyUUtfdHhGMzFSNF9OY0RCZUtwNzdTd2FsbUF1bGszZ2FiY3phMVNFdnd4YURxZTZEQWJCWjJ0Rnd6YXcxdWVHZDlBSGF4N2tHclRpNk1wVVpRQ1JXRmF2TldVNGt1a2MyenQzZnhKelFiU21aUDdmX2dpN1lUcnlkU1VpT0ZoNllfZmpid3g2SGhoVTFOeFRsdXdFZ3FXek1UV0J0SzZPUGhqQW9fRFBvd0Q1aFE0OHVpSm9TX0FjM3l2cF91dk9nd0NiNHFQMFIxcWdxSzNZZ2ZrNV9zNUxoakFSazgtWnRlckNaX0p6aVZzRTBzNTFLWQ?oc=5",
+        "pubTime": "2026-12-05 08:16",
+        "source": "news.google.com",
+        "titleZh": "川普與台積電共同為亞利桑那州2,650億美元巨額擴建計畫舉行破土儀式 - 12News",
+        "descZh": "川普與台積電共同為亞利桑那州2,650億美元巨額擴建計畫舉行破土儀式&nbsp;&nbsp;12News"
+      },
+      {
+        "title": "Trump champions tech CEOs a day after Jensen Huang’s crushing Senate grilling - The Guardian",
+        "desc": "Trump champions tech CEOs a day after Jensen Huang’s crushing Senate grilling&nbsp;&nbsp;The Guardian",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPLTZzNkoyWUpJLVZEbnp5S0xkWm9yUnV3MHdnc0JHLTZTekFTamxxbnJFelpCUFl3eWs4NXlfeEMwME9XYkpnanc5SHZCOW1GUnhqQlJDYUxqaE81c3ptYkhDQm4zWDZuMk11VG1QZzFNZk96emNMc1c2UzJNQ2FMMldB?oc=5",
+        "pubTime": "2026-12-05 08:03",
+        "source": "news.google.com",
+        "titleZh": "黃仁勳在參議院遭受嚴厲質詢的隔天，川普力挺科技公司執行長們 —— 《衛報》",
+        "descZh": "在黃仁勳於參議院遭受嚴厲質詢的隔天，川普力挺科技公司執行長們&nbsp;&nbsp;《衛報》"
+      },
+      {
+        "title": "Chip giant TSMC announces surprise $100B US investment as Trump visits massive Arizona construction site - Fox Business",
+        "desc": "Chip giant TSMC announces surprise $100B US investment as Trump visits massive Arizona construction site&nbsp;&nbsp;Fox Business",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNmVLb0c1YmpkLVYtTEI5NGNlcWZtZUpCeE9WalFVc1JrTUg3am00dEZYQko1ZlB2RE5pRjVES3Jvd1RtUFRmRERjYVZlU0hJS3VLSVlEekJzcmlmM19BNlRCWnM5Q1o4Nl9pWm82M3V3UE02cGIxU3VPbTRIN2lOSW5GbjlsVHlKdjUtT1lRcE91aGQxZDRfenRpSDVUenl1MVRVMVJ1Zy1wcmp5dWtPV2llS2hZRlNQNmJadVd2cjJXVDJYVEpiMWNlZmNfZ1YxeWRz0gHYAUFVX3lxTFBUWDhpQ1c2RWFPb2RBQzA3R2FLTEdyVllSUjM0cjR0QjhPTV9aZGhpWnc2ZFo3TDRSRThRYzVYOHVaRGhhbTZBamd3QkFLcG9pc3BTdEExcXRha24xNXhHQUF4cFVVNFYxOXREdk50OXFzN3JjWTVYSEY0Z1JRMFd5MEZ2RDE1ZGljbHZvRVgwWGl3VHdrTW5xaDF1M09YeGYyU1BNNWtZdjFGQUdYX0hReERVQzVzTUhscmtGQ3lNbTZJcVNtdlBIaXB0UEF4NzJfMzhyamNnYQ?oc=5",
+        "pubTime": "2026-12-05 07:02",
+        "source": "news.google.com",
+        "titleZh": "晶片巨頭台積電宣布一項令人意外的1,000億美元美國投資計畫，正值川普造訪亞利桑那州一處大型建設工地之際——福斯商業頻道",
+        "descZh": "晶片巨頭台積電宣布一項令人意外的1,000億美元美國投資計畫，正值川普造訪亞利桑那州一處大型建設工地之際&nbsp;&nbsp;福斯商業頻道"
+      },
+      {
+        "title": "TSMC says it will boost US investment by $100 billion as Trump breaks ground on Arizona expansion - Reuters",
+        "desc": "TSMC says it will boost US investment by $100 billion as Trump breaks ground on Arizona expansion&nbsp;&nbsp;Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYm5lTTVLMzRxbmZQQXNUSkJQZER0bkRYZktnUFhYcVA4LUpoZXZ5UG1uLUdiaWdQb1RuNTF4bXU4amt5QnBHaHNwakMtZi1xS3pjdnV5MEpZOHNjY1Ztb2lwa0g5d3dvTDI5VkNoX1pvVzN3S1RwSEJTalNaY3VCUDNTNGl3M2cyeS1nQlRwYTliaXNqM3JtcXlOX1N0aWF1blMzNnMyUHdHUDNfc3p3aFdzYUdScnpnaVBJ?oc=5",
+        "pubTime": "2026-12-05 06:52",
+        "source": "news.google.com",
+        "titleZh": "台積電表示將增加1,000億美元的美國投資，適逢川普為亞利桑那州擴建計畫舉行動土儀式——路透社",
+        "descZh": "台積電表示將增加 1,000 億美元的美國投資，適逢川普為亞利桑那州擴建計畫舉行動土儀式&nbsp;&nbsp;路透社"
+      },
+      {
+        "title": "Trump says TSMC investment shrank under Biden. It actually grew - Fresno Bee",
+        "desc": "Trump says TSMC investment shrank under Biden. It actually grew&nbsp;&nbsp;Fresno Bee",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WLVVPTkVUT3dMY1JhQ2NrV28xN3o0T01aUkkxMGhZbThVVHBXR0pqcDBqdFQ2OHptWFdudGFiTW1TUk1EVWktZkdiaUpUeWdCUWE3MFpVQWg5S3k2bTNwMzdQTWRnMEZ0TjNPZjBpTFZFaWpYU2NwaHBiLUlqLTA?oc=5",
+        "pubTime": "2026-12-05 06:51",
+        "source": "news.google.com",
+        "titleZh": "川普稱拜登任內台積電投資縮減。實際上卻有所增長——《弗雷斯諾蜂報》",
+        "descZh": "川普稱台積電在拜登任內投資縮減。實際上卻有所增長&nbsp;&nbsp;《弗雷斯諾蜂報》"
+      },
+      {
+        "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+        "desc": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
+        "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+        "pubTime": "2026-12-05 06:26",
+        "source": "feeds.bbci.co.uk",
+        "titleZh": "前川普顧問約翰·博爾頓因不當處理機密資料而入獄",
+        "descZh": "川普的前國家安全顧問因將涉及高層簡報及會議的日記內容分享給家人，被判處六個月徒刑。"
+      },
+      {
+        "title": "Trump cites $365 bn TSMC Arizona investment, company says $265 bn - Beinsure",
+        "desc": "Trump cites $365 bn TSMC Arizona investment, company says $265 bn&nbsp;&nbsp;Beinsure",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbFJNaUpDSGY2Ul9LMFBWTWhQRlNMZG14Ukp6ZHlYQU1oQmgxRTFMak03Z0ZPMjJFS1lIVElJd3FsQVhCa3pmN1ByeDdrWV8wbWNJM296bTZ2d0cxQkZidUJuNXZNZFZUUDBadTZoVWFIRk5KN1dMaHhNTDhxaVY2cEFoQkdwcFhYakI1Y05LN3pWZG8?oc=5",
+        "pubTime": "2026-12-05 06:16",
+        "source": "news.google.com",
+        "titleZh": "川普提及台積電在亞利桑那州的 3,650 億美元投資，該公司則表示為 2,650 億美元 - Beinsure",
+        "descZh": "川普提及台積電在亞利桑那州的 3,650 億美元投資，該公司則表示為 2,650 億美元&nbsp;&nbsp;Beinsure"
+      },
+      {
+        "title": "See Trump's visit to TSMC in Arizona for groundbreaking - azcentral.com and The Arizona Republic",
+        "desc": "See Trump's visit to TSMC in Arizona for groundbreaking&nbsp;&nbsp;azcentral.com and The Arizona Republic",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTmNnTXlmQV9wX2JheTZ4c3RjbW54V0F6MEs4eFNyVmJOa2dpZDhlYTNRRGkxODF1Zm1Zb3JxSU82VXBTeWVFZExsYnpkeF80ZFNYdEh5VkVPdTcxQzNoTHI3elMyb1dtTGEyN2JQRFlRSjAtWXJfdE9kaHJKYVZ3WG9WQnZJU0ZyUUc3YUN1R3BPRlJIejAtYkxVYXNYZU1uR2dhRGw3TVVvUXNfRjFVQ0VGRHl0NkpqZ1VtclV6S1VuZw?oc=5",
+        "pubTime": "2026-12-05 05:59",
+        "source": "news.google.com",
+        "titleZh": "請參閱川普造訪亞利桑那州台積電參加動土儀式的相關報導——azcentral.com 及《亞利桑那共和報》",
+        "descZh": "請參閱川普造訪亞利桑那州台積電參加動土儀式的相關報導——azcentral.com 及《亞利桑那共和報》"
+      },
+      {
+        "title": "Trump posthumously pardons jazz legend Billie Holiday",
+        "desc": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics.",
+        "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
+        "pubTime": "2026-12-05 05:55",
+        "source": "feeds.bbci.co.uk",
+        "titleZh": "川普追授爵士樂傳奇人物比莉·霍利戴特赦",
+        "descZh": "這名爵士歌手因持有毒品被定罪，時隔近80年後，川普對其予以特赦。"
+      },
+      {
+        "title": "Trump touts US lead in AI race with China as TSMC pledges another US$100 billion - South China Morning Post",
+        "desc": "Trump touts US lead in AI race with China as TSMC pledges another US$100 billion&nbsp;&nbsp;South China Morning Post",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcGtKWm8tUXJoakE2cHl6cUZjN3YxZEFja0dhNElqcjMtd0lsRlZYOHVRS3ZWLVRLdGw1VHNuSnF1SlVJdHhxeVRNLS1LTHV5blpMUjU1S1ZNSnNqeVlXOW5MVll1bzRuS0hvdTR1SkJjR0l4RmRmZTZRcm8yaUhjMGVwN3k4ZGJ3NGZkc21mb3B6QlgtZGtvMVB2eEpuZFc5aFItSnlxbFJaZmhXYzlBT0pXONIBswFBVV95cUxPRmNWVUVRV1BVNlUwV1pxR29fYzJxZ3hhYm5oNWE5dGVaRVl5ei1xbWFOYjNVbjdaMUNKUUE0Y1BWS1c4NlBDbXNrRkZ2ZnJ0aTFuU0VwVXM0clhvd3BEMl9jTXAyeGhGZnIxQ0JMdE9KNV9sMjJWZ1dFRTZkUHJTWHczUHp4UHROcmQ0b0xqRENxSVBYZXJrWS0yRHh1czVEdzhPVzZoYXBiTjdxbldtN2dSZw?oc=5",
+        "pubTime": "2026-12-05 05:52",
+        "source": "news.google.com",
+        "titleZh": "川普宣稱美國在與中國的人工智慧競賽中領先，台積電則承諾再投資1,000億美元——《南華早報》",
+        "descZh": "川普宣稱美國在與中國的人工智慧競賽中領先，台積電則承諾再投資1,000億美元&nbsp;&nbsp;《南華早報》"
+      },
+      {
+        "title": "Trump joins TSMC groundbreaking for Arizona chip campus - Al Jazeera",
+        "desc": "Trump joins TSMC groundbreaking for Arizona chip campus&nbsp;&nbsp;Al Jazeera",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSHltSUhrSjBMVzBMcDFHcU8wUFZTZV9YV1JrdlB6X0RKNE81RWNHMEFBVnZMSFNSU2x6dXlmMzJqQTExT3NRZnBtb01BcjhBMWJxWFVveFBraVhoSUdESDZGQ2NaS1dJVEoxX0lNWFhxTHZBZXlQdzNRSEJGOEtZdWNqWm1HdmxSNXRxME5SMXFYS3ktMUFBOUZzQ1lYdHNm0gGmAUFVX3lxTFAtQTA5ZmRfWHEwM2o3VTNPNzFONjZjQXR1UVdDbWlnY2tEOE1HdnIxOXJkLVFIaXJURnR2NFpnVUlUR20tdTQwRHV4LXo5amtBR3poSjUxWWZrclBFVVBqZlltZjBYOU5WX3V5OUkyT0FOTVBUZFhmVmRLLTdaOFkyazcwSUxwYTdVaHJtcDVXbGNLcHh1ZXU0emszY3RlQkR2d0dyeVE?oc=5",
+        "pubTime": "2026-12-05 05:17",
+        "source": "news.google.com",
+        "titleZh": "川普出席台積電亞利桑那州晶片園區動土儀式 —— 半島電視台",
+        "descZh": "川普出席台積電亞利桑那州晶片園區動土儀式&nbsp;&nbsp;半島電視台"
+      },
+      {
+        "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress - BBC",
+        "desc": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress&nbsp;&nbsp;BBC",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LZm1tS3kxeVZfdDdHWlJRWXVNNC05aW1oQWRHcXpIR2pDTWpDYU1IOGhOR0tXMXpkdkNkSldhZXUxTkVXVUdxaDAySzU1N0R5cE94S2JzQnVDX1U?oc=5",
+        "pubTime": "2026-12-05 05:13",
+        "source": "news.google.com",
+        "titleZh": "英偉達執行長黃仁勳在國會接受嚴厲質詢的隔天，川普為其辯護 —— BBC",
+        "descZh": "英偉達執行長黃仁勳在國會接受嚴厲質詢的隔天，川普為其辯護&nbsp;&nbsp;BBC"
+      },
+      {
+        "title": "Trump Visits TSMC Chip-Making Plant in Phoenix - The New York Times",
+        "desc": "Trump Visits TSMC Chip-Making Plant in Phoenix&nbsp;&nbsp;The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSHRCUDYtWURJWVlGZlBRcWxZc0oyb1htWkQxbnY0aThEY2RCaGRlYVFVWlRFemFmSFZsSjdtQUxFV28yblBVaU40bFNYR0xBXzJWcTRpZ2ZJNUtLMHdHWl9mMWUxX3JzZXlad1JUZ0p5eWNHRGVOSE9QdzJSREh6Qk1RSm1WQVgzRFVEampB?oc=5",
+        "pubTime": "2026-12-05 05:06",
+        "source": "news.google.com",
+        "titleZh": "川普參觀位於鳳凰城的台積電晶片製造廠——《紐約時報》",
+        "descZh": "川普參觀位於鳳凰城的台積電晶片製造廠&nbsp;&nbsp;《紐約時報》"
+      },
+      {
+        "title": "Trump visits TSMC chip plant in Arizona, says groundbreaking marks 'seismic shift' for US - WEAR-TV",
+        "desc": "Trump visits TSMC chip plant in Arizona, says groundbreaking marks 'seismic shift' for US&nbsp;&nbsp;WEAR-TV",
+        "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxPbXBxS1FSVFJDZXhjMUZFM0xMU091bEprd2xyRHc2QXNMS3ZRRUN0TlNULVE4SU9HbXZack1Ndjh0M3REVElOX0RFOVc5OFpJWk1TZ3prWDV4UG44cGx3Q3dMV1ZqYmRkaVQ0U2VxN0hITUdkSEpUV0paekJJX0d5NGhKV2tYeXZPS3IxdDJvQ2h3bEVkSTBfV1VKV0MxYWF6SUladUs5YnJBQnRzb1NKTUgtYzVnbFY3cXVnZC1mUnRXc0xSVjFGcU9qQ2lOYzlvaU9QeDM3MEZ5OF9XZjlCcjlINUtmcTYyNkJLUmJpbjRNd0FjQ1lJdXQ5YVRlcVEwanJTQnRkSVBNV3JETmZLUjF4VmluUktVbUp4dGN0cE9yRkExbVhWS2hRNnBXOHQzZEZLVVdsTzdZSW5peTczcDkwWER6eXA3c1ZVcE9jamxRX2hvVUV2YktXbHVlSUkwZlh4QXQ5LThQNHdaNlNkTmp6d3A0S0tkc0VLd09uVTJ2VUFqNXhqazcyQmE3Zw?oc=5",
+        "pubTime": "2026-12-05 05:00",
+        "source": "news.google.com",
+        "titleZh": "川普造訪亞利桑那州台積電晶片廠，稱動土儀式標誌著美國的「劇變」——WEAR-TV",
+        "descZh": "川普造訪亞利桑那州台積電晶片廠，稱動土儀式標誌著美國的「劇變」&nbsp;&nbsp;WEAR-TV"
+      },
+      {
+        "title": "Trump visits Arizona as TSMC launches next phase of $265B investment - KBTV Fox 4 Beaumont",
+        "desc": "Trump visits Arizona as TSMC launches next phase of $265B investment&nbsp;&nbsp;KBTV Fox 4 Beaumont",
+        "url": "https://news.google.com/rss/articles/CBMiswNBVV95cUxNd3pseHBPS0ttSDhnaVV6T0QtTm81MXNxXzZqTGNUNEkyMWNQZER4MUNWVUFRYV9POHdReG11YjE3Z2dEX2NhY2FoZWlJRklrWlpBdU9oYkhaX2dUNHlnVHI3UGRfZDRZUHVZV0k2WVlDYVBuUi1EcFQ2SUlWWFVqbUJmVDVjWUkxTnNmZUhVYmw4RzlsX3ZZVG1MbHJ5SGhWQ0RkRWZrSU1FcnJnZjE1QWhYSTNDa3c1OXk2d2FXZ0Q1a3laeFRhRmJDXzhPUVllUUJ3VGxWSzJ0U1RKUkdKaEZWbzk3ZkhfazhJaGpPemdUSnVrVVFaWXFzeGh0N2FLck1pQl9oczZteGVrdklkVnk0Vk1kbzdhc3NJTlBRNHBVeTJmR19OVFpvdk9renBzS3RKeFdNSTVvbUJ6VXlqU2ZfUEFTLWt2ZmpJeUxJOVVkSGpTZFk0MmRGZ1JJMFV3QWIzX1ZnSnUzRThSUUZuTnYydkRTQmRnWWJFeGxrell0SzJ5UGNpU29vWXdkYWd1aUNfWmlTNjhsdEtCLVd4N0UyUV9rMi1keWNhOXZyRmFlTFE?oc=5",
+        "pubTime": "2026-12-05 04:58",
+        "source": "news.google.com",
+        "titleZh": "台積電啟動 2,650 億美元投資計畫的下一階段之際，川普造訪亞利桑那州 — KBTV Fox 4 博蒙特",
+        "descZh": "台積電啟動 2,650 億美元投資計畫的下一階段之際，川普造訪亞利桑那州&nbsp;&nbsp;KBTV Fox 4 博蒙特"
+      },
+      {
+        "title": "Trump Attends Semiconductor Groundbreaking In Arizona - WBZ NewsRadio 1030",
+        "desc": "Trump Attends Semiconductor Groundbreaking In Arizona&nbsp;&nbsp;WBZ NewsRadio 1030",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTWFVaFZTN3B5TEhNWXFkbGJ4bVVmTW1TUU9iSWZnUXl3MFA4SWRTQVZmdk40WUJndlpTdWlmMWRteE0xTnJkdVhSa0VheGo1NThSbXp3bXl6QXFEV3AxaktDeGU1WXBZc2E3SGNMcDZhczUzTXo4LWt3eDdzY0h3bXNCYXR6NkE3QXdhYWdxYnN6ZGpzelFJTGVaWnF2WHVZMnNFWmpvTnQ?oc=5",
+        "pubTime": "2026-12-05 04:26",
+        "source": "news.google.com",
+        "titleZh": "川普出席亞利桑那州半導體廠奠基儀式 - WBZ NewsRadio 1030",
+        "descZh": "川普出席亞利桑那州半導體廠奠基儀式&nbsp;&nbsp;WBZ NewsRadio 1030"
+      },
+      {
+        "title": "Trump, Cook, Su Break Ground on TSMC's Arizona Expansion - The Tech Buzz",
+        "desc": "Trump, Cook, Su Break Ground on TSMC's Arizona Expansion&nbsp;&nbsp;The Tech Buzz",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUGtXSFhvdlBMdm5WMzlUWHhQSV9qYkZ1YXRGNTluWjBScmpqTU5TQnl1LVNpOFpFeDJPZV93eGJLU1FjbU1kdGxKMzRlalNzNm0zd2RUTWEtSHFOS2ZOTXRJeEM1WWhyMkNfUklRSlJEc1VObXFwSWNTLS1PUnBpY0pBNmJvMFF1dzN4UE4xSHY?oc=5",
+        "pubTime": "2026-12-05 04:06",
+        "source": "news.google.com",
+        "titleZh": "川普、庫克、蘇為台積電亞利桑那州擴建計畫舉行動土儀式 —《The Tech Buzz》",
+        "descZh": "川普、庫克、蘇為台積電亞利桑那州擴建計畫舉行動土儀式&nbsp;&nbsp;《科技熱點》"
+      },
+      {
+        "title": "Analysis: Trump's total backing for Nvidia's boss comes with stark political risk",
+        "desc": "The president’s support of Jensen Huang, writes Anthony Zurcher, is out of step with many in his party - and could even shape his legacy.",
+        "url": "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo?at_medium=RSS&at_campaign=rss",
+        "pubTime": "2026-12-05 04:03",
+        "source": "feeds.bbci.co.uk",
+        "titleZh": "分析：川普對英偉達執行長的全力支持伴隨著巨大的政治風險",
+        "descZh": "安東尼·祖切爾（Anthony Zurcher）寫道，總統對黃仁勳的支持與黨內許多人的立場不一致——甚至可能影響他的歷史評價。"
+      },
+      {
+        "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech - CNBC",
+        "desc": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech&nbsp;&nbsp;CNBC",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE94bEE2RzZvX3FjaTZvT3FfVWN6dTNYaFdSTkpnWDhzc1dod1E1bW5ScWQ0S0dZQjFxenBIWlBpMjFkaFpyMzJOZ0lsSXp2UnRRb1NObTlfUGlzRW1UUHMxY194VmFCNFdMaVlJMFVUZl9ZSGpxaURDNlVKTG5QUdIBgwFBVV95cUxOeFV3dmNqckxoQXRDdGlaTnJkNXlQeUFuZzFHZEl5U254UzBqR3YyYURZMWZjdUx1VnRwUE9iSTk1ZWhOQ2pybmNOb3JtempJcjdKTkR3a2Rkb0t3LU1pb3FaNHBrVU56QldHWm1QXzVaQ09ZUzNiNjRGZTc0X2J6VVV1Zw?oc=5",
+        "pubTime": "2026-12-05 03:08",
+        "source": "news.google.com",
+        "titleZh": "台積電在川普演說前夕，為亞利桑那州晶片製造擴建計畫追加 1,000 億美元投資 - CNBC",
+        "descZh": "台積電在川普演說前夕，為亞利桑那州晶片製造擴建計畫追加 1,000 億美元&nbsp;&nbsp;CNBC"
+      },
+      {
+        "title": "Trump heads to Arizona as TSMC’s $265 billion chip investment promises thousands of jobs - The American Bazaar",
+        "desc": "Trump heads to Arizona as TSMC’s $265 billion chip investment promises thousands of jobs&nbsp;&nbsp;The American Bazaar",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYTJTa2paTDFLQUwzU3NBUUlhb1ZzbUpudE1taTNsbzZWbXpRTG4xTkxFQ1dzdTZxTDVXNWUwRlN1WnhENEc0OWNCN1VOamxLMjRaM1ZSQ3ZpYjJjOTZfR1Rsd2Zzdl96VDY2SnJCT0xZblFFczdscUQ2aGZsSEFiSHZReEtxUC0tSG0zX3BKUmhuX3ljdnBkcVZLa1ZfdmNOT2ppcTNRNER6dXdxWW40RzhB?oc=5",
+        "pubTime": "2026-12-05 02:31",
+        "source": "news.google.com",
+        "titleZh": "川普前往亞利桑那州，台積電 2,650 億美元的晶片投資預計將創造數千個工作機會 —— 《美國集市》",
+        "descZh": "川普前往亞利桑那州，台積電 2,650 億美元的晶片投資預計將創造數千個工作機會&nbsp;&nbsp;《美國集市》"
+      },
+      {
+        "title": "Trump allies are ‘already doing the math’ on president being impeached over Nvidia scandal: report - Yahoo",
+        "desc": "Trump allies are ‘already doing the math’ on president being impeached over Nvidia scandal: report&nbsp;&nbsp;Yahoo",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaWN4R3kwcFZuVlhqTEphcXFJclZMakJnQ2xIRlFsTmRTME93VFRJMHNscXpLTS1QeXlWSFNZY2NheGtUemNSWVNockRDd2puMEx3U0hJOFpBTVpXOHd4VWYzTG96UkREeGNCbU8zbzh0QWgzVjVVZTFVYVl2RjVqYmFHQmF0emxIZjMzNmJMVl9FVDRWdlE?oc=5",
+        "pubTime": "2026-12-05 02:19",
+        "source": "news.google.com",
+        "titleZh": "報導指出，川普的盟友們正針對總統因英偉達醜聞遭彈劾一事「開始盤算」——雅虎",
+        "descZh": "報導指出，川普的盟友們正針對總統因英偉達醜聞遭彈劾一事「開始盤算」：雅虎"
+      },
+      {
+        "title": "Trump accused Taiwan of 'stealing' US chip business — now he's breaking ground on Taiwanese giant TSMC's $265B bet - Yahoo Finance",
+        "desc": "Trump accused Taiwan of 'stealing' US chip business — now he's breaking ground on Taiwanese giant TSMC's $265B bet&nbsp;&nbsp;Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOa0x3dGZjeGxWVklKUW0yT0xkbml0Y1dfWGIxMVppd29qWDdMN2tVTy12aU5ya2o1cHR1NFh1Y05XeHNsOGtUWlo2aGpsOGY3Rm4za3Z5OHA3SHpjZW41ZlhpSnNRTXBLc050a3RVNkRRLWhqUHF5QjJRbk9adWJTLTdBUDltQUtLWmhYcVh4amdlX2R5Vkw0Sg?oc=5",
+        "pubTime": "2026-12-05 02:05",
+        "source": "news.google.com",
+        "titleZh": "川普曾指責台灣「竊取」美國晶片業務——如今他卻為台灣巨頭台積電這筆 2,650 億美元的投資案舉行動土儀式 - Yahoo 財經",
+        "descZh": "川普曾指責台灣「竊取」美國晶片業務——如今他卻為台灣巨頭台積電這筆 2,650 億美元的投資案舉行動土儀式&nbsp;&nbsp;Yahoo Finance"
+      },
+      {
+        "title": "Pentagon to Allow Chinese Critical Minerals Despite Trump Ban - Bloomberg.com",
+        "desc": "Pentagon to Allow Chinese Critical Minerals Despite Trump Ban&nbsp;&nbsp;Bloomberg.com",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUlAzTEMzZEhkV0xFRHAxOFQ4VlZWT0tYaTEzX1E5dVIzR0l2ZXRVYjIyX0hoWU8xMHM2QUdiclhQR0I5X0Qzcm5aQzR4TDlPSzRnbEQ2VmVMaGlDT1ZHLS1qU0lkRTQzZDVaMzZ6a2M0aGVBbVhCQ2RZODZlbEhkeG1fQzVueEUtd2pyUHJYU1Z2LS1YdWxlRnlpY0xrcUIxNFBHLUE2aExSRjc0dExNQ2NR?oc=5",
+        "pubTime": "2026-12-05 01:57",
+        "source": "news.google.com",
+        "titleZh": "五角大廈將允許進口中國關鍵礦物，儘管川普曾下令禁運 - Bloomberg.com",
+        "descZh": "五角大廈將允許進口中國關鍵礦物，儘管川普曾下令禁運&nbsp;&nbsp;Bloomberg.com"
+      },
+      {
+        "title": "Trump Says TSMC Will Build Another Semiconductor Plant in Texas - m.news.sbs.co.kr",
+        "desc": "Trump Says TSMC Will Build Another Semiconductor Plant in Texas&nbsp;&nbsp;m.news.sbs.co.kr",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMDdwZWJXeXdYRjloalNhLXZuT3lqeFF0LVVIU1dNdlZZTExZMHoxZkE4WjlVTWREa2VaZGVYU2tQeFh6cExMWS1abERYdmQ0cU1KT2d4ZGl5ZEZMeHNrcUJNRTAzSFBXUklZU2E3LWxCQU9GdFZmelBNNHVpVXFzVnhBZGM4bkY0cVZKb0RtRWhEbTN5SXl3UzdJWWFqUQ?oc=5",
+        "pubTime": "2026-12-05 00:41",
+        "source": "news.google.com",
+        "titleZh": "川普表示台積電將在德州再建一座半導體廠 - m.news.sbs.co.kr",
+        "descZh": "川普表示台積電將在德州再建一座半導體廠&nbsp;&nbsp;m.news.sbs.co.kr"
+      },
+      {
+        "title": "WATCH LIVE: Trump defends his foreign policy legacy at Reagan National Defense Forum - PBS",
+        "desc": "WATCH LIVE: Trump defends his foreign policy legacy at Reagan National Defense Forum&nbsp;&nbsp;PBS",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMHRLZi1UeUJ2dUFhZzhhY2xTdVVJNnhQaFd1Z2lYQ05QaHU4RWtZWXl5UFpEZXRtajhrbTZPakxZandSV0wteF9jRjFmVExvU2p0X3pVWXV3cmhvbWZRbllGNkxvUVd0dnBsV3hweUlYZFBVbmQzTkxJY1ZVdGw2RmRTUjdfSndfRzUzMXlsYkdNdUdxX1cxODBYWThZU3Z3RGE4THk3cm1LeFYtUGdyWDJWSlEwSG5tU3E1S2FB0gHDAUFVX3lxTE91Z0REZWxxYXBxTEZ3ODRLb3JqU1p6SmdBUmVMbDM0cW15bExGUFI4UXM4Q25EQkljXzEtM3R3Rzd1eGlsOVpaUmFfUGowNHk4TmRBSTZnVmdNUlF2MDVCTTlTSl9YM21kV2JzRDJmLVB5ODF1ek4wQVR6M190dFBhc2djbFo5c3hWYnA1cHoyTDdxdkdLQThicndFVkVLLVV0bGtURmhybTR2WVY5U3AzY09WRUo0RjZjUjE5RlNQX25VZw?oc=5",
+        "pubTime": "2026-12-05 00:36",
+        "source": "news.google.com",
+        "titleZh": "直播觀看：川普在雷根國防論壇上為其外交政策遺產辯護 — PBS",
+        "descZh": "直播觀看：川普在雷根國防論壇上為其外交政策遺產辯護&nbsp;&nbsp;PBS"
+      },
+      {
+        "title": "WATCH: Trump speaks at Arizona computer chip factory groundbreaking in wake of Nvidia scrutiny - PBS",
+        "desc": "WATCH: Trump speaks at Arizona computer chip factory groundbreaking in wake of Nvidia scrutiny&nbsp;&nbsp;PBS",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUUJaaGIyNVhrSFZydWh6OXZHMGtvWGdjdlZzUjdwZHFmSWVVd09VeGVfVHdFcEo4cDdraDltcXpGVTlldWZVRTUzQi1kTkVRR1FnUVFPc3VxWmhWVFhDWTJQVHBTS3BSbGgyNTVvTEFIczJoS1hzZFBDMlN3NmViWFRVSmRZcUFETVVIMjlteENrZjBxVkcybEhiV3prZmR4dkFYc1dGWlNHaTQ1c1VDQ0JjNldJdDZTYkVlekVwNkNaV1h1MHdZMUN3SVhzLXctM2fSAdcBQVVfeXFMT0JWaEo4VU9XcjdTdXpCenVlRXV3T1FlVmk0ZnE0TUVZLXAtVF9GQmhvR3Q0NENBd2tjT0YwTmM5a2FUdzd5SkYyX2t4aVkxb2RtNzNtcUNoY2pESDlmYkRfbWc1QjZIZGZsc0RiTThraWZaazJyeThpa2hfMGsyTDVzb3hPY2x0SXFqR1hxOC04RmpYNm5LQ2pTTEhPbUlqT0dvenN3eEcxTzhEZHlReHJRU1p0ZjZUYWtqX0dtbEZJaklnUjRETC1iMXExSTRZQ0tSLW14TGM?oc=5",
+        "pubTime": "2026-12-05 00:35",
+        "source": "news.google.com",
+        "titleZh": "影片：在英偉達面臨審查之際，川普於亞利桑那州半導體工廠動土儀式上發言 — PBS",
+        "descZh": "【影片】在英偉達面臨審查之際，川普於亞利桑那州半導體工廠動土儀式上發言&nbsp;&nbsp;PBS"
+      },
+      {
+        "title": "Trump Mentions Possible Additional TSMC Expansion in Texas, Stresses Domestic Manufacturing at Arizona Groundbreaking - BigGo Finance",
+        "desc": "Trump Mentions Possible Additional TSMC Expansion in Texas, Stresses Domestic Manufacturing at Arizona Groundbreaking&nbsp;&nbsp;BigGo Finance",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XYnM1V0xTWHRxX2JNa24wVDFNUHFYN3FzUUVPblhOYTZzNUpvdW9mOFdyQ1hIazdtUldsQ1dNZ0R2U2haS2NRbHktQjNocGxuTWs1ME51ZVVlWGd1ZXhPRTkxRE9TNmZWalFYTkxfck5ReDBrMHc?oc=5",
+        "pubTime": "2026-12-05 00:25",
+        "source": "news.google.com",
+        "titleZh": "川普提及台積電可能在德州進一步擴張，並在亞利桑那州動土儀式上強調國內製造 - BigGo Finance",
+        "descZh": "川普提及台積電可能在德州進一步擴張，並在亞利桑那州動土典禮上強調國內製造&nbsp;&nbsp;BigGo Finance"
+      },
+      {
+        "title": "Trump says TSMC will probably build chip plant in Texas - Chosunbiz",
+        "desc": "Trump says TSMC will probably build chip plant in Texas&nbsp;&nbsp;Chosunbiz",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSW01aG1ZYnB6TlNqQW9hTThJbjhXVDZhd3lkTWRXVE5UbGhkWkIzZjNUZFhlLUxkUVcxVDdFc2VrWElPLUVYbERyb0lQdC10WnZzRjZkTW94Y1F5SmY3WGJjSnY0c1JySzNTN3BDbzNuVk5KcXlncmhDRDJXWkVpc2tsNXZSUmNx0gGcAUFVX3lxTE9VVThRLWdYNWY0Uk9RRXl2el9Jczl6VkZpNDBtNW9UUmJ0RVVXOUhLd0JhbFU3Vy1rcTgtV0RqYUF4a0ZWNWt0ODRoVFFWQUxUSVoyaVpaWVdPcVhnb3JNMldHbFV1QUsxRXE2MEwwYjd1RHhvaXE3N05fUjQ2TnR5THE1UmJMM25xUXB5SHkxVFR0ekw2eG4zTDJ3dQ?oc=5",
+        "pubTime": "2026-12-04 23:58",
+        "source": "news.google.com",
+        "titleZh": "川普表示台積電很可能在德州興建晶片廠 — 朝鮮日報商業版",
+        "descZh": "川普表示台積電很可能將在德州興建晶片廠&nbsp;&nbsp;Chosunbiz"
+      },
+      {
+        "title": "Trump Plans Visit to TSMC Arizona Chip Expansion - Demokratis.co.id",
+        "desc": "Trump Plans Visit to TSMC Arizona Chip Expansion&nbsp;&nbsp;Demokratis.co.id",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBfdjZDZ0IyOVhKQlR1bERIbjRXc1RLb1pQQnV4SHZOaTg3dlJPMG1jZEZjWklVa0JsaGtlU3daOU5lOGQ1VmtibzRCbE1DODhpMHZQVGo1VkxVYkxVU3RVWlFDdE45WEhUZGlSX1FYOA?oc=5",
+        "pubTime": "2026-12-04 23:35",
+        "source": "news.google.com",
+        "titleZh": "川普計畫造訪台積電亞利桑那州晶片擴建廠區 - Demokratis.co.id",
+        "descZh": "川普計畫訪問台積電亞利桑那州晶片擴建廠&nbsp;&nbsp;Demokratis.co.id"
+      },
+      {
+        "title": "Trump Visits TSMC Arizona Site as US Expands Chip Production - Limapagi",
+        "desc": "Trump Visits TSMC Arizona Site as US Expands Chip Production&nbsp;&nbsp;Limapagi",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5rc250QUxac1ZUbHJjaS1zM1RzTm1mWEZVRGdVUVpWdWJZSGpEQ0tjRHZ1Um1Pc1FxaE9tVXczS04ybEVwWXNkV20yS0hlc3o0V0VXV1loeEstWE1mTW5HU1N1VWpRSmt1N1k2dg?oc=5",
+        "pubTime": "2026-12-04 23:31",
+        "source": "news.google.com",
+        "titleZh": "美國擴大晶片產能之際，川普造訪台積電亞利桑那廠區 - Limapagi",
+        "descZh": "美國擴大晶片產能之際，川普造訪台積電亞利桑那廠區&nbsp;&nbsp;Limapagi"
+      },
+      {
+        "title": "TSMC says it will boost U.S. investment by US$100 billion as Trump breaks ground on Arizona expansion - BNN Bloomberg",
+        "desc": "TSMC says it will boost U.S. investment by US$100 billion as Trump breaks ground on Arizona expansion&nbsp;&nbsp;BNN Bloomberg",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYUFmZzJYcHF0TlJYMi1ZZEVRNW9DaWRjcFBianV2LTMwdk5VS1RmTTUzZE82Z1NKNGJsRVd3ZGFNNm9sMkZUWHRYVWNobzhueUN4bUZrVWZnUUJQSXBES0lNN09nS0MzYUozU3FkRGhqaFBDVDR6VUVqMDhBZVVydy1LbHhJOGQzVHYyMmZIU056NjFfYkl4WUxiUTYxVU9PdW9rV2xqUGk0LWxsN1NQNUR2RzFUZjh6LVp6NkgxQWNMaHFtUnZMRHNTRGRNM1Z2Qk1MWmN5aw?oc=5",
+        "pubTime": "2026-12-04 22:34",
+        "source": "news.google.com",
+        "titleZh": "台積電表示將增加1,000億美元對美投資，特朗普為亞利桑那州擴建計畫舉行動土儀式 - BNN彭博社",
+        "descZh": "台積電表示將增加1,000億美元的美國投資，適逢川普為亞利桑那州擴建計畫舉行動土儀式&nbsp;&nbsp;BNN彭博社"
+      },
+      {
+        "title": "Latest on President Trump's visit to north Phoenix microchip plant - KBTX News 3",
+        "desc": "Latest on President Trump's visit to north Phoenix microchip plant&nbsp;&nbsp;KBTX News 3",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeHJhajJPVmtGNEd2a1lURWc4SVpJSVAzVEFOVGh0TUdoM0FKZ2MyY3ZjdUtIc0dTVk1tenk0MU1NSnV0ZzM4NzE4bkZLSmNZSC1HalBJRkZzUUNtQkRKNmVKN01fT0xIb0hqLTRVVy1FU1JuU043R21SSG1UU2ZVYXVuUUU0LVlaVXlKMWI3TUlLSXkyby1YeWpvcmNzODQ?oc=5",
+        "pubTime": "2026-12-04 22:24",
+        "source": "news.google.com",
+        "titleZh": "關於川普總統訪問鳳凰城北部微晶片工廠的最新消息 — KBTX News 3",
+        "descZh": "關於川普總統造訪鳳凰城北部微晶片工廠的最新消息&nbsp;&nbsp;KBTX News 3"
+      }
+    ]
+  },
+  {
     "date": "20261204",
     "fetchTime": "2026-12-04 04:35",
     "count": 33,
@@ -8038,130 +8405,6 @@
         "source": "news.google.com",
         "titleZh": "中國不會為川普這場輸掉的戰爭買單——《外交政策》",
         "descZh": "中國不會為川普這場輸掉的戰爭買單&nbsp;&nbsp;《外交政策》"
-      }
-    ]
-  },
-  {
-    "date": "20261104",
-    "fetchTime": "2026-11-04 08:42",
-    "count": 13,
-    "articles": [
-      {
-        "title": "Trump Changes Which Canadian Goods Face 50 Percent Tariffs - Legis1",
-        "desc": "Trump Changes Which Canadian Goods Face 50 Percent Tariffs&nbsp;&nbsp;Legis1",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1KU21UbUNMbWFlNlJwSlBKd0JyNXhwcHpFVnBrUmxDaHE0S1Z4TlZJVndZeE4wQVIzaHZWM2RCR0NxRG1oZmdxUGxoS3dkQkFBSXJWTjc0RFZod3haZ0RNazZyWUx0RzNvaG5vY1NjNWJDZmFuSlBMMnJTQTdDZw?oc=5",
-        "pubTime": "2026-11-04 01:38",
-        "source": "news.google.com",
-        "titleZh": "川普調整哪些加拿大商品將面臨 50% 關稅 - Legis1",
-        "descZh": "川普調整哪些加拿大商品將面臨 50% 關稅&nbsp;&nbsp;Legis1"
-      },
-      {
-        "title": "A Democratic Congress could curb the Iran war but not Trump's tariffs, former ambassador says - Fortune",
-        "desc": "A Democratic Congress could curb the Iran war but not Trump's tariffs, former ambassador says&nbsp;&nbsp;Fortune",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBYZXl4MWdyZG1sdUV2VV96cFIycVlnaUxHU1d5dW9rQjlEdnVaWThZb3VGZ3FTOWg1cHBqUzR3VWJNcjRtekV3QnBZOEhVbE1rVlhoX0h3YXBLbmY2ZWl1bnRTa2ZhZ0diaWNQZF9IRmdCV0U?oc=5",
-        "pubTime": "2026-11-04 00:53",
-        "source": "news.google.com",
-        "titleZh": "前大使表示，由民主黨掌控的國會或許能遏制伊朗戰爭，但無法阻止川普的關稅政策——《財富》雜誌",
-        "descZh": "前大使表示，由民主黨掌控的國會或許能遏制伊朗戰爭，但無法阻止川普的關稅政策&nbsp;&nbsp;《財星》"
-      },
-      {
-        "title": "Trump Faces Congress Showdown as Farm Costs and Subsidies Reshape the Agricultural Debate - AgroLatam",
-        "desc": "Trump Faces Congress Showdown as Farm Costs and Subsidies Reshape the Agricultural Debate&nbsp;&nbsp;AgroLatam",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObjl4cVBUbjlPT0R0YVVCbWktYlF6YWd2OVhMN3lXNnRaRERaZVpGV05NRkV6WGh3QkxDNGV2UkNWVkNOclVLbldmejBRTnh5QWlycWY0NU5ySHo5RFhvcjZGc1hkWTlIekhvMEhSZEpDcUlUaGc5cHpZRkRSbHZxTXBOVkhvZnd4YWpwcFlVT3Badw?oc=5",
-        "pubTime": "2026-11-03 21:55",
-        "source": "news.google.com",
-        "titleZh": "農業成本與補貼重塑農業辯論格局，川普面臨與國會的對峙 - AgroLatam",
-        "descZh": "農業成本與補貼重塑農業辯論格局，川普面臨與國會的對峙&nbsp;&nbsp;AgroLatam"
-      },
-      {
-        "title": "Trump to Unveil More Tariffs After Midterms as $40 Trillion Debt and War Costs Raise Revenue Pressure, Say Top Economists - TradingView",
-        "desc": "Trump to Unveil More Tariffs After Midterms as $40 Trillion Debt and War Costs Raise Revenue Pressure, Say Top Economists&nbsp;&nbsp;TradingView",
-        "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQck02RUdYV0NFaWdxd1dtXzFKd1dabk5veEwtNDVpWkdhUG5xejNLRUhKVTJ6RWpDTjZjNGpPSS1WRDdHZENsV0VfUjBsWmc0NnFmTFBXUWlJVmhKY1BDWTFOa19wR3JEU0Y4b09rR2JKckt2NzhOYkYtdDU3c285OFllMzA1UUJhUG5Ra2RtdkhiT0xvMHBSbGQyU0xsRHd2dkIyelZrOTNIYTBMZlluOFlxWmd0T2dPdUpYaHJTX0lob0I5R2V4N0MtZG1EX21lM3FwcGdoZlVUdHoyanNmM2NiTm5FZFhrYUZ5OVN3amgwQjg3eEdzZzJtOUZzaDJJZ2l5MDFMQ1FsUQ?oc=5",
-        "pubTime": "2026-11-03 21:47",
-        "source": "news.google.com",
-        "titleZh": "頂尖經濟學家指出，隨著 40 兆美元國債及戰爭開支加劇財政壓力，川普將在中期選舉後宣布更多關稅措施 —— TradingView",
-        "descZh": "頂尖經濟學家表示，隨著 40 兆美元國債與戰爭開支加劇財政壓力，川普將在中期選舉後宣布更多關稅措施&nbsp;&nbsp;TradingView"
-      },
-      {
-        "title": "Voter voices: Trump's influence on US midterm voters",
-        "desc": "We asked voters whether they supported Trump in 2024, and how his performance in office is shaping their choices this time.",
-        "url": "https://www.bbc.co.uk/news/videos/cqj346nndl0yo?at_medium=RSS&at_campaign=rss",
-        "pubTime": "2026-11-03 18:55",
-        "source": "feeds.bbci.co.uk",
-        "titleZh": "選民心聲：川普對美國中期選舉選民的影響",
-        "descZh": "我們詢問選民是否支持川普在2024年參選，以及他任內的表現如何影響他們此次的投票選擇。"
-      },
-      {
-        "title": "Americans head to the polls for elections that could define Trump's closing chapter",
-        "desc": "The midterms will shape Congress for the last years of his presidency, writes Sarah Smith, but they are also a test of what politics may look like without him.",
-        "url": "https://www.bbc.co.uk/news/articles/cq2d6k4r5n9ro?at_medium=RSS&at_campaign=rss",
-        "pubTime": "2026-11-03 17:29",
-        "source": "feeds.bbci.co.uk",
-        "titleZh": "美國民眾前往投票站，參與這場可能決定川普任期最後篇章的選舉",
-        "descZh": "莎拉・史密斯寫道，這次中期選舉將塑造他總統任期最後幾年國會的格局，但這場選舉同時也是對「沒有他」的政治局勢會是什麼樣子的考驗。"
-      },
-      {
-        "title": "Trump Says Iran Wants A Deal 'And It Could Happen' - Radio Free Europe/Radio Liberty",
-        "desc": "Trump Says Iran Wants A Deal 'And It Could Happen'&nbsp;&nbsp;Radio Free Europe/Radio Liberty",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9OeTc1VE5lcEx0QzNhVlh6TnBVZUhfdi1MR0xZQnJOLWo2U3dHb09ucVhPNXctSTFXNTF6R3EwZEJXSl96SF9zS2FPUWFwcHpHeFVMaGtUckZiaGIydHc1SFMwT3U1R1h5WnMtY2RGUkdtYm1jV2VUMWFB?oc=5",
-        "pubTime": "2026-11-03 14:24",
-        "source": "news.google.com",
-        "titleZh": "川普表示伊朗希望達成協議，「而且這有可能實現」——自由歐洲電台／自由電台",
-        "descZh": "川普表示伊朗希望達成協議，「而且這有可能實現」&nbsp;&nbsp;自由歐洲電台／自由電台"
-      },
-      {
-        "title": "War, tariffs and China: What the US midterms mean for the Asia-Pacific - Al Jazeera",
-        "desc": "War, tariffs and China: What the US midterms mean for the Asia-Pacific&nbsp;&nbsp;Al Jazeera",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcXdSUzdCZE1aZDlWYzNjZ0hTQ1NIclRrN2hvT2trYnM3djdIajN1Nk8zWEViT3FHQ1lPMEJNSDZDR1ZxMUNuS1lMeGM3RVdrckJXZWpERVpzakZVb3htaG1kcC1aNEVuLVhxSVRxUWZPNnd0THU2aF93R0xhdUNUQkM4aGNtMVpyb2FxeWlUZ2V0SWFPcGZOWWRxMG9WeWl2ZDJPR1VyZUluQTdZbUHSAbMBQVVfeXFMTnBxd2VhLVdiSEE4akU0M2FNUUJYT0gtWXIyVnFOM29RTElPVFFGczNaWHAyOFNmMl9UTjgzSlhyOHREaFNXU0dxdldFZXBJSXBWaldWel9rU1IxZ1N4aVd6azVEMXVSczM4Mko2RlBnQTZIWjZXdk95MzdrWlBNdFF4MWw1cnJ3QXJmTXVGbFJZcnFFcFU3VExWbUpNMWlTWnptRnY4YUxjTTdIal8wU0xBeDg?oc=5",
-        "pubTime": "2026-11-03 07:54",
-        "source": "news.google.com",
-        "titleZh": "戰爭、關稅與中國：美國中期選舉對亞太地區的意義——半島電視台",
-        "descZh": "戰爭、關稅與中國：美國中期選舉對亞太地區的意義&nbsp;&nbsp;半島電視台"
-      },
-      {
-        "title": "Trump targets midterm voters with final campaign speech at Reflecting Pool",
-        "desc": "In his last public speech before crucial midterm elections, the president gave a detailed recounting of the Washington landmark's troubled renovation.",
-        "url": "https://www.bbc.co.uk/news/videos/c6m2dg0d7e8ko?at_medium=RSS&at_campaign=rss",
-        "pubTime": "2026-11-03 07:02",
-        "source": "feeds.bbci.co.uk",
-        "titleZh": "川普在「倒影池」發表最後一場競選演說，鎖定中期選舉選民",
-        "descZh": "在關鍵的中期選舉前最後一次公開演說中，總統詳細闡述了這座華盛頓地標建築翻新工程中遭遇的種種波折。"
-      },
-      {
-        "title": "How Trump’s trade policy is handing Asia to Beijing - Fortune",
-        "desc": "How Trump’s trade policy is handing Asia to Beijing&nbsp;&nbsp;Fortune",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWWR6M2dPSURHeDRiNnlycm9fWG9iR3IzU0U1c1R2V2pRYlBEUVNSVDllVDJXMlZiYU13X3drQkpuUVNhT0RPMUotM0tadjFxMlZHVHdqV1d3aXJXREZ5WEF3bzBVZWFMT1VCNjJldGl6SWJUUEpPWmJlS3FkanRlVnFfamk2ZVZMUVE?oc=5",
-        "pubTime": "2026-11-03 07:00",
-        "source": "news.google.com",
-        "titleZh": "川普的貿易政策如何將亞洲拱手讓給北京——《財星》",
-        "descZh": "川普的貿易政策如何將亞洲拱手讓給北京&nbsp;&nbsp;《財星》"
-      },
-      {
-        "title": "If Trump loses control of Congress, what changes for India? The big questions on trade, tariffs and H-1B... - Moneycontrol.com",
-        "desc": "If Trump loses control of Congress, what changes for India? The big questions on trade, tariffs and H-1B...&nbsp;&nbsp;Moneycontrol.com",
-        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNWTVZT1V0ZzZoaFpJNW5hR1Q3MkRtckdwSU9paU96amdxYlJmbTI0NU4yUzUtZHZUQWE1bWdiX1A5Wm95YmdaanQxRm9fYnM2bFlrTzdxRWdRaGhuNHBBTWc0cU92ODZzMnN1NjMyQ2F3RnhjVXo4UkUyYXpKT3ZtcUxoWEJNR3RMSzFFZE1ZLU5CTkhoMmFRVml0YU5PUVAwN1BHbEVtU3UzMWtVN3Y1dHh5S3ZyX2VyTXlhSk56RExjTXU5dVpld1p5MnhMaUV3cUpXX0lrd25tZUFzWFRJT2lfRUFRQ1pCMjMzRFJhX0k1TjRkY3Rz0gH8AUFVX3lxTE90MWZHZXZZTTR1dU9Ebmx2NVBWQjFrVjhSZ25KRWpiTC1leC1jZ0RpRkZ2VUJCa09qSzE2ZlpsWHdaS3ByTUd4bEhHcV90SkJNZFJrUjJkeHRCVTJHcmNWaG42cGl2LWFadUoyQ3QzdU5WT0lNTE15X1oyMTBDRE9tTERnemtoS0U3SjZRV2F1Y0FJVUZsaHZRM180RUJ0WmN3aGx1WFdTMkFKWGhBalNwSm0yS1NSUGNMdW4wVVNndm9yaURLeVpWU05FbU0tZWE1UmxkR3BEWjltOHdpYm4zUEl4MjFxcmhsZXBOT1BtSFBCSXI0VUFWQ3BOLQ?oc=5",
-        "pubTime": "2026-11-03 01:19",
-        "source": "news.google.com",
-        "titleZh": "若川普失去對國會的控制權，印度將面臨哪些變化？關於貿易、關稅及 H-1B 簽證的關鍵問題…… - Moneycontrol.com",
-        "descZh": "若川普失去對國會的控制權，印度將面臨哪些變化？關於貿易、關稅及 H-1B 簽證的關鍵問題……&nbsp;&nbsp;Moneycontrol.com"
-      },
-      {
-        "title": "Trump’s Tariffs Are On the Ballot in Michigan - The New York Times",
-        "desc": "Trump’s Tariffs Are On the Ballot in Michigan&nbsp;&nbsp;The New York Times",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWkFSTFJEWHAwa1plOTZ6ZTdYX1hoV2xDWXIxbEJZY242Q09aQk5xeUQzbjFoNl9udEJ6VDA1amM0VnBiVzdkaGZ5MWUzSDR6SkVKRGpXM2c5TDBlalNoWEx5M28xeExNWFFuSGZUX3RJSWRneERpOFRxUmNsWFFRVV96NGNSSUlqeXhILS1oX243QQ?oc=5",
-        "pubTime": "2026-11-03 00:37",
-        "source": "news.google.com",
-        "titleZh": "川普的關稅政策成為密西根州選票上的關鍵議題——《紐約時報》",
-        "descZh": "川普的關稅政策成為密西根州選票上的關鍵議題&nbsp;&nbsp;《紐約時報》"
-      },
-      {
-        "title": "Trump readies executive push on tariffs, immigration amid midterm risks - Chosunbiz",
-        "desc": "Trump readies executive push on tariffs, immigration amid midterm risks&nbsp;&nbsp;Chosunbiz",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNelRkdDZ4d3FaTGN6N2NBZmZYOExoU0pHNWZ3czFxZ3QxZ2RRaVFoaXk4U3I4Zk5RLW5fc2RaREhVdXA3NlZONXhlcDUwZkV5Ujc2czk4ZFg4OHZCYk0xQ0wwZ1dESWY1aW53SnZYY3p2ZnhQVER4WWlXdEVUNW8teFNvQXhvUGRw0gGcAUFVX3lxTE9kUHRsZmEyNVJMTGg0eWxnVmdsaVR0SjRBa2ozR0dzd19ycldnMHFWRHM3cXJEMlAtZEpRbzNpMFNXUHh3eUQwR0NvdU5oTzQ0OWc2UGFLWGI1RTZLR1dCaEx1bzdTaHNucDZQN0h2OF9yTmRpZnhVU1hrQWV4M2tRa1FYdlg5VC1YTHExMUhscS1BS0hqTzdjMThGeA?oc=5",
-        "pubTime": "2026-11-02 09:51",
-        "source": "news.google.com",
-        "titleZh": "特朗普在中期選舉風險下，準備就關稅與移民問題推動行政措施 — 朝鮮日報商業版",
-        "descZh": "特朗普在中期選舉風險下，準備就關稅與移民問題推動行政措施&nbsp;&nbsp;Chosunbiz"
       }
     ]
   }
