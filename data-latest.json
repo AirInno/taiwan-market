@@ -1987,32 +1987,32 @@
       }
     ],
     "global": {
-      "us10y": 4.94,
-      "us10y_chg": -2.74,
-      "vix": 21.77,
-      "vix_chg": 0.46,
-      "gold": 3789.9,
-      "gold_chg": 0.13,
-      "sp500": 7258.07,
-      "sp500_chg": -1.93,
-      "oil": 81.71,
-      "oil_chg": 0.15,
-      "usdtwd": 33.04,
-      "usdtwd_chg": 0.38,
+      "vix": 26.01,
+      "vix_chg": 11.82,
       "jpytwd": 0.2,
-      "jpytwd_chg": -0.83,
-      "sox": 9228.15,
-      "sox_chg": -4.14,
-      "nasdaq": 24063.38,
-      "nasdaq_chg": -2.53,
-      "smh": 435.76,
-      "smh_chg": -4.32,
-      "tsm_adr": 341.43,
-      "tsm_adr_chg": -7.87,
-      "qqq": 653.69,
-      "qqq_chg": -1.89,
-      "xle": 62.82,
-      "xle_chg": -1.29
+      "jpytwd_chg": -1.31,
+      "smh": 413.49,
+      "smh_chg": -11.87,
+      "us10y": 4.93,
+      "us10y_chg": -1.85,
+      "nasdaq": 23334.34,
+      "nasdaq_chg": -5.81,
+      "sox": 8794.94,
+      "sox_chg": -12.07,
+      "usdtwd": 33.05,
+      "usdtwd_chg": 0.02,
+      "gold": 3750.1,
+      "gold_chg": -0.92,
+      "oil": 77.67,
+      "oil_chg": -4.8,
+      "sp500": 7046.57,
+      "sp500_chg": -4.85,
+      "tsm_adr": 324.26,
+      "tsm_adr_chg": -13.77,
+      "qqq": 632.6,
+      "qqq_chg": -5.89,
+      "xle": 61.79,
+      "xle_chg": -1.66
     },
     "futures": {
       "自營": -1693,
@@ -2050,6 +2050,6 @@
         "融券餘額": 31
       }
     },
-    "us_close_date": "12/10"
+    "us_close_date": "12/11"
   }
 ]
