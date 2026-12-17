@@ -12,17 +12,27 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # 要比對這次推送新增了哪些檔案
 
       - name: 取得最新台股簡報內容
         id: briefing
+        env:
+          EVENT: ${{ github.event_name }}
+          BEFORE: ${{ github.event.before }}
         run: |
-          TODAY=$(TZ="Asia/Taipei" date +%Y%m%d)
-          FILE="briefings/${TODAY}-tw.md"
-          if [ ! -f "$FILE" ]; then
-            echo "今日台股簡報不存在：$FILE"
+          # 台股簡報檔名是「交易日」不是今天，所以寄這次推送新增的最新一份；手動執行則寄最新一份
+          if [ "$EVENT" = "push" ]; then
+            FILE=$(git diff --name-only --diff-filter=A "$BEFORE" "$GITHUB_SHA" -- 'briefings/*-tw.md' | sort | tail -1)
+          else
+            FILE=$(ls briefings/*-tw.md | sort | tail -1)
+          fi
+          if [ -z "$FILE" ]; then
+            echo "這次沒有新增台股簡報，不寄信"
             exit 0
           fi
-          echo "date=$TODAY" >> $GITHUB_OUTPUT
+          BRIEF_DATE=$(basename "$FILE" -tw.md)
+          echo "date=$BRIEF_DATE" >> $GITHUB_OUTPUT
           CONTENT=$(head -c 8000 "$FILE")
           echo "content<<EOF" >> $GITHUB_OUTPUT
           echo "$CONTENT" >> $GITHUB_OUTPUT
