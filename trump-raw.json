@@ -1,5 +1,192 @@
 [
   {
+    "date": "20261217",
+    "fetchTime": "2026-12-17 09:28",
+    "count": 20,
+    "articles": [
+      {
+        "title": "House Democrats assail Trump’s China policy as Congress weighs a new approach to Beijing - The Washington Post",
+        "desc": "House Democrats assail Trump’s China policy as Congress weighs a new approach to Beijing&nbsp;&nbsp;The Washington Post",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdUZyNmo5MVFBaE9MVlZLdFhhSFExTjI5M0JiaE9ubUttejJaX3VXLVNRQ3p4dUlOUU9PSVZ5ZG9lbkZBSmJJS2hzS0R0b2lwWUdnSTItSjhWQ2xQc2JxUmUzMVUtN3NfWUVMOE9MZVE2YTVlRjdGZWFMUVJfZHhzQjkyRktpQm9WZWtzV1kwczBkN3I1UXBTamhnd19zX1BQU1cxOWxsSTJhN1BFdi01OWpkb0djclZsb25OWVR2OThPRTVnZkhoSlFycjBaeFJBTmh6MW5ybw?oc=5",
+        "pubTime": "2026-12-17 08:18",
+        "source": "news.google.com",
+        "titleZh": "國會正考慮對華採取新策略之際，眾議院民主黨人抨擊川普的對華政策——《華盛頓郵報》",
+        "descZh": "國會正考慮對北京採取新策略之際，眾議院民主黨人抨擊川普的對華政策&nbsp;&nbsp;《華盛頓郵報》"
+      },
+      {
+        "title": "Taiwan Semiconductor Soars 5% on Trump-Xi Chip Talks, $22.6 Billion Texas Plant: CEO Cites “Immense Market Demand” - TIKR.com",
+        "desc": "Taiwan Semiconductor Soars 5% on Trump-Xi Chip Talks, $22.6 Billion Texas Plant: CEO Cites “Immense Market Demand”&nbsp;&nbsp;TIKR.com",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVVJqRHRfZ1FHYUdCV1ZDblFraWdTSy05dlExU0tfWG9tQ1lMVTJJSHV3TWpDU3B4LXZOT1MxVUZJOGtfTU9FWnRYdnpvT1MweVF5aERsbHd0LVM4ZmhMVTdRZXhfb1poUTJnMWlVcHlGR2Vlb1pLSkJ3dGZqekpTdGNjdFBpbUpmeWRCOW5KVF9MWWpPU1AtM0VCQTQtemNaMHBPbHhfcEdWMGZMU1BLam12aGhYYUg5M3RUUG9RU0tFd3FFai1HMVlJZERENFU?oc=5",
+        "pubTime": "2026-12-17 07:26",
+        "source": "news.google.com",
+        "titleZh": "台灣積體電路因川普與習近平就晶片議題會談及德州226億美元廠區消息大漲5%：執行長指出「市場需求龐大」 - TIKR.com",
+        "descZh": "台灣積體電路因川普與習近平就晶片問題進行會談，以及德州226億美元廠區計畫而股價飆升5%：執行長指出「市場需求龐大」&nbsp;&nbsp;TIKR.com"
+      },
+      {
+        "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
+        "desc": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
+        "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+        "pubTime": "2026-12-17 05:50",
+        "source": "feeds.bbci.co.uk",
+        "titleZh": "美國最高法院將審理 E·珍·卡羅爾對川普提起的訴訟判決",
+        "descZh": "美國總統於2024年被裁定須因誹謗作家E·珍·卡羅爾，向其支付8,300萬美元（6,600萬英鎊）的賠償金。"
+      },
+      {
+        "title": "China Says Trump Backs Increased US Chip Sales. That Lifted the AI Trade. - Investopedia",
+        "desc": "China Says Trump Backs Increased US Chip Sales. That Lifted the AI Trade.&nbsp;&nbsp;Investopedia",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVWRsTzViRmJGS2loYzYzWGdPb21jbW96a0pYdGZwbThRWnphbHJNbllYQlFZZXpoZXRzZk5mZ283eFEycVd4Yk5Gb1dfMnE2S0ZVZF9GS3BYTHo1ZW1kOUk3UlpQY1p0QUU0azh2UGF4NUNvTzJIay12SW1GZER0VjRudXl4SlBMWDJMemZDZ2RWZ0JZVE5wLVk0eHZLeU9IMUZwMURCcVdMbDJGRXc?oc=5",
+        "pubTime": "2026-12-17 05:13",
+        "source": "news.google.com",
+        "titleZh": "中國表示川普支持增加美國晶片銷量。這提振了人工智慧相關交易。——Investopedia",
+        "descZh": "中國表示川普支持增加美國晶片銷量。這提振了人工智慧相關股票的走勢。&nbsp;&nbsp;Investopedia"
+      },
+      {
+        "title": "President Trump Just Delivered Fantastic News for Nvidia Stock Investors - The Motley Fool",
+        "desc": "President Trump Just Delivered Fantastic News for Nvidia Stock Investors&nbsp;&nbsp;The Motley Fool",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZUlkTUdRamRNRmJ2ZnB4ZXpzSGVyQ0twVThFTG5VUjJWNzR1dEZhakIyTjN6dEFFVEppNk9uNXNKNnU5NlNzbExCc2syWXB6UUJLa09hcVltUkthRDRsVnZ4bzNHLUpSU3drUnhPTk5WY0tQaC1xYjB5ckJnWTVnTFM1dGlkbm1CY2F0T0RCQnlVZERVVl9fbjQtV0Y3ZjBhRWl6aTNTWVVyX05RMXFiTjFtQ015Zw?oc=5",
+        "pubTime": "2026-12-17 00:32",
+        "source": "news.google.com",
+        "titleZh": "川普總統剛為英偉達股票投資者帶來了令人振奮的消息 —— The Motley Fool",
+        "descZh": "川普總統剛為英偉達股票投資者帶來了令人振奮的消息&nbsp;&nbsp;The Motley Fool"
+      },
+      {
+        "title": "Chips and Taiwan: What China says Trump told Xi at their G20 dinner - NBC News",
+        "desc": "Chips and Taiwan: What China says Trump told Xi at their G20 dinner&nbsp;&nbsp;NBC NewsChina says Trump pledged chips, slammed Taiwan during Xi dinner&nbsp;&nbsp;PoliticoTrump, Xi Prepare for High-Sta",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQd0thTTc3Mk1QZEJVOWpmSE04ZXdRVllSUUhya2lwNTIzbXludlBtMDdxbU9rLTJaX1BWWnJPMDRTbEd6TXQ4Nmw4cE9GVHZPNlc0M0JoY2dKTjNOQ3hFWkgwRGtKMzg4WndRaDhQWlZWNDBialAwUG5KZ3Q4d1I4N2ptN0dKRGhZeXZzZ3FpZDBrQVE?oc=5",
+        "pubTime": "2026-12-16 22:19",
+        "source": "news.google.com",
+        "titleZh": "晶片與台灣：中國稱川普在G20晚宴上對習近平說了什麼——NBC新聞",
+        "descZh": "晶片與台灣：中國稱川普在G20晚宴上對習近平說了什麼&nbsp;&nbsp;NBC新聞　中國稱川普在與習近平的晚宴上承諾供應晶片，並抨擊台灣&nbsp;&nbsp;Politico　川普、習近平為高層會談做準備"
+      },
+      {
+        "title": "Trump on Nvidia and Jensen Huang: 'I don't want to preside over a depression' - Yahoo Finance",
+        "desc": "Trump on Nvidia and Jensen Huang: 'I don't want to preside over a depression'&nbsp;&nbsp;Yahoo FinanceTrump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang&nbsp;&nbsp;CNBCTrump s",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdkgzMDYwMTRQOHIwS2hMdzRkeVFSRVhpeGZJMVN6dWFTakZNU0RLckc0dlRHV05kMF9YVXB3eFJ4dmpqVVlqNF95Y3QyUE45S3lLOWw4TnNjOFRTd1JXajgwbTJETnNYU05FNzZtTzlkOEJfQVRYRXBndDNJV21QRmpfM2VuMDJSR0pvaWxXa3J3ZzVpaEROYTA4anFTNzBOZWFyeTgxbXpyTnFpN2JPbUJWOWU0ZC16eThzcEhGNTNYNERqVDg4NUtn?oc=5",
+        "pubTime": "2026-12-16 19:50",
+        "source": "news.google.com",
+        "titleZh": "川普談英偉達與黃仁勳：「我不想在任內遭遇經濟大蕭條」——雅虎財經",
+        "descZh": "川普談英偉達與黃仁勳：「我不想讓經濟陷入大蕭條」&nbsp;&nbsp;雅虎財經 川普表示已就針對英偉達執行長黃仁勳的指控與習近平進行交談&nbsp;&nbsp;CNBC 川普"
+      },
+      {
+        "title": "Trump said Jensen Huang has the right to work for China ‘if you treat him badly enough’ - Business Insider",
+        "desc": "Trump said Jensen Huang has the right to work for China ‘if you treat him badly enough’&nbsp;&nbsp;Business Insider",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVFZTVnNiZnZrZWNaX2FGOHAxSG9JYzF3VnB3amhLTDhYZThUMkZfYU1TWXJHbV9WempaaW9uQ2tsS2RWa1Z2YnZweURoTXNjVm01Y2dmank0MktOYVBoZi13dU84OVNOVWlNdXJDOGhEZVNBZ2s0TUpHLXpDTXlhYlg4dUJoUWYxanUtZWxUVlZGODF2QmZCQmEzZF8wdw?oc=5",
+        "pubTime": "2026-12-16 14:21",
+        "source": "news.google.com",
+        "titleZh": "川普表示，黃仁勳有權為中國工作，「只要你們對他夠差勁」——《Business Insider》",
+        "descZh": "川普表示，黃仁勳有權為中國工作，「只要你們對他夠差勁」&nbsp;&nbsp;《Business Insider》"
+      },
+      {
+        "title": "Why Trump's G20 press conference remarks matter for Ukraine",
+        "desc": "BBC's Tom Bateman was in the room for US President's news conference as the final day in Florida drew to a close.",
+        "url": "https://www.bbc.co.uk/news/videos/cmlyw0z38xzqo?at_medium=RSS&at_campaign=rss",
+        "pubTime": "2026-12-16 10:42",
+        "source": "feeds.bbci.co.uk",
+        "titleZh": "為何川普在G20記者會上的發言對烏克蘭至關重要",
+        "descZh": "隨著佛羅里達州的最後一天即將結束，BBC記者湯姆·貝特曼親臨現場，報導美國總統的新聞發布會。"
+      },
+      {
+        "title": "G20 exposes rifts between Trump and allies on Russia",
+        "desc": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
+        "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+        "pubTime": "2026-12-16 09:44",
+        "source": "feeds.bbci.co.uk",
+        "titleZh": "G20 凸顯川普與盟友在俄羅斯問題上的分歧",
+        "descZh": "英國廣播公司（BBC）的莎拉·史密斯重點梳理了此次峰會的關鍵時刻——以及美國與其最親密的夥伴之間浮現的分歧。"
+      },
+      {
+        "title": "India-US trade deal: What do both sides gain from the $500bn pact?",
+        "desc": "India and the US announce a $500bn trade deal, but key details on tariffs, market access and benefits remain unclear.",
+        "url": "https://www.bbc.co.uk/news/articles/cmge3ld1vvxdo?at_medium=RSS&at_campaign=rss",
+        "pubTime": "2026-12-16 08:42",
+        "source": "feeds.bbci.co.uk",
+        "titleZh": "印美貿易協定：這項價值5,000億美元的協定能為雙方帶來什麼好處？",
+        "descZh": "印度與美國宣布達成一項價值5,000億美元的貿易協議，但關於關稅、市場准入及利益分配等關鍵細節仍不明朗。"
+      },
+      {
+        "title": "G20 leaders challenge Trump’s tariff policy - Traders Union",
+        "desc": "G20 leaders challenge Trump’s tariff policy&nbsp;&nbsp;Traders Union",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSU01UkJXWm82UnV5RDNSZmNRSER3QjhrWTBHdWpjVW5EQzhIQlFaSEkySTFFRnVXMFdGb1dIWEY2c2NGYjlTeXRETDEtRjIzRDJIbGltNWxYaHZ5VVppZDdDOS1SU3l1T0FzTkYydGpVSW1hRVc2N0wxMURIdGkyc2JkVnY5R3J6dTMtQjhUNWphNWxNYlE?oc=5",
+        "pubTime": "2026-12-16 07:25",
+        "source": "news.google.com",
+        "titleZh": "G20 領袖質疑川普的關稅政策 —— 貿易工會",
+        "descZh": "G20 領袖質疑川普的關稅政策&nbsp;&nbsp;貿易工會"
+      },
+      {
+        "title": "Trump seeks tariffs on Brazil’s jets, which could increase US airfares without boosting US aircraft sales - The Conversation",
+        "desc": "Trump seeks tariffs on Brazil’s jets, which could increase US airfares without boosting US aircraft sales&nbsp;&nbsp;The Conversation",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNT1p2SWdiS1p5R3k2TzN6dmlybUVoNXFDQjhiaWxIOEJrSUNWTmRRMkZUUzNmeHFOUGJ1R2JGVGptMnJnM2NaZEtrdnFqNHE0b1JtbmdQaGNoamZ5bHZtUkRCaFFWNGtid3ZIaDYxVEQxNlRyYlFFeFJVSFY0WFctOGNTdFpseUhra1JLRFVwVGJiYTVOM0tVTHE1UV9sM0ZaSmpRNXJ0QjRiYnFpSTJXWXJhZWo2ZV9xWVJ4VHFJVnU5WVA0QnRsRjVBUV9tRDNWbEZxWg?oc=5",
+        "pubTime": "2026-12-16 04:54",
+        "source": "news.google.com",
+        "titleZh": "川普尋求對巴西飛機加徵關稅，此舉可能推高美國機票價格，卻無法提振美國飛機銷量——《The Conversation》",
+        "descZh": "川普尋求對巴西飛機加徵關稅，此舉可能推高美國機票價格，卻無法提振美國飛機銷量&nbsp;&nbsp;《The Conversation》"
+      },
+      {
+        "title": "Canada, Brazil and Mexico join hands on trade, critical minerals amid Trump's tariff push - Moneycontrol.com",
+        "desc": "Canada, Brazil and Mexico join hands on trade, critical minerals amid Trump's tariff push&nbsp;&nbsp;Moneycontrol.com",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPM09EVlBjRDFhRFoyN0FiMUpjbW83OVhhY1ZzOTZFT1ZNb2hoa1NXdkZlNUw0WGE0NzdWQkdDeDlKSHZZeFBFd0gyZk9QWk5nN1VRblNMZE11UmVUUHVxazcyVWl1Um9QX2Q2bF94bWVpaHlYc0FwZVJmY19EQ1ZwR0F5akphd29OUUZnOEp3VlE4V0FlVHA4RklyTDZaTWtqS0MtU0Z2bHhicW02TU5ic0FQaXM4eW92bTBfa3JnNEl4NG1tQm9kdXQxdm5NNk82UndwbndEMHdyOVQ40gHiAUFVX3lxTE9fdjdxalo0MFFKNWQyUDYxM2pBM1V0WjFMalBPeDR3SkdXM0dUMVBjdmJJSTNsajlhRXptdFcxZXd1UlFFaWlRWW9XMlhCU3dZTVo5LTRILW1rTzdHOGpCRXdMelZ0TGdBRVNVems0Wk55Um1fcGJUTVEyQndDV3JtTGVVMXZ4NUpUYlJvTkNnVTVLRmNnYzJ4QlBIT2R3U1l5RWhMTE42VTl1SmZCOHpLb0Z4Y1R1WmtSM2Z6VDc1aWRTUXZUY3Rxai1SN3JkdlBGNmJUaUJkMTM0UkRBVG5CSGc?oc=5",
+        "pubTime": "2026-12-16 01:10",
+        "source": "news.google.com",
+        "titleZh": "在川普推動加關稅之際，加拿大、巴西與墨西哥在貿易及關鍵礦產領域攜手合作 - Moneycontrol.com",
+        "descZh": "在川普推動加關稅之際，加拿大、巴西與墨西哥在貿易及關鍵礦物領域攜手合作&nbsp;&nbsp;Moneycontrol.com"
+      },
+      {
+        "title": "Comcast, T-Mobile probed over Trump ballroom donations - Light Reading",
+        "desc": "Comcast, T-Mobile probed over Trump ballroom donations&nbsp;&nbsp;Light Reading",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWW0tMjIxOXNQZXRQTklkb3M1SEFMSXVWaXJkdXNGUGN2QnMzWC02LWo5b0cxdU1oWWQ3UkgzM2NIdVRMYzdJVDlOLThzS0VwSkc3ck5iRUxRVHBWeVdZN2ZuLUpTUk1pTXZ5UGV6QTJqUWQ4MnA2T0ctY1hVTC0wdGNQTzBkekdrX0FjczZhcjBKS1lUR3QyNTFjV0pzc3luYTdOag?oc=5",
+        "pubTime": "2026-12-15 21:57",
+        "source": "news.google.com",
+        "titleZh": "康卡斯特（Comcast）與 T-Mobile 因特朗普宴會廳捐款遭調查 —— Light Reading",
+        "descZh": "康卡斯特（Comcast）、T-Mobile 因特朗普宴會廳捐款遭調查&nbsp;&nbsp;Light Reading"
+      },
+      {
+        "title": "Vietnam and India dodge 35% and 25% Trump tariffs by pledging billions for Boeing jets, U.S. chips, and defense gear - Fortune",
+        "desc": "Vietnam and India dodge 35% and 25% Trump tariffs by pledging billions for Boeing jets, U.S. chips, and defense gear&nbsp;&nbsp;Fortune",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcnVNMy1fblo1d0JqMFlQNFlVRVZUenlITnhVdWF4ZE54VzhLWW5oaWlCeFJWeG5RNndHNUhJQ0hSeW1wZDEtdXduRWZtNTd2MnJ1YWlJMk54VEdiYzd4MzM4QzdaMEZ3X2tWQkpQODZtSjFBQXctYkVJSndoZk5sV1pQOA?oc=5",
+        "pubTime": "2026-12-15 21:35",
+        "source": "news.google.com",
+        "titleZh": "越南與印度承諾斥資數十億購買波音飛機、美國晶片及國防裝備，藉此避開川普政府開徵的 35% 及 25% 關稅 —— 《財星》",
+        "descZh": "越南與印度承諾斥資數十億購買波音飛機、美國晶片及國防裝備，藉此避開川普政府開徵的 35% 與 25% 關稅&nbsp;&nbsp;《財星》"
+      },
+      {
+        "title": "‘We have not heard the last of 301s,’ says Goyal on Trump’s tariff policy despite BTA nod - Firstpost",
+        "desc": "‘We have not heard the last of 301s,’ says Goyal on Trump’s tariff policy despite BTA nod&nbsp;&nbsp;Firstpost",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTVpQdTh5aHZfalhnc3RzQTczTlJjRzBVc0JQUGwtcmk5NXRjdUZYOFdnT1lYVEUtMVBGbzV5VDdULTRjQUxPWnpoVVd4WXVqMFRxelpvOEV4ZTlpSU9MUVdzdnlYWU9uODZLRTZlUUtoZ1JHR1hsYXJ1RGZOR0d0dHhSVjcyUTlWRlZGRTNzaHNoVXVKbGE2ZUU5d0Nuelc5aXF0dExQWGt0NTFfNXk2OElXQmdzY0I3N2gyUTJTV1M4VWFpeFlGTTRDdmLSAdIBQVVfeXFMTmpUMU5JRk5XUHFOLVA4TXcxWXpBN2hsdFVKaGptWU5nY2xqOGQwY1o4MXYwLUVRMldINTR3NWgyUTlhNEl1RndWNWI1OUw3d2ZvclZnNndrVUhmX0VzeGRiNkZ3NnRzVFg4cXJvNlRNeGFFYnlaWDRNT3EzME1CdjFwdlFpTzZmQVpEMmEzODZ5eWtsdzVObnI4eXpPaWlTSlYwd3NCVkVsM1ZkQXUwM21LUklDVU9NVWp5c0xJVzI4TnVoM1p2QngxOHM5VzhON0ZB?oc=5",
+        "pubTime": "2026-12-15 19:13",
+        "source": "news.google.com",
+        "titleZh": "「301條款的風波尚未平息，」戈亞爾針對川普的關稅政策表示，儘管BTA已獲批准——Firstpost",
+        "descZh": "「關於301條款，我們還遠未聽完最後一聲」，戈亞爾針對川普的關稅政策如此表示，儘管BTA已表態支持&nbsp;&nbsp;Firstpost"
+      },
+      {
+        "title": "An hour after Trump’s tariff boast, Singapore’s Wong makes his Asean pitch - SCMP",
+        "desc": "An hour after Trump’s tariff boast, Singapore’s Wong makes his Asean pitch&nbsp;&nbsp;SCMP",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU2tHWlBNWnBtbDZUUW9yVFJPY3h2NU1XejFoZVJjaEhaTHlRcjR3WnRnZ215bXdKMHlOM01PczVNUUthLXJLdjVMNl9mQko2cHFkaUZtY09EN0ZnSFhjZlF6cktGcVVYcDNabmlQeFlXeHExaDJRb1RYWjA0VFd2YTN2N3R2Z1pyLVdVNUVUb1J2YXgyT19QVXpaMmZRajJqT0J4LUFScUw0SjFOdDBHQVZtcHQ5TFlVdXkwWmFSSXdHd9IBwgFBVV95cUxQVE11aV92N0FBVUNkVVN1Wmx5MkpaRWlILTk5Nm15Z3RkaTBmNlo1VS1Kdk5lRmV6TnZvYUR4N2d1LUlaZklWNmwtNGlieVhuMzV6anZlS1BOczZTNXY1LW9aZGp5RVAyQjFNdHh5YUx2M080UDJhV214VUMtV1UzZnNZc3pwM29rNDJyN1Zra0F6RHp0dzdXWHYydFhGbm9ibUxIVFBQV3lNYUl1TmpmUXFCVGZoVFNmMGJaaTlDMGJuZw?oc=5",
+        "pubTime": "2026-12-15 17:30",
+        "source": "news.google.com",
+        "titleZh": "在川普吹噓關稅政策一小時後，新加坡的黃先生向東協發表了演說——《南華早報》",
+        "descZh": "在川普吹噓關稅政策一小時後，新加坡的黃先生向東協展開遊說&nbsp;&nbsp;《南華早報》"
+      },
+      {
+        "title": "Trump, Xi contrast sharply on global trade policy ahead of trade talks at G20 - Korea JoongAng Daily",
+        "desc": "Trump, Xi contrast sharply on global trade policy ahead of trade talks at G20&nbsp;&nbsp;Korea JoongAng Daily",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUS1lTkxSUDdaQkl3ZnRscjVFSGxkbFBEemUycFBYQjkxcUdqMTk0b0IzejVDNFBOZktja2dYaFlrT3h6TjBMeVFKM2hhdjlINU1RZktrWkFnMHVHdFdmc2J0QzVkZjVBcWJSTzY2VFp3Tk05TUdPSDk5ZzVIZDhNTGhlZ1JTanJSV00zODVidTBKUHItUERJc3pHQkJwY2xHbWlfZVpPc3hoTGY3RjBOM1NUcTZ3TjVDNUdQbS02QmptU3NI?oc=5",
+        "pubTime": "2026-12-15 15:45",
+        "source": "news.google.com",
+        "titleZh": "G20貿易談判前夕，川普與習近平在全球貿易政策上立場截然不同——《韓國中央日報》",
+        "descZh": "G20貿易談判前夕，川普與習近平在全球貿易政策上立場截然不同&nbsp;&nbsp;《韓國中央日報》"
+      },
+      {
+        "title": "'Some of them I do not like': Trump on G20 leaders",
+        "desc": "Donald Trump hosted a banquet at Mar-a-Lago in Palm Beach, Florida on Monday night, attended by G20 leaders and prominent business leaders.",
+        "url": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&at_campaign=rss",
+        "pubTime": "2026-12-15 15:42",
+        "source": "feeds.bbci.co.uk",
+        "titleZh": "「其中有些人我不喜歡」：川普談G20領導人",
+        "descZh": "唐納德·川普週一晚間在佛羅里達州棕櫚灘的馬阿拉戈莊園舉辦了一場晚宴，二十國集團（G20）領導人及知名商界領袖均出席了此次晚宴。"
+      }
+    ]
+  },
+  {
     "date": "20261216",
     "fetchTime": "2026-12-16 17:14",
     "count": 40,
@@ -7687,229 +7874,6 @@
         "source": "news.google.com",
         "titleZh": "總統唐納德·川普聲稱：「關稅不會引發通膨，反而能創造財富」——但經濟數據卻顯示並非如此 - Yahoo 財經",
         "descZh": "總統唐納德·川普聲稱：「關稅不會引發通膨，反而能創造財富」——但經濟數據卻顯示並非如此&nbsp;&nbsp;Yahoo Finance"
-      }
-    ]
-  },
-  {
-    "date": "20261116",
-    "fetchTime": "2026-11-16 08:03",
-    "count": 24,
-    "articles": [
-      {
-        "title": "Third US aircraft carrier enters Middle East as Trump heads to China for talks with Xi, Putin - The Jerusalem Post",
-        "desc": "Third US aircraft carrier enters Middle East as Trump heads to China for talks with Xi, Putin&nbsp;&nbsp;The Jerusalem Post",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFByZ09VamFMbHY3OFRtR25Vb3o5VjBCelYzMkVoUTczYy1vcV83bTJ2ZXdPWXNJZGxkaFUzY2k1Q1NRVEJwd2RyRG1zRERlWS1uTDE5TEhEd3dTOHpy?oc=5",
-        "pubTime": "2026-11-16 07:45",
-        "source": "news.google.com",
-        "titleZh": "第三艘美國航空母艦駛入中東，適逢川普前往中國與習近平、普丁舉行會談——《耶路撒冷郵報》",
-        "descZh": "第三艘美國航空母艦駛入中東，同時川普正前往中國與習近平、普丁舉行會談&nbsp;&nbsp;《耶路撒冷郵報》"
-      },
-      {
-        "title": "Trump prepares for China trip amid Nvidia scandal - CNN",
-        "desc": "Trump prepares for China trip amid Nvidia scandal&nbsp;&nbsp;CNN",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTHlTN25pQzNuYWJSZDM3bURpTWtZTVNRTkdYTDBaUXIzbWtYS0RnQTVnam5ZTDl2Sm1mWHQxXzlxRGhYZXl5cU8xLUhtcVRfakxLUUhZNDU0bV90d1V4XzNMaS1US1lHN3AtOXNRVmt5V1lmVTl1RkhJaVc3MTJ5NWNoek9WOGV2NFhGYTdIVXk4UlgzXzRr?oc=5",
-        "pubTime": "2026-11-16 07:26",
-        "source": "news.google.com",
-        "titleZh": "在英偉達醜聞之際，川普為訪華做準備——CNN",
-        "descZh": "在英偉達醜聞之際，川普為訪中做準備&nbsp;&nbsp;CNN"
-      },
-      {
-        "title": "Nvidia scandal looms large over upcoming Trump-Xi meeting - NPR",
-        "desc": "Nvidia scandal looms large over upcoming Trump-Xi meeting&nbsp;&nbsp;NPR",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTWxCb09qZkdvY1l3VXI1WHdwQ05aT2ttaEJFR3RTQVJzTUh3N3ZPMXpQeUl0aWtjWU5ScW00eHFoekU5LVpSdjJpRmhfV19oR3ZpQzJ1d0hzNi1DQUtGTlFQR2s0elI0OGZfT1lLdVZrUURfLTdOZ092NnEyNGZrblAtaHpKSFpUQy04T1p1Z2NqdHFOdU93WjB3WFc3MzFrQUJRWQ?oc=5",
-        "pubTime": "2026-11-16 05:17",
-        "source": "news.google.com",
-        "titleZh": "Nvidia 醜聞籠罩即將舉行的川普與習近平會晤 - NPR",
-        "descZh": "Nvidia 醜聞籠罩在即將舉行的川普與習近平會晤之上&nbsp;&nbsp;NPR"
-      },
-      {
-        "title": "Democrats control of US House, Senate allows Congress to reverse Trump administration’s embrace of Pakistan’s military: Report - Social News XYZ",
-        "desc": "Democrats control of US House, Senate allows Congress to reverse Trump administration’s embrace of Pakistan’s military: Report&nbsp;&nbsp;Social News XYZ",
-        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNcmI4WFdsTmlTWktMeFp0WkpTdklUYm05aW96dGMxVDEwYVk5SmZMYkpfdmEwcVllTU9ybk41M3NVZVA5M3pNa0N6Z1dVQlMzaFdzNEVYM1lKb041dFRoQ291cjk1aFJETVNCcnN5NzZHVXNCZU8xWXI2U1RUVnBWTWgxMXFSamxwc0NuenJRMWJ6cEVMSkxuM0RkWkgzdU01OFlidms3QmlhZVNTTjNSUnQ5cU5hNWc5NU5qVmc5UTFmWEdjOFlMSlNHT1dFVHRhcGkzbWhlYVFoMHN0bkdiY3NwZzdaREhaWXJvdllZYllDNkHSAfMBQVVfeXFMTXJiOFhXbE5pU1pLTHhadFpKU3ZJVGJtOWlvenRjMVQxMGFZOUpmTGJKX3ZhMHFZZU1Pcm5ONTNzVWVQOTN6TWtDemdXVUJTM2hXczRFWDNZSm9ONXRUaENvdXI5NWhSRE1TQnJzeTc2R1VzQmVPMVlyNlNUVFZwVk1oMTFxUmpscHNDbnpyUTFienBFTEpMbjNEZFpIM3VNNThZYnZrN0JpYWVTU04zUlJ0OXFOYTVnOTVOalZnOVExZlhHYzhZTEpTR09XRVR0YXBpM21oZWFRaDBzdG5HYmNzcGc3WkRIWllyb3ZZWWJZQzZB?oc=5",
-        "pubTime": "2026-11-16 04:55",
-        "source": "news.google.com",
-        "titleZh": "報導指出，民主黨掌控美國眾議院與參議院，使國會得以推翻川普政府對巴基斯坦軍方的支持 - Social News XYZ",
-        "descZh": "報導指出，由於民主黨掌控美國眾議院和參議院，國會得以推翻川普政府對巴基斯坦軍方的支持&nbsp;&nbsp;社會新聞 XYZ"
-      },
-      {
-        "title": "Foreign leaders look beyond Trump on his Asian meeting spree - Politico",
-        "desc": "Foreign leaders look beyond Trump on his Asian meeting spree&nbsp;&nbsp;Politico",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4wci1tVVRaX05DXzNoNHROT2h1aGVyaS1IM1ZaTk5DX1pKdGV3TXdjY0I3cVZWbmxMWEVDV0VvVm1Hd2l5MEdzeVVTSExucy15c2tJZktVWmpHemRBcWJ4RXo3eVNzSzJFeGk1SEhSRTRtVFdxdVlBNU1NZjU5QQ?oc=5",
-        "pubTime": "2026-11-16 03:00",
-        "source": "news.google.com",
-        "titleZh": "外國領導人對川普的亞洲密集會晤行程，目光已超越其本人 —— 《Politico》",
-        "descZh": "外國領導人將目光投向川普的亞洲密集會晤行程之外&nbsp;&nbsp;《Politico》"
-      },
-      {
-        "title": "Opinion | The Success of President Trump’s Tariff Policy - WSJ",
-        "desc": "Opinion | The Success of President Trump’s Tariff Policy&nbsp;&nbsp;WSJ",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdi15MUprNUVWM1B5T1Z1bEdNcFRrR0RhSmxvZHlfVEdGNXkzb0w4dngtQWh6aWs3eGVwN3JJMVMwanRYNEgzRnNpVGFsUUJNeU5oZzZ0LWkwTTFDV1pKS014OGcwUkdMaGFuak1ocVB0dkxBT0hOQXd6WlJUNURyTXRCVDFZa3l4aEE?oc=5",
-        "pubTime": "2026-11-16 01:57",
-        "source": "news.google.com",
-        "titleZh": "觀點 | 川普總統關稅政策的成功——《華爾街日報》",
-        "descZh": "觀點 | 川普總統關稅政策的成功&nbsp;&nbsp;《華爾街日報》"
-      },
-      {
-        "title": "Judge blocks Trump closure of 'Trash Island' Washington DC golf course on Sunday",
-        "desc": "The temporary order is part of a months-long challenge to the US president's plans to upgrade East Potomac Golf Links into a championship course.",
-        "url": "https://www.bbc.co.uk/news/articles/c6j9mn7l14y0o?at_medium=RSS&at_campaign=rss",
-        "pubTime": "2026-11-15 23:57",
-        "source": "feeds.bbci.co.uk",
-        "titleZh": "法官阻止川普於週日關閉華盛頓特區的「垃圾島」高爾夫球場",
-        "descZh": "這項臨時禁令是針對美國總統計劃將東波托馬克高爾夫球場升級為錦標賽級球場所引發、持續數月的法律挑戰的一部分。"
-      },
-      {
-        "title": "Donald Trump Slammed Online Over ‘Bad Idea’ To Replace Disgrace... - SheFinds",
-        "desc": "Donald Trump Slammed Online Over ‘Bad Idea’ To Replace Disgrace...&nbsp;&nbsp;SheFinds",
-        "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPOG44clVsQTFnOHZEYkwwdWN2VWdQakE0eXFnbXUtMTNjZHZOOGNRa0lJYzk4S19HeXhWZDR0MlNMTzQtNXBucTdOclplOG4zbzFjMGhXcWFLNER4WmtIT3h0c1NSMmFPY2FYUWc4N0E2d195OHRQdHZBOG5KaGlLV1V3a2NYaDRFQTJsX1RjYTRtQzhWVnVRRWdmVjBWR21DMDJPRnlKQXE5OWlETXRRWTUzZ3JPREtza0t4RVFNWWpyUWp6a2p0aWJqaDFUZ1VFdmp5R0xHZzJyUXV1N1AyRFNqNXkwb04yZFVfdS05dnVmeHFoTUUtVEw2cHM?oc=5",
-        "pubTime": "2026-11-15 23:30",
-        "source": "news.google.com",
-        "titleZh": "唐納德·川普因提議以「糟糕的主意」取代身陷醜聞的……而在網路上遭到猛烈抨擊 - SheFinds",
-        "descZh": "唐納德·川普因提議以「糟糕的主意」取代「身陷醜聞」而遭網友抨擊……&nbsp;&nbsp;SheFinds"
-      },
-      {
-        "title": "Trump heads to Asia with hopes of shifting the momentum after midterm setbacks hurt him at home - ABC News - Breaking News, Latest News and Videos",
-        "desc": "Trump heads to Asia with hopes of shifting the momentum after midterm setbacks hurt him at home&nbsp;&nbsp;ABC News - Breaking News, Latest News and Videos",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQVd3cFI2WFNISnp0cUhPYUM3WXdsWmhrZFRNRWdrQ3N4eUlHdlE5aHJVb1gzRmRGUnlraVU1b3RKMUdtVW41Q3cxYXlHWWNmMElNbzZoSm1lWUxmREJKZjB0VE5leURQTk5IT2JTWGh5WFdwYWp0VGEwLS16dklRektPaDk5VkRrVDhzaEFQQzJuU3dIZk9oR3VLaXFmX0hoYlVydld30gGrAUFVX3lxTE9Ra3BMSjY3aWt6MzJlUEZwYUpjcDZDQTNLNUxiTzVYeEZWLXQ3TDVxbGQ1ZGtwWWZlOWlJN21yR1ZQWHhrR0VEbWIxX21yZEE5YVF5d1VDM28xSm42dUJLTlRodmVxZXZjdDNEbnFPSnFsYmtzN0NEYkZCOGZ3QXd3eUtDeFg3RzZZM1FLWjBwX1BIdHl6TllFWHZHRnM3RXdHNm1BcmVuNzhCZw?oc=5",
-        "pubTime": "2026-11-15 23:30",
-        "source": "news.google.com",
-        "titleZh": "川普啟程前往亞洲，希望扭轉局勢，此前中期選舉的挫敗使他在國內處境不利——ABC新聞——突發新聞、最新消息與影片",
-        "descZh": "川普啟程前往亞洲，希望藉此扭轉局勢，因中期選舉失利使其在國內處境不利&nbsp;&nbsp;ABC新聞——突發新聞、最新消息與影片"
-      },
-      {
-        "title": "Donald Trump will get a warm welcome in the Philippines - The Economist",
-        "desc": "Donald Trump will get a warm welcome in the Philippines&nbsp;&nbsp;The Economist",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPckc0dVhaa3dWNUUxLWhGTThiUGxySzZtcDZRLUVwYTZzOFE4YzZTMnlUd2pTSmxNWWpRWUpIcWNkRWdpOGU4S1ViVTBHek1NRTJUdWFvYjNRQmFZUll2TWVsQ0ctSWs1SmZKZ0hwaTZzUHJiLWdDRUJlaXE2YlJ3UTJDNWZ5ZHRoVm9lV1BaVnFQbVphZ1Uzcko3XzlGdw?oc=5",
-        "pubTime": "2026-11-15 22:56",
-        "source": "news.google.com",
-        "titleZh": "唐納德·川普將在菲律賓受到熱烈歡迎——《經濟學人》",
-        "descZh": "唐納德·川普將在菲律賓受到熱烈歡迎&nbsp;&nbsp;《經濟學人》"
-      },
-      {
-        "title": "Chinese spy, chip sales, Trump ties... The Nvidia scandal deepens - France 24",
-        "desc": "Chinese spy, chip sales, Trump ties... The Nvidia scandal deepens&nbsp;&nbsp;France 24",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMURFcEJocnV6MXVYenlOSDNsanJlZkdjQk5XZVBMS2pzVDlydGJBM3UxUW5yQkVQV2czcXF4cVp5cUFGS0xscnZ3RnVGanpEY0NMUVpLdTVzS05Vb0ZMYVNsR1JudkdPRUtySE5PVGQwZVlqNTQ3QXotUFhYUmJNR254bC1PMU0xSjVqWGdDZno2UQ?oc=5",
-        "pubTime": "2026-11-15 21:48",
-        "source": "news.google.com",
-        "titleZh": "中國間諜、晶片銷售、與川普的關聯……英偉達醜聞愈演愈烈——法國24台",
-        "descZh": "中國間諜、晶片銷售、與川普的關聯……英偉達醜聞愈演愈烈&nbsp;&nbsp;法國24台"
-      },
-      {
-        "title": "US trade policies take center stage at ASEAN summit ahead of Trump’s Manila visit - Philippine Canadian Inquirer",
-        "desc": "US trade policies take center stage at ASEAN summit ahead of Trump’s Manila visit&nbsp;&nbsp;Philippine Canadian Inquirer",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQ2NZU2E1N1BmeGREZXZfT0JOeGM5NlpncTNMVlJOSFVjX0pCdTNpN00wMlo5RGxMVW5uTW1iWTRxam9Yei1EMXk5WUtXS0xSM2RzSWdfc1RZUVpWNzY3RV9wdy16N1dkTExKTjBLTzhyZnhvYlU4QzgwN0g3UWpqU0tDckxSZm9GcWZzRHQyTnFMUjhWRU01TElrbHhsSGVFZUhuOTV2Tnk0dFRkaVlfMjEwbVh4akFBMlVmUGxn?oc=5",
-        "pubTime": "2026-11-15 20:05",
-        "source": "news.google.com",
-        "titleZh": "在川普造訪馬尼拉之前，美國貿易政策成為東協峰會焦點——《菲律賓加拿大詢問報》",
-        "descZh": "在川普造訪馬尼拉之前，美國貿易政策成為東協峰會焦點&nbsp;&nbsp;《菲律賓加拿大詢問報》"
-      },
-      {
-        "title": "'Learn to live with US tariffs': Raghuram Rajan cautions India despite Trump's midterm defeat - Business Today",
-        "desc": "'Learn to live with US tariffs': Raghuram Rajan cautions India despite Trump's midterm defeat&nbsp;&nbsp;Business Today",
-        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNcEgybFVUc0VfUWx6Y0JRQlJHZ1VkSks5VEtUeXE1YVZWeGZWUHcwdFc4RDdCMXdVci1idHFEYVhuM2JvcnlwMG9yRXYtdmRpWUtPRkdzeUg3VlZQOEJFV2M3c1pMMVVYNW1uQ0ozQ1phTzI3WU9QWmVWRGFhb2VxYUpnQVc0Z254bVRnSzRvS0FvRW5PdV9KdWp2bmlpRnphUWpQRlBZNHZEYy1OemxQSnh4YWdBUnppNUEtTmhIMzhiMVRObTJIenpSWDdkUmlPRHc3cXlhU3ZpN0YyN2ZjZHY1dW40cldMYkpENVFB0gHzAUFVX3lxTFBTdHN1THRjR0RzR25rR2UtakJaWVVPR1pieF9HaHU4U0N3RzczR05jVlo5NG5yc3BpUU5LTTlhMUpXY01BYTVNcWR2MHpwbEFSbDMzOGhOZXA4eThJZlZ1YUFxTjdJOUhpS0NxaWIxbjU5VlQ0SUVuSkRJWjRnLW1wa2FGV1d1RS05VDh0ZnZlRTFxVUZfRklzT2tWYXhxZ0ZpTGQ4UE15MkJnVVNWekNKNGJrX09Yc1dUNjFZUlRwYXpSN0FKV1NOZWt6LUlYbUxzSGdfMDhRV2JEZzJGVnNLczdGWXkwcTB5U3A4UGZJbmFvWQ?oc=5",
-        "pubTime": "2026-11-15 17:06",
-        "source": "news.google.com",
-        "titleZh": "「學會與美國關稅共存」：拉古拉姆·拉詹告誡印度，儘管川普在中期選舉中落敗——《Business Today》",
-        "descZh": "「學會與美國關稅共存」：拉古拉姆·拉詹在川普中期選舉失利後仍告誡印度&nbsp;&nbsp;《今日商業》"
-      },
-      {
-        "title": "America’s Support for Taiwan Looks Alarmingly Fragile - Bloomberg.com",
-        "desc": "America’s Support for Taiwan Looks Alarmingly Fragile&nbsp;&nbsp;Bloomberg.com",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOUVJOFZlcDVOUDkzcjJOaVU3MTJQZ05VbDVnY1FMY3dWNmZFMHh6UV9Bb2ZXQmd4NmliTHFfZXZ1cHZrWTBPWnIza0liWi0wajBUZkVZUzh4Sm9uYkNPY2RtcjZNQk5zTEoxM2VOWlRDUFUzNXNHdnpRWWwtU0E5WGpxNDVla1duMWsxX3k4UUZhRGM4VUl4cjgtbGpwalFkTWlBb01SR1hFZw?oc=5",
-        "pubTime": "2026-11-15 15:00",
-        "source": "news.google.com",
-        "titleZh": "美國對台灣的支持看似令人擔憂地脆弱 - Bloomberg.com",
-        "descZh": "美國對台灣的支持看來令人擔憂地脆弱&nbsp;&nbsp;Bloomberg.com"
-      },
-      {
-        "title": "Trump administration rocked by Nvidia shockwave - Le Monde.fr",
-        "desc": "Trump administration rocked by Nvidia shockwave&nbsp;&nbsp;Le Monde.fr",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSEF4MzByaElPMmdpbmNEVmxpQV9ER2VMaHFBRFd4OFNXRVpxeGtqcmlhYXZ2N0pKX1JNT2pfS2xtbmpEMTc5SUwySkhQZWIySmtZVmNfSF9Ia0ZldDkwWXJ2RnRmWDJnNjZEWTZONThBcGJiMW91QlV1M3NDQ2pYSjYtRVpSbXZoMGJVenMyNzdCdHFiRGU3blo3VGdxQ2dIM3pSMzVDd2VMV1JxNXhveVlUc20wMGs?oc=5",
-        "pubTime": "2026-11-15 02:24",
-        "source": "news.google.com",
-        "titleZh": "川普政府因英偉達事件掀起軒然大波 —— Le Monde.fr",
-        "descZh": "川普政府因英偉達事件而震盪&nbsp;&nbsp;Le Monde.fr"
-      },
-      {
-        "title": "Nvidia scandal hits Trump’s political vulnerabilities after Democratic sweep - The Washington Post",
-        "desc": "Nvidia scandal hits Trump’s political vulnerabilities after Democratic sweep&nbsp;&nbsp;The Washington PostTrump Had Urged Nvidia’s Jensen Huang to Fight for His Job&nbsp;&nbsp;The New York TimesHow D",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONV9KTEtTalpUbDZVME91ak1OQzR5SDZaTS1CLTA1Uk1iZ1VTRU9DMDM1RjdnUkZ0YkQxQ2V3QlVsSzY3SkRzRWVTa3JKUlgxMEI5M3N0Y1BPLXVMTjVjNFhBakJXZk9ibEV6Y3p2U3JHb3dpSzFsM1V3eXc0RFhsRnZaNk16YjVCa3lyeDh5MVlBZVU0Yks1VHpfMW4wUl9DdEI5THA5UndPczZtSUhoV1pYUW5nZ3ZLS2xDcVhBREFPTHhkRVE?oc=5",
-        "pubTime": "2026-11-15 02:00",
-        "source": "news.google.com",
-        "titleZh": "民主黨橫掃選舉後，Nvidia 醜聞直擊川普的政治弱點——《華盛頓郵報》",
-        "descZh": "英偉達醜聞在民主黨橫掃選戰後，直擊川普的政治弱點&nbsp;&nbsp;《華盛頓郵報》川普曾敦促英偉達執行長黃仁勳為保住職位而奮戰&nbsp;&nbsp;《紐約時報》如何 D"
-      },
-      {
-        "title": "Nvidia Scandal Deals Blow to Trump’s Tariff Strategy - Newsweek",
-        "desc": "Nvidia Scandal Deals Blow to Trump’s Tariff Strategy&nbsp;&nbsp;Newsweek",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40ZVJiaDRHX1dQZnd1aEkxRTVtNmdiWEw3NEZtMGtXYWE1ZkZ5Q1p6V1pKQW1EWjdvb3hYa1FyeFdsTk1GSXRFZG9keENHeTBtSjF3WTVYMzNHZktWR3RZNlJlaFVVSk52cHJVdEhjRmdFLUhvM3RMb3FGS001NzQ?oc=5",
-        "pubTime": "2026-11-15 01:05",
-        "source": "news.google.com",
-        "titleZh": "Nvidia 醜聞重創川普的關稅策略 —— 《新聞週刊》",
-        "descZh": "Nvidia 醜聞重創川普的關稅策略&nbsp;&nbsp;《新聞週刊》"
-      },
-      {
-        "title": "Trump, Xi and Putin Plan an Unprecedented Joint Meeting on the Sidelines of APEC, White House Says - Military.com",
-        "desc": "Trump, Xi and Putin Plan an Unprecedented Joint Meeting on the Sidelines of APEC, White House Says&nbsp;&nbsp;Military.com",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeDg2NTdVVWZNWExWR2MwcFRLVllpYXdxY1VTMFZDaVFrcG5oVk1VN3JMeE5Qb1hHOEU0dEZwUFRWNF92YVJNc19PRlk4Y25jTnpOMnpLSnlIdUx1LXJRMXo2VEdnb041OHJ6UE5JZG51Yi0yaEdSUTRyOTJFeW0wSTZ0UWlxYzhxSzVmTURsY0xSMi1yY1p4WjNYcDdOMFhvZTJnLTR5c1VLYllsUTFhZmpfMy1fZWE4N1pTR2h3?oc=5",
-        "pubTime": "2026-11-15 00:19",
-        "source": "news.google.com",
-        "titleZh": "白宮表示，川普、習近平與普丁計畫在亞太經合組織（APEC）會議期間舉行一場史無前例的聯合會晤 - Military.com",
-        "descZh": "白宮表示，川普、習近平與普丁計畫在亞太經合組織（APEC）會議期間舉行一場史無前例的聯合會晤&nbsp;&nbsp;Military.com"
-      },
-      {
-        "title": "Trump, Putin and Xi plan historic joint meeting in China next week, White House says - BBC",
-        "desc": "Trump, Putin and Xi plan historic joint meeting in China next week, White House says&nbsp;&nbsp;BBC",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42UEI2dkxFV01OSy1NQkZLQmhkc01KaWFqcEwySVJNYUZOeDNSdko2T0JodkN1RU9LdFBMeGJ2SWhhZXdxMHVxNy1idnhqZ3FIODhKMlFlYUVCYWs?oc=5",
-        "pubTime": "2026-11-14 23:53",
-        "source": "news.google.com",
-        "titleZh": "白宮表示，川普、普丁與習近平計畫下週在中國舉行歷史性會晤 —— BBC",
-        "descZh": "白宮表示，川普、普丁與習近平計畫下週在中國舉行歷史性三方會晤&nbsp;&nbsp;BBC"
-      },
-      {
-        "title": "Democrats want to kill some of Trump’s tariffs – but that might not end the trade war - CityNews Toronto",
-        "desc": "Democrats want to kill some of Trump’s tariffs – but that might not end the trade war&nbsp;&nbsp;CityNews Toronto",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbGVULTZ2RzY4SjhmNXBuZWZSWEYwRVNQa0Jpbm1XOVBoSGpkOFZkbFFTd1NCZVh3MWgtcE1McW1NNTB0bHRXWXBCLVJIbEdmN3VJZzBxRXJwaGRlc21EM0FxNnU4UkpCZVlIZVY3cmk5d2VwZUJ3SUxGVk5aMFJSV3RsZjYtakFXcXJMWGVkNEk4X0phS3JOMEIyQ2kzLUhzemVqTVlRaVEyUVQyODdsaXlpV3VjV1Bta0RlbEpVVQ?oc=5",
-        "pubTime": "2026-11-14 19:00",
-        "source": "news.google.com",
-        "titleZh": "民主黨人希望取消部分川普的關稅——但這可能無法結束貿易戰 - CityNews 多倫多",
-        "descZh": "民主黨希望取消部分川普的關稅——但這未必能結束貿易戰&nbsp;&nbsp;CityNews 多倫多"
-      },
-      {
-        "title": "Trump, Xi and Putin plan unprecedented joint meeting on sidelines of APEC, White House says - The Tribune-Democrat",
-        "desc": "Trump, Xi and Putin plan unprecedented joint meeting on sidelines of APEC, White House says&nbsp;&nbsp;The Tribune-Democrat",
-        "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxObnJIVnRWT3RTbTZ4T01uaHByUmo5Vm54TWk2NVN6eUpJTGt3OFcybExSZGl2MVI0ejNuWEZMQXdUekNNWXozRU5QbW5PUl8zR2JDZjdXTC1LeDBTem5SMjRvUzZNck5OcEFfYlpmTFZCU0ZRd3lpTlVpeFBIbkl3RGx3WjhCOGt2djVwVG5TNlEzRy1CbGNRZDJBVWFldS1vWXd3Um1EbGJBVUE4QlFVMnlreGhFRVZSTE5pN3FrQlE1TlFMb1ZKSlltZXAtTlVITHpWZ0RjMWl4Z1ZzNU91X18tcmw0ZzBTUzhDZ1pfQ0NJdERhQTZmSmI5dGI?oc=5",
-        "pubTime": "2026-11-14 17:56",
-        "source": "news.google.com",
-        "titleZh": "白宮表示，川普、習近平與普丁計畫在亞太經合組織（APEC）會議期間舉行一場史無前例的聯合會晤——《論壇民主報》",
-        "descZh": "白宮表示，川普、習近平與普丁計畫在亞太經合組織（APEC）會議期間舉行一場史無前例的聯合會晤&nbsp;&nbsp;《論壇民主報》"
-      },
-      {
-        "title": "On Trump’s Asia trip agenda: Repair image, show he’s in charge - The Christian Science Monitor",
-        "desc": "On Trump’s Asia trip agenda: Repair image, show he’s in charge&nbsp;&nbsp;The Christian Science Monitor",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMm84V0tPQkdKR193cGxqNzAtem9MWm9ROFVEOFMwQ2U1OWtZenF0RmtTX1ZtWGhvNUtVMmQycUstYzBfdjh4YzUySV8zUmdEeEtyQ1lxRTRIVzk3bXRUd0RQRjRoX1kxbWlJQkV2dktwa3NRU04yamRUOEV2Wko5NzQ3NjUtbzVTWnl0ekgwcG9WQQ?oc=5",
-        "pubTime": "2026-11-14 13:00",
-        "source": "news.google.com",
-        "titleZh": "川普亞洲之行的議程：修復形象，展現掌控力——《基督教科學箴言報》",
-        "descZh": "川普亞洲之行的議程：修復形象、展現掌控力&nbsp;&nbsp;《基督教科學箴言報》"
-      },
-      {
-        "title": "Trump to raise nuclear-arms cuts with Putin, Xi on Thursday, White House says - Reuters",
-        "desc": "Trump to raise nuclear-arms cuts with Putin, Xi on Thursday, White House says&nbsp;&nbsp;ReutersTrump-Xi-Putin trilateral meeting at APEC: What to expect&nbsp;&nbsp;Al JazeeraTrump, Xi and Putin plan ",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPX1dzUndCOE42aUFUazd4SFcxMFVWUTl6VmRVOE5QR0ZjNWRXY19qWTVuRUthUXhDS3UybmZnQmFHSHVRV20wdXJwTUlKUTlGVU42N1B4bkVwSjI4bkdJeG94aFpxX01NUTdyWUJOUVZHSHlXZkxGZXlsTWhjSmUwRXoyRklMekIycXlEUk1pM1NpNjJp?oc=5",
-        "pubTime": "2026-11-14 08:22",
-        "source": "news.google.com",
-        "titleZh": "白宮表示，川普將於週四與普丁、習近平討論削減核武事宜——路透社",
-        "descZh": "白宮表示，川普將於週四與普丁、習近平討論削減核武事宜&nbsp;&nbsp;路透社　亞太經合組織（APEC）峰會上的川普-習近平-普丁三方會晤：可預期什麼&nbsp;&nbsp;半島電視台　川普、習近平與普丁計畫"
-      },
-      {
-        "title": "Trump doesn’t plan to raise Nvidia, spy issue during China trip: U.S. officials - CNBC",
-        "desc": "Trump doesn’t plan to raise Nvidia, spy issue during China trip: U.S. officials&nbsp;&nbsp;CNBC",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6UE1LUUhxSWNHM2prcHlVQ0RCR01qVUc1b1VZMHcxZEFUajlaRnBveGY0NGsyV1Nycmw2UllWNHJWV0hmblJzWXpoNFQzaG95VTdnR1dtaXdPbVNCeWo0QXgyc2NiY1NfWFQtWG9n0gFzQVVfeXFMTlJHMHFJMWNWUzFuNGNtUHgxWUpkbDEyLWhUVlh5Z2gxd3JIdlUxTkJmU3V3RFBSM05OQ3NyNHpzQl9rNVdxel9LWW5vSGwwck56LVh3TVVnaUdNd2tKZWllZXpPZXloakJScGRYVFBuS1Y2bw?oc=5",
-        "pubTime": "2026-11-14 08:11",
-        "source": "news.google.com",
-        "titleZh": "美國官員表示：川普不打算在訪華期間提及英偉達及間諜問題——CNBC",
-        "descZh": "美國官員表示，川普不打算在訪中期間提及英偉達及間諜問題：CNBC"
       }
     ]
   }
