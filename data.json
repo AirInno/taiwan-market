@@ -55622,22 +55622,32 @@
       }
     ],
     "global": {
-      "sp500": 7070.12,
-      "sp500_chg": 0.33,
-      "nasdaq": 23923.28,
-      "nasdaq_chg": 2.52,
-      "us10y": 4.95,
-      "us10y_chg": 1.39,
-      "gold": 3691.4,
-      "gold_chg": 0.05,
-      "sox": 9798.72,
-      "sox_chg": 11.41,
-      "usdtwd": 33.12,
-      "usdtwd_chg": 0.24,
       "jpytwd": 0.2,
-      "jpytwd_chg": -0.68,
-      "vix": 22.03,
-      "vix_chg": -5.25
+      "jpytwd_chg": -1.07,
+      "gold": 3712.3,
+      "gold_chg": 0.62,
+      "vix": 20.38,
+      "vix_chg": -12.34,
+      "nasdaq": 24420.18,
+      "nasdaq_chg": 4.65,
+      "sox": 10180.03,
+      "sox_chg": 15.75,
+      "usdtwd": 33.08,
+      "usdtwd_chg": 0.11,
+      "qqq": 667.39,
+      "qqq_chg": 5.5,
+      "sp500": 7196.6,
+      "sp500_chg": 2.13,
+      "smh": 468.28,
+      "smh_chg": 13.25,
+      "xle": 58.69,
+      "xle_chg": -5.02,
+      "oil": 80.46,
+      "oil_chg": 3.79,
+      "us10y": 4.97,
+      "us10y_chg": 1.8,
+      "tsm_adr": 357.07,
+      "tsm_adr_chg": 10.12
     },
     "futures": {
       "自營": -1155,
@@ -55674,6 +55684,7 @@
         "融資餘額": 9336,
         "融券餘額": 43
       }
-    }
+    },
+    "us_close_date": "12/18"
   }
 ]
