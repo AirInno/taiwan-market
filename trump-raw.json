@@ -1,5 +1,228 @@
 [
   {
+    "date": "20261222",
+    "fetchTime": "2026-12-22 10:15",
+    "count": 24,
+    "articles": [
+      {
+        "title": "Murdoch's WSJ tears Trump apart over catastrophic failure - Alternet",
+        "desc": "Murdoch's WSJ tears Trump apart over catastrophic failure&nbsp;&nbsp;Alternet",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9tRW51RGhlNTJ4Zkh3aHh5aF9hV3NubS1uaHZDSm1ZelpIY014YmI2dmZ2Q1U3anBRa3RDT2w5V3I2bm5GbUIwTC12SndnaXR1VWwyTjZsNjZ2UWpOYUczNi1wWDFZY1k?oc=5",
+        "pubTime": "2026-12-22 09:18",
+        "source": "news.google.com",
+        "titleZh": "默多克旗下的《華爾街日報》因災難性失敗而痛批川普 —— Alternet",
+        "descZh": "默多克旗下的《華爾街日報》因災難性失敗而痛批川普&nbsp;&nbsp;Alternet"
+      },
+      {
+        "title": "Trump’s Year-End Foreign Policy: Iran Stalemate, Unhappy Allies, China Standoffs - The New York Times",
+        "desc": "Trump’s Year-End Foreign Policy: Iran Stalemate, Unhappy Allies, China Standoffs&nbsp;&nbsp;The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOX2dMZ18tdS1mLUZOaXJPV1Q2WVl1N2xyVURkRndDdUJaSzZGTF82dTViM3BUYU5tTGVFTlJMZ3RjZDVFazRTU29UaUxsZ3MxQVJRdGZSdnBJeHN5ZG9rXzBrNmpfX1N4OV9zRlQtQ2h1VmxaX2RrZTFuMVRLdE1jNHdEcnlodmtRcnc?oc=5",
+        "pubTime": "2026-12-22 07:38",
+        "source": "news.google.com",
+        "titleZh": "川普的年終外交政策：伊朗僵局、不滿的盟友、與中國的對峙——《紐約時報》",
+        "descZh": "川普的年終外交政策：伊朗僵局、不滿的盟友、與中國的對峙&nbsp;&nbsp;《紐約時報》"
+      },
+      {
+        "title": "Congress targets China's AI ambitions with sweeping bipartisan chip crackdown headed to Trump - Fox News",
+        "desc": "Congress targets China's AI ambitions with sweeping bipartisan chip crackdown headed to Trump&nbsp;&nbsp;Fox News",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbUVJc3FPTTFWR0xBdExxQmQ2RHpxMl9VYUhrN3lvVWwydVNmaGk4RVZRUGhZaWdfSURJMG5yUUREN2QwRHo0VENGR3N2OGFaTVliNm1LRnNyUVpUeW5yRmdVSE05UV9xNkhLWC1IaEgzYUFEc3Y5U09idEVZUFhwZU85Vy01bVMzR0NMODJkX2pRN0F4XzdiSy1yU01lV2J6SnpSQURNQ3ZWSnBzRXJHUU5LQkR6cWxP0gG-AUFVX3lxTE9hYmZwU1h3ZlJTMHJxeVFTRU1VaDJnX1A1bm5TTmw2cVU1a2JKcnc1QUpJSVRlOUV2MmVubFFxelBydWRFNUpOUkh0UXZ4ekF3SUhfWUp1RXhBaE1FeTZSZExhcTVzeFhqVUJJajBNcFlmWjNXUlY0WDZHeVk2bTZCRV9SRUlDZVBqM1BHd2FXTjVYU1hoVDVEN3FlNldNVzRaYlR0RUVKQmVGdnN3NlAtTU5va1FxS2gzcUQwOFE?oc=5",
+        "pubTime": "2026-12-22 05:35",
+        "source": "news.google.com",
+        "titleZh": "國會鎖定中國的人工智慧野心，一項由兩黨共同推動、針對半導體的全面打壓措施即將提交給川普——福斯新聞",
+        "descZh": "國會鎖定中國的人工智慧野心，一項由兩黨共同推動、範圍廣泛的晶片打壓措施即將提交給川普&nbsp;&nbsp;福斯新聞"
+      },
+      {
+        "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout - CNBC",
+        "desc": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout&nbsp;&nbsp;CNBC",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLT2FwLU1QVVJndlNKZXQ1ODZBSUJCNUY0QkUzdUpGN25Hd3F0SGFuZ2hMenRjNG1XNW1aaW5VcEdqWTluTXFVN2JWZVFXMTlLaHlxczFldjdvcFRsQ2VQUkl6SDAxSV84Q1FxRnZsaXZqZnJSUThhYzE1QzjSAYIBQVVfeXFMT3J2aGtXdzZOdHBEWDVhcXlRVF9qWG04Ui12V0tzYlh5eWdIWEd3MG9hVzd5aVlKNkNmM3Z6c0RLNUlxVHpZSUxBaVpicS1teXJVMU5aNG1lVnp6UlJqSUFCa0pPQ0FSTnM1Qm9oQk1vaFh5RkxpcDRVeUR6QXBSYUdKUQ?oc=5",
+        "pubTime": "2026-12-22 03:15",
+        "source": "news.google.com",
+        "titleZh": "美國眾議院通過人工智慧出口管制法案，並在英偉達醜聞餘波中將其送交川普審議 —— CNBC",
+        "descZh": "眾議院通過人工智慧出口管制法案，在英偉達醜聞餘波中將法案送交川普審議&nbsp;&nbsp;CNBC"
+      },
+      {
+        "title": "Why Donald Trump’s China Strategy Is No Strategy at All - The National Interest",
+        "desc": "Why Donald Trump’s China Strategy Is No Strategy at All&nbsp;&nbsp;The National Interest",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOXUxby1rdHRFVk83ZkRVZnhSZXhLQTJFV1I5UDduRTZ4VmFlMVkyLWJ4dXEzb2YzR0tSZlBtaWVYLWk2UkUyWnJQVVFCSWJLVmR4MDRMTjRGTHVMWk9RMGtBNERYRk1ndnczZGQ4OHltVVhUdk5QQ0hYTjVxVHZTeTZsN3lWVGs?oc=5",
+        "pubTime": "2026-12-22 01:19",
+        "source": "news.google.com",
+        "titleZh": "為何唐納德·川普的對華戰略根本算不上什麼戰略——《國家利益》",
+        "descZh": "為何唐納德·川普的對華戰略根本算不上什麼戰略&nbsp;&nbsp;《國家利益》"
+      },
+      {
+        "title": "China warns of retaliation if Trump signs new export controls into law — legislation bundles an 18-month Blackwell-class ban, smuggling detection, and allied chipmaking fab tool restrictions - Yahoo",
+        "desc": "China warns of retaliation if Trump signs new export controls into law — legislation bundles an 18-month Blackwell-class ban, smuggling detection, and allied chipmaking fab tool restrictions&nbsp;&nbs",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPY052NURyV24tbkxzQmQzZ0VkOExnNjM5VlpnWDB3ellndF9yUHNBLXROem9NZHFXYm91cU96WnZNYUtxNTFxbzdOejhlZzY2MEtkQTY3MU8xdHlMdE42YUVxekhfWjFwZzA1c3RuNHJZaGlUNTFuWFRjR0t0aFlXZ0Z5X2JHUGR5dTVDelJBZXhOVlpEaE1iT3JQZw?oc=5",
+        "pubTime": "2026-12-22 00:00",
+        "source": "news.google.com",
+        "titleZh": "中國警告，若川普將新出口管制法案簽署為法律，將採取報復措施——該法案包含為期 18 個月的「布萊克威爾級」禁令、走私偵測措施，以及針對盟友的晶片製造廠設備限制 - Yahoo",
+        "descZh": "中國警告，若川普將新的出口管制法案簽署為法律，將採取報復措施——該法案包含為期 18 個月的「布萊克威爾級」禁令、走私偵測措施，以及針對盟友晶片製造廠設備的限制&nbsp;&nbs"
+      },
+      {
+        "title": "'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge",
+        "desc": "The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism.",
+        "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
+        "pubTime": "2026-12-21 23:23",
+        "source": "feeds.bbci.co.uk",
+        "titleZh": "「無權力」——川普將安大略湖更名為「美國湖」一事引發法律挑戰",
+        "descZh": "羅徹斯特市與門羅縣表示，此舉是未經授權所為，且已衝擊了他們來自加拿大的觀光業。"
+      },
+      {
+        "title": "Trump Calls Taiwan Chips Made in China - BeritaJejaring.co.id",
+        "desc": "Trump Calls Taiwan Chips Made in China&nbsp;&nbsp;BeritaJejaring.co.id",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5OcjhkcHE3bm9SNzFGTFBEUEx5RllzQ2d5clNPdTNpNHBSNnpWSkYycm5yYVkzWVMwLTRyZ0QtZVhYYzVETVR5NGVSNnJJc1QwZk9JMXU0MVF3eFNXMHhDSktidGVpdnB4S3VBUDN2Tm45QQ?oc=5",
+        "pubTime": "2026-12-21 21:37",
+        "source": "news.google.com",
+        "titleZh": "川普稱台灣的晶片是在中國製造的 - BeritaJejaring.co.id",
+        "descZh": "川普稱台灣的晶片是在中國製造的&nbsp;&nbsp;BeritaJejaring.co.id"
+      },
+      {
+        "title": "Taiwan Rejects Trump's China Label for Semiconductor Chips - Limapagi",
+        "desc": "Taiwan Rejects Trump's China Label for Semiconductor Chips&nbsp;&nbsp;Limapagi",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE03bXhXSmZlek1wYTZaT3RaQjJadGhGcV8td2NWYnhXOVBaMUY4OEdzMFgzLXpfOFhDOTAxQUl6bjZ5eHl1Y291dy1vTzdHMnVYTmczdzJxZzd1eXA3Tl9heTV1NGs2QjBQR2c?oc=5",
+        "pubTime": "2026-12-21 21:25",
+        "source": "news.google.com",
+        "titleZh": "台灣駁斥川普將半導體晶片貼上「中國製」標籤的說法 - Limapagi",
+        "descZh": "台灣駁回川普將半導體晶片歸類為「中國產品」的說法&nbsp;&nbsp;Limapagi"
+      },
+      {
+        "title": "Trump Calls Taiwan Made Chips Chinese Amid TSMC Concerns - Peradaban.id",
+        "desc": "Trump Calls Taiwan Made Chips Chinese Amid TSMC Concerns&nbsp;&nbsp;Peradaban.id",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Ka3RoTjVBNWhPTlJUZFdodm85eVZWSG1NaTdEU2cwNUlCN3RxMkg2MmFCSVdzQUtuZVV3M3hFLVNMWlFQRnpzemZoeWpfNEcwWDhEdVMwdG0td0Y1c2tfSmlBaw?oc=5",
+        "pubTime": "2026-12-21 21:25",
+        "source": "news.google.com",
+        "titleZh": "在台積電引發擔憂之際，川普將台灣製造的晶片稱為中國製 - Peradaban.id",
+        "descZh": "川普將台灣製造的晶片稱為中國產品，引發對台積電的擔憂&nbsp;&nbsp;Peradaban.id"
+      },
+      {
+        "title": "Trump Calls Taiwan Chips Made in China Amid TSMC Tensions - cwibc.co.id",
+        "desc": "Trump Calls Taiwan Chips Made in China Amid TSMC Tensions&nbsp;&nbsp;cwibc.co.id",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ncXcwZm40TzJYaE9mU203cFFpWVdVeHdJY3Q3UkUtRkdvNVRQN0Zja1dobm8ydmk5VUNyd0IyZ2F6d0d4ZmVybm1IcFU5VXdHSWdPR1ktWDZFZzN6M2h0WXpkbXlrUzdl?oc=5",
+        "pubTime": "2026-12-21 21:24",
+        "source": "news.google.com",
+        "titleZh": "在台積電緊張局勢下，川普稱台灣晶片產自中國 - cwibc.co.id",
+        "descZh": "在台積電緊張局勢下，川普稱台灣晶片產自中國&nbsp;&nbsp;cwibc.co.id"
+      },
+      {
+        "title": "What the Next Congress Can Do About Trump’s Tariffs - Council on Foreign Relations",
+        "desc": "What the Next Congress Can Do About Trump’s Tariffs&nbsp;&nbsp;Council on Foreign Relations",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdDNoUF9YQ3pNRVp6T1drWUsyNjNzWU1pM2MzNjhSTVpKQXpvbkNIcW5XQ2hsQ1pxWl9CQjJISmExcUlVSDN6QUtLRGp6MEFMVC05a1NfWVRfM29mN2x5SXNkdnhpckszeWlPUEZfOFJPNVZyRDQxakZOU3ZuaFJUTmx5WllXQQ?oc=5",
+        "pubTime": "2026-12-21 20:00",
+        "source": "news.google.com",
+        "titleZh": "下屆國會能對川普的關稅採取哪些措施？——外交關係協會",
+        "descZh": "下屆國會能對川普的關稅採取哪些行動？&nbsp;&nbsp;外交關係協會"
+      },
+      {
+        "title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions - NPR",
+        "desc": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions&nbsp;&nbsp;NPR",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa1RlUnlxeERHREwweGF2ZkNtQXJpYXZOc3BVTWZnY2FqbVZWQm9nczJpS3FORVNXLTJjTndHZXBhNWpRSldWM3JVTkY3MjRXUUhlelZaWHFQZ2d2b2dsWkRwR2dIbWxRaXRNd0x3RTVPWVhoaGgzR0IxT0N3QXlYTzc4YURVbEtXVFdhenZEaS1DZ0huTmRPd1RiSFlwd2ptUlRfaUI2d1V0NVhheFJr?oc=5",
+        "pubTime": "2026-12-21 20:00",
+        "source": "news.google.com",
+        "titleZh": "川普稱台灣晶片為「中國製造」，引發對美國政策的質疑 —— NPR",
+        "descZh": "川普稱台灣晶片為「中國製造」，引發對美國政策的質疑&nbsp;&nbsp;NPR"
+      },
+      {
+        "title": "Some Hoosiers are souring on Trump's tariff promise - IndyStar",
+        "desc": "Some Hoosiers are souring on Trump's tariff promise&nbsp;&nbsp;IndyStar",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPU0ZETTNoMVMwT0hHdjdWZDJYODBRQ3RzZlNMT0hmdmYtU1h0QUt0U011Wlk0UlhlWmtyOVRHekJ1c29ScjNhUEVlZl9fUHVNbGM5Ti1nMnlNTWtqN1JuaGZhVDlTd0tya3B3cTRWZlkwYWxEdndXaUUxZ1ZNQW5MVWYwdnZVa1I0dzN4NDVabXpIRXd2Z3hpZnk3MVZvYUhTWmpNRjBpZURJMXNNaXF6NUxjcTFYZWN5Y3JF?oc=5",
+        "pubTime": "2026-12-21 18:31",
+        "source": "news.google.com",
+        "titleZh": "部分印第安納州居民對川普的關稅承諾漸感不滿 —— 《IndyStar》",
+        "descZh": "部分印第安納州居民對川普的關稅承諾漸感不滿&nbsp;&nbsp;《IndyStar》"
+      },
+      {
+        "title": "Trump calls Taiwan-made chips ‘made in China’ and Taipei pushes back - astig.ph",
+        "desc": "Trump calls Taiwan-made chips ‘made in China’ and Taipei pushes back&nbsp;&nbsp;astig.ph",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9UU2REYldkSENES0pnalBuVlFvc3dFQWFNUFRXdjdtZ3hUQmpIZkVpa1RNVnRhTElHSU45TzI4Z1M4M0VsMl9yYTZrN1Y3UjMwOWc1b1UzMC1mR2NJQmpXU1lteGZyMS04RlFMN1FSQVlxb2tNRTViYjNfOA?oc=5",
+        "pubTime": "2026-12-21 18:13",
+        "source": "news.google.com",
+        "titleZh": "川普稱台灣製造的晶片為「中國製造」，台北方面予以反駁 - astig.ph",
+        "descZh": "川普將台灣製造的晶片稱為「中國製造」，台北方面予以反駁&nbsp;&nbsp;astig.ph"
+      },
+      {
+        "title": "Slip or signal to Xi? Trump’s ‘made in China’ chips remark unsettles Taipei - South China Morning Post",
+        "desc": "Slip or signal to Xi? Trump’s ‘made in China’ chips remark unsettles Taipei&nbsp;&nbsp;South China Morning Post",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNX2R0YlRadXRuc0JsODNZX2I2WU9uaG9id0NtNDlmR1lxRFdNcVlGektKcUJ5UUMwdHRFbUU1b1VRY2lBWGhRTFVJMS1xUnN4alctSnIzYUJaMVJnZTFjdkxING5DSHlqMWFsZzBoaXI3MC1TOGhpbjBCSFNJSHg1VHBCeTd1WWNFNmJ5UkV6dmhDOWRZRTE0WnZaUjlBWFZFa1dUdDNzcl92V3VGTTZXX1pOTHVyNEVmM1ZXVnBLa3dGYXRIUzVmR9IByAFBVV95cUxOamVuNnZTX2ZBNWtBNlo0LWVnaHJiay1wQjZwUEs1U1YwSXI1NnJiUHNSVzE4cFhhNEppcXh0VnJxZVZXVFFaeDZFZ05vSWlHcDdjcmtoWUdtWE9rWW8tUld0d2pNVExlNTM4b2VKZkxWWWphdWNPUi16WHpteUJlRURrejYzbThxREh4Y0NvcElCeGxuVTJEY2EwekNCV0VZdTJ5NzlJaTVYdmNRTWIwZGR5NmE3RzQ3YzE1UEd6aDF2Q01iWmdIcA?oc=5",
+        "pubTime": "2026-12-21 18:00",
+        "source": "news.google.com",
+        "titleZh": "失言還是向習近平傳訊？川普關於「中國製造」晶片的言論令台北方面感到不安——《南華早報》",
+        "descZh": "失言還是向習近平釋放訊號？川普關於「中國製造」晶片的言論令台北方面感到不安&nbsp;&nbsp;《南華早報》"
+      },
+      {
+        "title": "Trump’s Impeachment Warning and Cabinet Meltdown Revealed - The Daily Beast",
+        "desc": "Trump’s Impeachment Warning and Cabinet Meltdown Revealed&nbsp;&nbsp;The Daily Beast",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORGcwTHdGYWNEN2FGNDU3aWs2RW01TS14WVlfMUl3a044YVAxWUVpTGZWV1lQMGlzU19iaU5OeXJwc0NBMmp3Z3BnTi1hbTJ6alA5Y0NTb0hrbHdTZVNCZFk5cm52WEpMdENiZm9oRENUa2NDdlRLSVgwSGJuVmlXTFhNZzNUXzBSVVZMa293VnlhYWJ0OEpndQ?oc=5",
+        "pubTime": "2026-12-21 17:40",
+        "source": "news.google.com",
+        "titleZh": "川普的彈劾警告與內閣動盪內幕曝光——《每日野獸》",
+        "descZh": "川普的彈劾警告與內閣動盪內幕&nbsp;&nbsp;《每日野獸》"
+      },
+      {
+        "title": "‘Stop use of military force’: China says will support Cuba after Trump’s ‘dramatic’ development teaser - Firstpost",
+        "desc": "‘Stop use of military force’: China says will support Cuba after Trump’s ‘dramatic’ development teaser&nbsp;&nbsp;Firstpost",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNeG9PNVZtd25QNlptWm9GZTB1UGFKaUpmb1ZnYnB6WkxiaE5qMHlWNnBNWGFBcG5SeWl1WmhTd2NObDZ3LTBSaFhPY0JlMGgwZVVtNWl4MTRhWnFrSldKT1Z2SUVEcTB0VkRoWUVjOWFFY1JVMVZOOTFOTjV4d0xwVGI4ejVCSk9XeFJNNXJCLVhySTVVNjRRNU1lRTBsaXctN1RGZVVxNGY1TmZNZnhWcjlURGZxaTNlQlQ2Ml9XRmZaTVFMTXlBYWhtVWs3LTV2LVc5Y1VyTG5USzduX3BLZtIB5gFBVV95cUxNbFBUR3dIZHN3SFdiaEN6VnM4YXd4cG9xbk54Ykc0RUJoU2RRbVZIa1R1VExXMXJZUFFiV19hMDh6X1g0UjByOThLdFNTWkE4ZjRfc1Y3X25IdVdXdU9zSUlNM0VmTmJPWjMwcHhDZkQ2bnJ0MHFibE1mOFgzQ0lqajVBTzFFVGgxUGFUbU0wUFVHYXZOVVVuY0MyNFR1VUJtSHJrRS1TYlNoczh4RGluaG9ZVE10MEs5cmZuZjd0cEptdnM2NlFUcnJJMlNkcHBHQXNBMWVJWEw1TUlDcWI4Z2plclNaZw?oc=5",
+        "pubTime": "2026-12-21 17:02",
+        "source": "news.google.com",
+        "titleZh": "「停止使用武力」：中國表示將支持古巴，此前川普曾預告「戲劇性」發展 - Firstpost",
+        "descZh": "「停止使用武力」：中國表示將支持古巴，此前川普釋出「戲劇性」發展預告&nbsp;&nbsp;Firstpost"
+      },
+      {
+        "title": "JPMorgan Warns Old Tariffs Die Hard as Trump Rebuilds His Trade Wall - The Dark Side Of The Boom",
+        "desc": "JPMorgan Warns Old Tariffs Die Hard as Trump Rebuilds His Trade Wall&nbsp;&nbsp;The Dark Side Of The Boom",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQM1E1elAyNlp1bExkWXNMN2NEMTNmcmJLUmxPaDF2ZUlVT3pIYTNyQjNiazM5cjhFY0tXZUd4X3BqcVc4WGNCRnF4dFhLalFSNTZtSmZQUzlkS004UGxDSUhRcE13akl5YlV4eUh3Qno3dFo3eHBneV9ZeTJnR0t6M3FVUU5Gdw?oc=5",
+        "pubTime": "2026-12-21 13:30",
+        "source": "news.google.com",
+        "titleZh": "摩根大通警告：舊關稅難以根除，特朗普正重建貿易高牆——繁榮背後的陰暗面",
+        "descZh": "摩根大通警告：舊關稅根深蒂固，而川普正重建他的貿易高牆&nbsp;&nbsp;繁榮背後的陰暗面"
+      },
+      {
+        "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+        "desc": "Thomas Massie does not back down on Sunday, calling the first lady's comments a political \"distraction\".",
+        "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+        "pubTime": "2026-12-21 01:12",
+        "source": "feeds.bbci.co.uk",
+        "titleZh": "第一夫人梅拉尼婭·川普稱共和黨人對愛潑斯坦的指控是「謊言」",
+        "descZh": "托馬斯·馬西週日並未退讓，他將第一夫人的言論稱為一種政治上的「轉移視線」。"
+      },
+      {
+        "title": "Trump Calls TSMC’s Taiwan Chips “Made in China” - 24/7 Wall St.",
+        "desc": "Trump Calls TSMC’s Taiwan Chips “Made in China”&nbsp;&nbsp;24/7 Wall St.",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQclRoaEkyNVRnNHhUMWJpSkRWQ1B4MnhQSUh6cjVybEdzUHhYQmRRdFBCMmRNZ3Q1TS1aSFZBOXFqbDNZYWpIRExlNjE1OGs1NEh3VVVNOVpYMWQ2b0hpY01wQnhoQ1BBaXlCakJnTEZ6aV8tWGw0VW9Hc2pPN2VIUVh1UzBLemJzNEJmTFJsMmt0QQ?oc=5",
+        "pubTime": "2026-12-20 22:37",
+        "source": "news.google.com",
+        "titleZh": "川普稱台積電的台灣晶片為「中國製造」——24/7 Wall St.",
+        "descZh": "川普稱台積電的台灣晶片為「中國製造」&nbsp;&nbsp;24/7 Wall St."
+      },
+      {
+        "title": "Trump Admin Targets 47 Companies, MSFT Moves Up Deadline and More: This Week in Tech - Benzinga",
+        "desc": "Trump Admin Targets 47 Companies, MSFT Moves Up Deadline and More: This Week in Tech&nbsp;&nbsp;Benzinga",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcFYzaEl5YzR1ZDVLZXdDM2Nhdk1VNFlabmdxNW9UM1BxTGhLd3VGeS16ekNDQ2h6cGZwc25IZC02UjJHUVRJMUhQZGlPekNuVnhRZzNLakdPVktXTDJMT1l1MzVxS29ETE43VkRUcEVMdGNNLXh0eWZqUGUwMS1kZWRuYktscVpHM3c?oc=5",
+        "pubTime": "2026-12-20 21:00",
+        "source": "news.google.com",
+        "titleZh": "川普政府鎖定 47 家企業、微軟提前截止日期等：本週科技要聞 - Benzinga",
+        "descZh": "川普政府鎖定 47 家企業、微軟提前截止日期等：本週科技要聞 &nbsp; &nbsp; Benzinga"
+      },
+      {
+        "title": "Trump’s tariff roller coaster: How it could reshape global trade in 2027 - The Financial Express",
+        "desc": "Trump’s tariff roller coaster: How it could reshape global trade in 2027&nbsp;&nbsp;The Financial Express",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbmdXNU41bGdoYTR5LXMydkZvN3JxTlljUzBka3F3UWpRNVJ5bDlZYWw3N0pNR2ZlTEJxZTAtWV9lTHAyWU9MRkhOYlBfQ2x3UFZYQm1GaVZiSE90MVdGcGM1R0dJVXU1NU9ZY3BsRExWZ29GUWlZbFh1RXlGVHdWa01QSHF6RF9ST3JWdUQ4b0pSSjFURldrd0E5UkJ3cU5OaEtUZEVsdU1jbGxFeHJSU2QtSEphUF8wMDM0TGlhMzd4X3FqMEJxQtIBzwFBVV95cUxPNEJWdGlHQ2h5d0w3azJQci1ZZHRpVzNZeDJ2a21RZWNKWUFGUUtMYmhqOGJFS3FDOXNnek1tMExtcEcwVDVfc2dEbjJuRWNTSXlJLWliWVV5SXJWUV9VRDBwOE4xbnhVSy1mZUEtajJrc1UtY1ppRkV4S1dkd0oyalhUel9JSUJjQXRIYlByMGV0VmV2bUQ4SWM1WGloSXA2ZURXUW1wNHlySEFGbUVKR1BrZlgzaXphRXg3LUo1RjVYb1pKT2t3OENoVGN2MGM?oc=5",
+        "pubTime": "2026-12-20 18:40",
+        "source": "news.google.com",
+        "titleZh": "川普的關稅過山車：它將如何重塑2027年的全球貿易——《金融快報》",
+        "descZh": "川普的關稅過山車：這將如何重塑2027年的全球貿易？&nbsp;&nbsp;《金融快報》"
+      },
+      {
+        "title": "Trump set to impose sweeping tariffs on 60 trade partners - ABC News - Breaking News, Latest News and Videos",
+        "desc": "Trump set to impose sweeping tariffs on 60 trade partners&nbsp;&nbsp;ABC News - Breaking News, Latest News and Videos",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNa1BDcjdFRHFWaGlkYlMzZi1ZY2hCaVR5dGRpalctVTI1Q2poOGxFcXZqdmZfX2lqaVZxRmo3MWZIZ2ZUU0xCMm44OFdibDRCNF9BOVNmT1VHNURxR0tabkNtaVdoNTRaTW81cVIyVUdvanhBUS1rX3pEZFdyQmNSbDVDa0VMM2tPVGhYbDkwR1VhcUJJTDJXVmhNZVVVNi1L0gGmAUFVX3lxTE5UdFo2TDl4c1R2ZWRuX1ZxbTA3UmdwQnlrbVh1OXUyd1pucVlQS2dqY2VsbnRNSGt3WWljNkZ3V2kySmZNUzJ4WVBaT2NXSGRuUFlqRmx1UXNzSlEwZkV1MGRWVWxNbHdBcnY3Vm9CMVFqSWZxdnI3TkZqbWxValByNzBMRWxBR3BraFBtbEVuUFBvNDNpUVNBdWVkN3V6enc1YjlIWXc?oc=5",
+        "pubTime": "2026-12-20 18:09",
+        "source": "news.google.com",
+        "titleZh": "川普即將對60個貿易夥伴國實施全面關稅 — ABC新聞 — 突發新聞、最新消息與影片",
+        "descZh": "川普即將對 60 個貿易夥伴國實施全面關稅&nbsp;&nbsp;ABC 新聞——突發新聞、最新消息與影片"
+      }
+    ]
+  },
+  {
     "date": "20261221",
     "fetchTime": "2026-12-21 07:43",
     "count": 13,
@@ -7228,301 +7451,6 @@
         "source": "news.google.com",
         "titleZh": "川普披露數百筆股票交易，包括英偉達和太空探索科技公司——《新聞週刊》",
         "descZh": "川普披露數百筆股票交易，包括英偉達和太空探索科技公司&nbsp;&nbsp;《新聞週刊》"
-      }
-    ]
-  },
-  {
-    "date": "20261121",
-    "fetchTime": "2026-11-21 09:36",
-    "count": 32,
-    "articles": [
-      {
-        "title": "Trump says US flight systems are 'ancient' but 'safe' after ground stop",
-        "desc": "Trump backed members of his administration who are asking for $50bn to rebuild air traffic control systems in the wake of last Friday's major outage.",
-        "url": "https://www.bbc.co.uk/news/articles/cr930ney9d1po?at_medium=RSS&at_campaign=rss",
-        "pubTime": "2026-11-21 09:02",
-        "source": "feeds.bbci.co.uk",
-        "titleZh": "川普在航班停飛後表示，美國的航班系統雖「陳舊」，但「安全」",
-        "descZh": "川普支持其政府中那些要求撥款500億美元，用以重建空中交通管制系統的官員——此舉是針對上週五發生的大規模系統故障所採取的措施。"
-      },
-      {
-        "title": "Trump says he’ll penalize U.S. companies that build data centers in other countries - Los Angeles Times",
-        "desc": "Trump says he’ll penalize U.S. companies that build data centers in other countries&nbsp;&nbsp;Los Angeles Times",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONXlDVElKbkhuMnA1WXQ5NmNsd3BZa1NWc2hSbi1FU1RHMnBZbzVmaTM3Slh4N2JyOFVCY0JXd3FTSDJzenBVbmdDWGQ2cUtPNWFVSzNfSjVPdVFBWWZ6RGxjRy1ZejBYb2ZjT2ZjSHJwQ1pydGd0ZnBEZVpBT1VHOFp3ZDhlLUVJSWZ2bHAyWDVhQnpzMWx5dWZONEZxYVZodUtHMUxjaENPblJ6Vk1RMnJ1Vlo4ZzU4b09j?oc=5",
-        "pubTime": "2026-11-21 05:58",
-        "source": "news.google.com",
-        "titleZh": "川普表示將對在其他國家興建資料中心的美國企業實施懲罰措施——《洛杉磯時報》",
-        "descZh": "川普表示將對在其他國家興建資料中心的美國企業施以懲罰&nbsp;&nbsp;《洛杉磯時報》"
-      },
-      {
-        "title": "Trump’s Treasury Secretary Keeps Nvidia’s H200 China Policy as House Data Show Nearly 880,000 AI Chips Approved - Yahoo Finance",
-        "desc": "Trump’s Treasury Secretary Keeps Nvidia’s H200 China Policy as House Data Show Nearly 880,000 AI Chips Approved&nbsp;&nbsp;Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ2MxY1g0UC1TeWt1VFlybUp0RkxhQVFDQmhqSkl2b3diT1lSR28wajRfSEhtNUtnQmliRVJqVzBPdGxCSHJMbFhjVkdYQ1NXOTBJRHh6ZFlFVmxTdHNLVjdReUpDbU1KTHc4OXdQOVRfUWxhOGE5TncxdWxlc2ZPNm9MRXl6UUVDeVdnTzB4SlRiMTI0bHNaNzNIVGVzNG5RalNV?oc=5",
-        "pubTime": "2026-11-21 05:58",
-        "source": "news.google.com",
-        "titleZh": "川普的財政部長維持英偉達 H200 的中國政策，而眾議院數據顯示已批准近 88 萬顆 AI 晶片 - Yahoo 財經",
-        "descZh": "川普的財政部長維持英偉達 H200 的中國政策，而眾議院數據顯示已批准近 88 萬顆人工智慧晶片&nbsp;&nbsp;雅虎財經"
-      },
-      {
-        "title": "Trump asks Nvidia to give Jensen Huang a ‘second chance’ - Politico",
-        "desc": "Trump asks Nvidia to give Jensen Huang a ‘second chance’&nbsp;&nbsp;Politico",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcG1LUmVCZXVDb3FZSEsta0pLMlR5R2FEdm5LYjRkUmtSWEhESU4yN2EzZE91c1hqV09tQ24tcFhkZksxcmRPekdrMURIY0ZwQ3g2SWpOWEdIRXZ3Y2Zqb0VFOHZydlRuckxUM0IyYXpqWU9oRjRXY211ckw2R3VhWGdIVVRtVmJBdTBVTFVMUWtYWW8xR1FxbEZPYmcxMTdnU3E4ZUtaYw?oc=5",
-        "pubTime": "2026-11-21 05:41",
-        "source": "news.google.com",
-        "titleZh": "川普要求英偉達給予黃仁勳「第二次機會」——《Politico》",
-        "descZh": "川普要求英偉達給予黃仁勳「第二次機會」&nbsp;&nbsp;《Politico》"
-      },
-      {
-        "title": "Trump critiques Jensen Huang's replacement as he wades deeper into Nvidia turmoil - Yahoo Finance",
-        "desc": "Trump critiques Jensen Huang's replacement as he wades deeper into Nvidia turmoil&nbsp;&nbsp;Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQS3ZvR0JvcjNIRU9VTzVSbC1DS3hRZUc5Nkk0dkVQaUFuSFVuN3Q2TGt3Ny1wNWtJejZvRHFoUDNwRWhqSlJ4RnNTbXIxbVRkTWg3bmNFVkVEQXVhbzk0MHNzb0dKaG9OQkRwWWR4ZTZrWjZsUml1Smtuekg2cnRwVm55Y1pSdTEwWi1hb0o4Zm5yd29YdWxua3NLbGtkYmlUSHJLUWJLNUJHQTlOYTVpV2VlbTlVUUcxcUg2WWVKdGpoc0VVRDNMYUNCamJvQ2ZKMzJV?oc=5",
-        "pubTime": "2026-11-21 05:07",
-        "source": "news.google.com",
-        "titleZh": "川普批評黃仁勳的繼任者，同時更深地捲入英偉達風波之中 — 雅虎財經",
-        "descZh": "川普批評黃仁勳的繼任者，同時更深地捲入英偉達風波&nbsp;&nbsp;雅虎財經"
-      },
-      {
-        "title": "Trump threatens ban on US firms building AI data centres overseas",
-        "desc": "The US president provided little detail on the potential policy, saying others in his team were hearing about it for the first time.",
-        "url": "https://www.bbc.co.uk/news/articles/cmde1lw9y54ko?at_medium=RSS&at_campaign=rss",
-        "pubTime": "2026-11-21 04:54",
-        "source": "feeds.bbci.co.uk",
-        "titleZh": "川普威脅要禁止美國企業在海外興建人工智慧資料中心",
-        "descZh": "美國總統對這項潛在政策幾乎未透露任何細節，並表示其團隊中的其他成員也是首次聽聞此事。"
-      },
-      {
-        "title": "Trump, Xi Agree Major Military AI Decisions Must Involve Humans At Summit - Forbes Middle East",
-        "desc": "Trump, Xi Agree Major Military AI Decisions Must Involve Humans At Summit&nbsp;&nbsp;Forbes Middle East",
-        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxObkdXd1RaeVpxQnZBeDVDUktnaGpDTUtQYk9BcENEQTVlejQ4SW4zZWNPUURZYkJMNERZMUxNcmdoNkRrQjQ3UDVuS2ktWmJ5eUpHUEJkNmNQaXJ5Z3YzTTAtcUtZa1hYS0FSUDYzM2ZpNWRjOVpPMTFkQWZYRHZKdnVYbG95WkdGbDFDVXN3QWRoRjBTemNQVElZS0xYcEpGcWZIUlJDS215UWM1X2JtYTRhakpROWlNbUUwVUpBdllJYUJfZWFSZk9jRXZTbmtuSDBjaEpmSEJuLV9iTThwTTdJOERuSUNJ?oc=5",
-        "pubTime": "2026-11-21 04:14",
-        "source": "news.google.com",
-        "titleZh": "川普與習近平在峰會上達成共識：重大軍事人工智慧決策必須有人類參與——《富比士》中東版",
-        "descZh": "川普與習近平在峰會上達成共識：重大軍事人工智慧決策必須有人類參與&nbsp;&nbsp;《富比士》中東版"
-      },
-      {
-        "title": "Friend zone: rejected by US voters, Trump enjoys autocrats’ warm embrace - The Guardian",
-        "desc": "Friend zone: rejected by US voters, Trump enjoys autocrats’ warm embrace&nbsp;&nbsp;The Guardian",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQllPYVVySEx3bERBWUx0WUlKd2NTWjhEd2l6QW90cG5yUUU5ckg5eE85NmF1ZmxBYk5oTDFleDFzY3RmQ3R1eDREX1hZbmpnZkdXWmwybFVRcm84RmVJVXVoSTduUVZxS0R4SXNsc0hxSUpDUlpQVzRXZUI3RnN3Znk0dUtwMU1nV2RPXzBvYnpUSFkxV21vSA?oc=5",
-        "pubTime": "2026-11-21 03:51",
-        "source": "news.google.com",
-        "titleZh": "「朋友區」：遭美國選民拒絕，川普卻受到獨裁者的熱情擁抱——《衛報》",
-        "descZh": "「朋友區」：遭美國選民拒絕，川普卻受到獨裁者的熱情擁抱&nbsp;&nbsp;《衛報》"
-      },
-      {
-        "title": "Trump says he still backs Lutnick, urges Nvidia's Huang to apologize - Reuters",
-        "desc": "Trump says he still backs Lutnick, urges Nvidia's Huang to apologize&nbsp;&nbsp;Reuters",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSGQwWUVrODhUa2V5cklXNHcxR3pRbVlPaWxkRlJqV1JYZ3JaV200OHUyZ2JhMUNKbTdFMjlEWEJNNUZPQjFDSG1ZLTlMWGJQZUJSalNuVXVDU0pBRkZERkpTOGZ0SkpHYWlWcGJJUmhMeG9JMmphSk5QSkl0ZlNaaGF4TndiT3FKbUZWbUhzbkdrellveFBtQTdoc2loWHdkREt1NzhfXzI0djg4?oc=5",
-        "pubTime": "2026-11-21 03:45",
-        "source": "news.google.com",
-        "titleZh": "川普表示仍支持盧特尼克，並敦促英偉達的黃仁勳道歉——路透社",
-        "descZh": "川普表示仍支持盧特尼克，並敦促英偉達的黃仁勳道歉&nbsp;&nbsp;路透社"
-      },
-      {
-        "title": "Trump Says Huang Should Return to Nvidia After ‘Big Apology’ - Bloomberg.com",
-        "desc": "Trump Says Huang Should Return to Nvidia After ‘Big Apology’&nbsp;&nbsp;Bloomberg.com",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbFdfWGphRTBrWWxRT1M4bm1uMmZ2cHh4UmFJNEJFXzVxRXh3aThLVWtsMjBNRVVxV2J1RXAyTTh6NkpmMExOZkR5ekNmcHh0bFBzcGFvT21DQWVsVEdXRUcwT1NCTWI0dWtVbjcwaDJuT0F1bnUtY0wzWHVRUXNCR2U2dWFrTmxOaGFzaVZXQ004OFVYUjd6cmJQUmRfdVNubXc5V0tfd1FpMURubnU4bzZTNA?oc=5",
-        "pubTime": "2026-11-21 03:27",
-        "source": "news.google.com",
-        "titleZh": "川普表示，黃仁勳在「鄭重致歉」後應重返英偉達 - Bloomberg.com",
-        "descZh": "川普表示，黃仁勳在「鄭重致歉」後應重返英偉達&nbsp;&nbsp;Bloomberg.com"
-      },
-      {
-        "title": "Trump: Nvidia Should Give Jensen Huang 2nd Chance - Newsmax",
-        "desc": "Trump: Nvidia Should Give Jensen Huang 2nd Chance&nbsp;&nbsp;Newsmax",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdTlzY2RuYkdaaEZ6N0l1Sk5GVjJXanpMTDBHMC1qdXp2ZC1ZS1FIYlJKdFNiUm9fWmtwQW0tZTliWWdmM1RCSzRra0NsNjRsNjhyTFBPRm5DQmtHMkg3NU5qQk9RX3dpZzBmSVEydTVYVUJfMXFpRFZudk1VLVlCRw?oc=5",
-        "pubTime": "2026-11-21 03:15",
-        "source": "news.google.com",
-        "titleZh": "川普：英偉達應給予黃仁勳第二次機會 — Newsmax",
-        "descZh": "川普：英偉達應給予黃仁勳第二次機會&nbsp;&nbsp;Newsmax"
-      },
-      {
-        "title": "White House removes cyber-security chief after series of tech outages",
-        "desc": "He has been fired after losing the confidence of new White House chief of staff Stephen Miller, according to reports.",
-        "url": "https://www.bbc.co.uk/news/articles/cwz0k3nn5p5mo?at_medium=RSS&at_campaign=rss",
-        "pubTime": "2026-11-21 03:03",
-        "source": "feeds.bbci.co.uk",
-        "titleZh": "白宮在一連串技術故障後撤換網路安全主管",
-        "descZh": "據報導，他因失去白宮新任幕僚長史蒂芬·米勒的信任，已被解僱。"
-      },
-      {
-        "title": "Trump threatens ‘tremendous penalties’ on companies that build AI data centers overseas - NBC News",
-        "desc": "Trump threatens ‘tremendous penalties’ on companies that build AI data centers overseas&nbsp;&nbsp;NBC News",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQM0o5WHN5SDItSlJ4bDJtMTE3YWZUYi1kbUpzaDMwb29jTW93QjhuN0QxMVB4VDRyUE1ZZzh1WElUX1h0V3VCc3V4VV9rZ202WUhnQ25oYXNJeFAtOHRXZ1Jpd3B5LVFLNmg5bEkzbXVwWDlCdWI2bVJoN1VmbVR4V1lYNVdnWml0RW9DZ25CV2wxTUtUeDlaeG93?oc=5",
-        "pubTime": "2026-11-21 02:37",
-        "source": "news.google.com",
-        "titleZh": "川普威脅對在海外興建人工智慧資料中心的企業施加「嚴厲懲罰」——NBC新聞",
-        "descZh": "川普威脅對在海外興建人工智慧資料中心的企業施加「巨額罰款」&nbsp;&nbsp;NBC新聞"
-      },
-      {
-        "title": "Experts React: Takeaways from President Trump’s Trip to Asia - CSIS | Center for Strategic and International Studies",
-        "desc": "Experts React: Takeaways from President Trump’s Trip to Asia&nbsp;&nbsp;CSIS | Center for Strategic and International Studies",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdzVEeHFJQ0VKTHNQcDVhWElPR3pvVkg2MWYtYlZmUHRWNDNyZzdkSUd3MEF1bXZQQmdNUk43VzZkLUZDazJWZWE3M09JaXdRRUdySFV1VC1UNGxOanU1UThYRnR0NE9EQW9PTERtd3M3RjRKd0pkWUUyN1VxM25QR3FzQTZIN28?oc=5",
-        "pubTime": "2026-11-21 02:14",
-        "source": "news.google.com",
-        "titleZh": "專家觀點：川普總統亞洲之行的啟示 - CSIS | 戰略與國際研究中心",
-        "descZh": "專家觀點：川普總統亞洲之行的啟示&nbsp;&nbsp;CSIS | 戰略與國際研究中心"
-      },
-      {
-        "title": "Democrats and Unions Are on a Collision Course Around Tariffs - NOTUS",
-        "desc": "Democrats and Unions Are on a Collision Course Around Tariffs&nbsp;&nbsp;NOTUS",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9SYmtTbHNWVVhzUjR5X0JTdXRTbnEwN1VyVVBxelVNZ3g2TnRtOVFPTWdXWFZleEJlY1VTbVdKeGl5LTR0VmUteDJtN1lrTXc0YTJjbXVVYy1ueGMxZUFrVmFwSko3MXVIcEd1cWMyMA?oc=5",
-        "pubTime": "2026-11-20 18:04",
-        "source": "news.google.com",
-        "titleZh": "民主黨與工會因關稅問題走向對立——NOTUS",
-        "descZh": "民主黨與工會因關稅問題走向對立&nbsp;&nbsp;NOTUS"
-      },
-      {
-        "title": "Trump's ‘Golden Dome’ in Greenland risks being ‘absolutely devastating’ for U.S.-European relations - Fortune",
-        "desc": "Trump's ‘Golden Dome’ in Greenland risks being ‘absolutely devastating’ for U.S.-European relations&nbsp;&nbsp;Fortune",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZlJoQXozSzFFTlZiN0ZWY191bm9SdThVa3h0WXNqQ2dONXBiRkxkSlpybmFMQS1qQmFZRjFtRVB1bkFCYWxNR1FPRk01OHdZaE82dmdWcXhpTFVrb1U2X2ppMW1HaHRDMEQ0bUtzaE9xM1o4RWtlbXN2cHVuMmhSNVFZYTVnenl0ZXdzamZMdWVSQUE0c2t1VTNVbUwzZ3BmQlRmdVprTHVJMDcyVmZIV0JJMzNmNDljd1E?oc=5",
-        "pubTime": "2026-11-20 16:00",
-        "source": "news.google.com",
-        "titleZh": "川普在格陵蘭的「金色圓頂」計畫恐將對美歐關係造成「絕對毀滅性的打擊」——《財星》",
-        "descZh": "川普在格陵蘭的「金色圓頂」計畫恐將對美歐關係造成「絕對毀滅性的打擊」&nbsp;&nbsp;《財星》"
-      },
-      {
-        "title": "Trump's personalized diplomacy hits its limits with 3-way summit - Reuters",
-        "desc": "Trump's personalized diplomacy hits its limits with 3-way summit&nbsp;&nbsp;ReutersAt China summit, Trump calls Putin 'my friend' amid Ukraine war&nbsp;&nbsp;ABC News - Breaking News, Latest News and ",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdERQSHBUWVRvbktIZEo4ZDFTS2FKNzZjRUwzamQ5VjkwUE9RQl9KSkoxdmJ2QmNnT2tzNkdKc2dYNjNNQ2Q3RVNERlB3X1NOa3FUTU5XdmNocGtRdWdSSzIyelZhd3Mwc0JEd0t6dXhicEd4TVRPclNPcy1TTkQwcFE5OVV1WFBrUmNEcWFRenA0TGJYMDh2OWMtaV9PZmd1LXJWa0hUMWU1bE5JSjcwTw?oc=5",
-        "pubTime": "2026-11-20 14:03",
-        "source": "news.google.com",
-        "titleZh": "川普的「個人化外交」在三方峰會中遭遇瓶頸——路透社",
-        "descZh": "川普的「個人化外交」在三方峰會上遭遇瓶頸&nbsp;&nbsp;路透社　在中國峰會上，川普於烏克蘭戰爭期間稱普丁為「我的朋友」&nbsp;&nbsp;ABC新聞 - 突發新聞、最新消息及"
-      },
-      {
-        "title": "Trump reveals hundreds of stock trades, including Nvidia and SpaceX - Newsweek",
-        "desc": "Trump reveals hundreds of stock trades, including Nvidia and SpaceX&nbsp;&nbsp;Newsweek",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcVRQYjdOc1FCYTNaUld4WndkT0I0SFdpamVKTG9VelA4Zl9VVU45eE5aRU5OVWFzQnN1YUxVMzQwRGR1cDhsQW81LUlraWV2TlNxY2xtLWYtUFMwZVdZS2Vub1VrX3BFZUJJVUl2Z3FXakVGYVJnTnlxV1NwOFRReXdOUWJ3TFN0WmhVNV9ybXg?oc=5",
-        "pubTime": "2026-11-20 10:00",
-        "source": "news.google.com",
-        "titleZh": "川普披露數百筆股票交易，包括英偉達和太空探索科技公司——《新聞週刊》",
-        "descZh": "川普披露數百筆股票交易，包括英偉達（Nvidia）和太空探索科技（SpaceX）&nbsp;&nbsp;《新聞週刊》"
-      },
-      {
-        "title": "Canadian winery considers shifting business to China as Trump tariffs raise concerns for New York economy - Spectrum News",
-        "desc": "Canadian winery considers shifting business to China as Trump tariffs raise concerns for New York economy&nbsp;&nbsp;Spectrum News",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcWluSVNRLUt6RFRXWExqbEJrUEJ2Sm84b1NMdWw2LWxLX3E0QUUyU3BLNEE4SlJHUElDVkRXdXY0WlRNUDJqNmhSaUYtc1hyTEhKVVg4RXV6TjFvZEVEUFJhWFZRSUtHRTB0OW1BVnViVkhXeDJYSmN1SnVuUjdYT3F1NnQxNTNrVHRRc2JwN0JvYWdWdVpneE5VWG5DdnFtOTV0R2FzOUgtYzhfeFd4ekpvZw?oc=5",
-        "pubTime": "2026-11-20 09:00",
-        "source": "news.google.com",
-        "titleZh": "加拿大酒莊考慮將業務轉移至中國，因川普的關稅措施引發對紐約經濟的擔憂——Spectrum News",
-        "descZh": "加拿大酒莊考慮將業務轉往中國，因川普的關稅措施引發對紐約經濟的擔憂&nbsp;&nbsp;Spectrum News"
-      },
-      {
-        "title": "Trump’s trilateral draws backlash from Republicans and Ukraine allies - Politico",
-        "desc": "Trump’s trilateral draws backlash from Republicans and Ukraine allies&nbsp;&nbsp;Politico",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYnhZLVp2Y25hNHlIRGk5TVpEUWlKcmFIN2xyUnZkWHFyTEJRTFhReVFmeENkdTJrMUxia2s5LVdzSnI1UHBmM2h1MVlRYUtCQW53MFdhWlFwb3NKTGpCaFNuV1piUjRSUl9kSWdic19ZaTIyVGdXRUFzS2ZiZXNoN09McmhuNHBoLWVkWlhIaWVKUEdkYVJUcHdrSS1ya1QwQ3RjcA?oc=5",
-        "pubTime": "2026-11-20 08:06",
-        "source": "news.google.com",
-        "titleZh": "川普的「三方會晤」引發共和黨人與烏克蘭盟友的反彈 —— 《Politico》",
-        "descZh": "川普的「三方會晤」引發共和黨人與烏克蘭盟友的反彈&nbsp;&nbsp;《Politico》"
-      },
-      {
-        "title": "Trump administration approved shipment of nearly 900,000 AI chips to China - The Hill",
-        "desc": "Trump administration approved shipment of nearly 900,000 AI chips to China&nbsp;&nbsp;The Hill",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPU21ybUlsOHNXaXhtcDgwZDhSUHZVNVZNaW9ycDJVQThjcHFwc2IwbS1fN3czVHJnMksyZEpadmh6R2gyQU5lWlZOdUVfSzdoUHN5ZVZJMXFNWkZFTE51enRlOU9RVzZjeHpBUHBSSFVhT0R2RHNpRFVZazcxdFM3ctIBhgFBVV95cUxNQmd1aDAzVWFnVmNtRmZfU1k3V1ZvLUNUd2hPWmNoclBMZWh6Q0RDb2d0eTNJRDRNUnZfUm56aGZXVGo4SHc4VlFiT3E4b3lvRUtvMWwzQ2kyZ3pFR1BENjFlLTFvbFJOWi1jdzlxdVFJMFZCTVllNV9CRnQwaDhzcWxVSjExQQ?oc=5",
-        "pubTime": "2026-11-20 05:49",
-        "source": "news.google.com",
-        "titleZh": "川普政府批准向中國出口近90萬顆人工智慧晶片——《The Hill》",
-        "descZh": "川普政府批准向中國出口近 90 萬顆人工智慧晶片&nbsp;&nbsp;《The Hill》"
-      },
-      {
-        "title": "Dan Sullivan’s loss is an indictment of Trump’s tariffs - Washington Examiner",
-        "desc": "Dan Sullivan’s loss is an indictment of Trump’s tariffs&nbsp;&nbsp;Washington Examiner",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMkV5OTBFZFBpXzlOaGV1SDNKWVVVNVd5TFZHQ2VybnJWSktXQ2lfUU81dzBOR1A4WWoxWGMtdW1TejZoWGN1ZFVsUDAtSzYtM2I1ZFNaaFdmakc1OGwtaVUwNFRlbnFBa213THNja041RUlCdlpxNG9YamhWSkhFdVk1LWM3MkxNaEliRjhMZVdwTXBXWmEyRGJHblg?oc=5",
-        "pubTime": "2026-11-20 03:05",
-        "source": "news.google.com",
-        "titleZh": "丹·沙利文的敗選是對川普關稅政策的控訴——《華盛頓觀察家報》",
-        "descZh": "丹·沙利文的敗選是對川普關稅政策的控訴&nbsp;&nbsp;《華盛頓觀察家報》"
-      },
-      {
-        "title": "Chris Van Hollen Links Nvidia's $25 Million Ballroom Pledge to Trump's China Chip Decision: ‘This Corruption Is a Policy Choice’ - Yahoo",
-        "desc": "Chris Van Hollen Links Nvidia's $25 Million Ballroom Pledge to Trump's China Chip Decision: ‘This Corruption Is a Policy Choice’&nbsp;&nbsp;Yahoo",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbGNwZ2ZTYzdBZEtiQlF2RTdwNVVaalY3NmU0TTdhVDV0dGNIN1hfUXBtT1dkUUgzczF3cG0tUVVqXzJOa1dIY3EyRlRqMmx0QXlHMUhJODJZbmtSLTQ4UFNvUGpvWm5GbnBaNTlSZU8xdGdUTXo1ZXo1NlNmQjJBNGJfTTh2NmhuN0lid0tlU09NQ0hH?oc=5",
-        "pubTime": "2026-11-20 03:00",
-        "source": "news.google.com",
-        "titleZh": "克里斯·范·霍倫將 Nvidia 承諾捐贈 2,500 萬美元建造宴會廳一事，與川普針對中國晶片問題的決策掛鉤：「這種貪腐是一種政策選擇」——雅虎",
-        "descZh": "克里斯·范·霍倫將 Nvidia 承諾捐贈 2,500 萬美元興建宴會廳一事，與川普針對中國晶片問題的決策掛鉤：「這種貪腐是一種政策選擇」&nbsp;&nbsp;Yahoo"
-      },
-      {
-        "title": "Xi tells Trump US must do 'the right thing' over Taiwan to avoid 'great turbulence' - ABC News - Breaking News, Latest News and Videos",
-        "desc": "Xi tells Trump US must do 'the right thing' over Taiwan to avoid 'great turbulence'&nbsp;&nbsp;ABC News - Breaking News, Latest News and Videos",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQVZzZmJXbkFwMUM4VC1vLUttMWg0ck1KQmw3WG5xQ0VNZGRaMi1CVHZEMmZBZWhOXzJidnJGbVR4d0xFRTVqOHFRb1VYMUNka1BybFBjRHlhR2tXYjZsTEtOVGRSb0tYTHVQUXhGRlFsZE9oTS1ITThxclNCbWVuSTNWb1FwWG5rb0czZllKak9HQlczYml5b2lkSdIBoAFBVV95cUxONl9lcGZrbHB5ZGdEYlE0TTB0Zl94elEwckY0NUhSUDZBSThoWS1YOUVoRWthX1o4c1BkTllxdDJ0cUN4Q2U2SDVxb0xXSHhVSVN2cmFXUjRaWHpidUg3SmpwOGxtOUpTbHVyZ252TlJDaUgyRndSSGhnNzd3djJTVjFCQ1BpQ2RXS1RneUxYTXNCMUVEdng2SHhYLXZOVkQw?oc=5",
-        "pubTime": "2026-11-20 02:20",
-        "source": "news.google.com",
-        "titleZh": "習近平告訴川普，美國必須在台灣問題上做「正確的事」，以避免「重大動盪」——ABC新聞——突發新聞、最新新聞與影片",
-        "descZh": "習近平告訴川普，美國必須在台灣問題上做「正確的事」，以避免「重大動盪」&nbsp;&nbsp;ABC新聞——突發新聞、最新新聞與影片"
-      },
-      {
-        "title": "Trump bought Nvidia, Palantir, SpaceX in September as federal deals, White House ties grew - CNBC",
-        "desc": "Trump bought Nvidia, Palantir, SpaceX in September as federal deals, White House ties grew&nbsp;&nbsp;CNBC",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMF90TDNmOE5NZDdRdFNJY0NTMjRtVEgtM2d5c0tneWFIRlgwZ2kxQm5xanFDTTFoUkVnMUtzc2ZnRzZiNFdPX2RKOHZUeml2R1FrbU91YXJLN0tNNHdCakRKLUpqOWR6TUNncGxqSkhmOEtqV2tNemZnY2twaFdkRk8tQWdERFdaak5ZdmliWC1vZ9IBlwFBVV95cUxOQXhDcmxvYTY2RkxKUzZJRGNmYUhUbkhWYzU3TVhqbGY2ZlZCdWZUcVZ5WE8yZnpxTFlQbG1xaUgxNG9JWXIwRThqblFNM09VejBMNFA1TXgxQmxFbDJhWGhFQWtEbWRFM29YRllPaTA3WEV4RFpicndzX2ctUEhGQnk0NlRkeFpNRW9YQlk1b2l3VEhGcVVr?oc=5",
-        "pubTime": "2026-11-20 01:59",
-        "source": "news.google.com",
-        "titleZh": "川普於九月買入英偉達、帕蘭蒂爾及太空探索科技公司股票，當時其與聯邦政府交易及與白宮的聯繫日益密切——CNBC",
-        "descZh": "川普於九月買進了 Nvidia、Palantir 和 SpaceX 的股票，當時聯邦政府與這些公司的交易日益增多，且與白宮的聯繫也日益密切&nbsp;&nbsp;CNBC"
-      },
-      {
-        "title": "BBC correspondents discuss what Trump, Xi and Putin got out of historic talks",
-        "desc": "Trump, Putin and Xi have issued a \"joint declaration of peace\" after historical trilateral talks, but what did they get out of meeting?",
-        "url": "https://www.bbc.co.uk/news/videos/c63rgnq05pdwo?at_medium=RSS&at_campaign=rss",
-        "pubTime": "2026-11-20 01:23",
-        "source": "feeds.bbci.co.uk",
-        "titleZh": "BBC 記者們探討川普、習近平與普丁從這場歷史性會談中獲得了什麼",
-        "descZh": "川普、普丁與習近平在歷史性的三方會談後發表了一份「和平聯合宣言」，但這次會晤究竟為他們帶來了什麼？"
-      },
-      {
-        "title": "Trump Sold Home Depot, McDonald’s as Portfolio Shifted to ETFs - Bloomberg.com",
-        "desc": "Trump Sold Home Depot, McDonald’s as Portfolio Shifted to ETFs&nbsp;&nbsp;Bloomberg.com",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQUFyUG9ub000OG9nT2lKaFI2VmpBc1h2Wk9SM044dEZVTzFMaVhtQVFkTVBVTkF3QlZjRlZWZklFcWNjRHlFN2ZmdEh3QmZXdmxZb3hqNmFOd0NVSkFIZnBWNDhRTVltZmdkQjZEQUtkZ1JCbWpoNktyX19tdHkyS3NadXJoTU1aNHlGcGhCYnJCMm44TllBV1FxRHVrV0hvMFVkUWtLQVYtdDlGVlBBbXp3?oc=5",
-        "pubTime": "2026-11-20 00:57",
-        "source": "news.google.com",
-        "titleZh": "川普賣出家得寶與麥當勞持股，投資組合轉向ETF - Bloomberg.com",
-        "descZh": "川普賣出家得寶與麥當勞股票，投資組合轉向ETF&nbsp;&nbsp;Bloomberg.com"
-      },
-      {
-        "title": "Undoing Trump’s Tariffs Will Be Harder Than It Seems - Americas Quarterly",
-        "desc": "Undoing Trump’s Tariffs Will Be Harder Than It Seems&nbsp;&nbsp;Americas Quarterly",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZmViaWkxekhjeVItOUZzek5XZHRkS0xpZi1DcnRpb2lYQTlrT0JZazVRVVh3czhWejBJNk5EM0luRTkyX2wzVzRNREhISG5SNnFpTjMtUG5LZm9IdEoxaWstcV9RYWdDR3N0RGRkU1J0eDRaODBOVjZwRm80R2w5UlN6akRYQ0VpcFVQSWJISmlZSkQy?oc=5",
-        "pubTime": "2026-11-20 00:12",
-        "source": "news.google.com",
-        "titleZh": "撤銷川普的關稅將比想像中更困難——《美洲季刊》",
-        "descZh": "撤銷川普的關稅將比想像中更困難&nbsp;&nbsp;《美洲季刊》"
-      },
-      {
-        "title": "Nvidia, Jensen Huang, and Donald Trump—the Most Important Scandal Ever? - Mother Jones",
-        "desc": "Nvidia, Jensen Huang, and Donald Trump—the Most Important Scandal Ever?&nbsp;&nbsp;Mother Jones",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSURpbjJPTHBIR3hMcWdoZGo5bEVxc1pWeW9BeWdaNnktSmVUQWs4T2RfVEFNaEpVSDFwd3ViZXk2M3RTWDJFbjA3Q2pvV01jaVNOeVRHMUZ4dXRSN0c4amZHNGwzZE5lS2lEZ09DNHAyTk82dUFrM2JUWFJSMFd4SktmUkFSU1JkYnNyNmd4VFlwa2RISUMzaGRwblpsaTZwTDl5dHMwV01jQUhtU1hFTWJNcXN5aVBf?oc=5",
-        "pubTime": "2026-11-19 19:45",
-        "source": "news.google.com",
-        "titleZh": "Nvidia、黃仁勳與唐納德·川普——史上最重要的醜聞？ - 《Mother Jones》",
-        "descZh": "Nvidia、黃仁勳與唐納德·川普——史上最重要的醜聞？&nbsp;&nbsp;《Mother Jones》"
-      },
-      {
-        "title": "How Trump Is Handing Eurasia to China and Russia - Washington Monthly",
-        "desc": "How Trump Is Handing Eurasia to China and Russia&nbsp;&nbsp;Washington Monthly",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMGhPdFgwbkgxWEJOelNaSEpaaU1xbUZFaWFqSENibTdBMHhfcGVoZXczREl6R0pSREktb0IySXNFRVFHdGdlUnJqQ2kwVXllWmlqVEZiN3FzTHZMcnJUQ3NZNW5MU0s2aVZlZ1YtX1o4WUVXRjNGZ3FnaXA2Umh5UlJXVTRKUWh6M0hfNjNOMS0?oc=5",
-        "pubTime": "2026-11-19 18:00",
-        "source": "news.google.com",
-        "titleZh": "川普如何將歐亞大陸拱手讓給中國和俄羅斯——《華盛頓月刊》",
-        "descZh": "川普如何將歐亞大陸拱手讓給中國與俄羅斯&nbsp;&nbsp;《華盛頓月刊》"
-      },
-      {
-        "title": "Trump greets 'my friend' Putin as pair shake hands",
-        "desc": "The pair met ahead of a trilateral meeting later with Chinese leader Xi Jinping.",
-        "url": "https://www.bbc.co.uk/news/videos/c6j9m19llmv3o?at_medium=RSS&at_campaign=rss",
-        "pubTime": "2026-11-19 16:31",
-        "source": "feeds.bbci.co.uk",
-        "titleZh": "川普向「我的朋友」普丁致意，兩人隨即握手",
-        "descZh": "兩人是在稍後與中國領導人習近平舉行三邊會晤之前會面的。"
-      },
-      {
-        "title": "Donald Trump’s Nuclear Dream Plays Right Into China’s Hands - Newsweek",
-        "desc": "Donald Trump’s Nuclear Dream Plays Right Into China’s Hands&nbsp;&nbsp;Newsweek",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORFN0UVBJNldCajVBV0xGSDdEeFo2VDMzbWhkSEN2NlY5UlpmUDJCWWI2RHQyOS1RWFFTV0dtZU9sS0EyNVZ1QTVhOEJnVEtwMTNfcFA2aVZ3WGxmeVRvX2x1eklpYU5QWURSSFJyeUpadXRZM0hfSXBqam9vU2JsREwzTF90SVFIUGhkQkFkQWhUYUc5TVE?oc=5",
-        "pubTime": "2026-11-19 14:00",
-        "source": "news.google.com",
-        "titleZh": "唐納德·川普的「核武夢」正中中國下懷——《新聞週刊》",
-        "descZh": "唐納德·川普的核武夢想正中中國下懷&nbsp;&nbsp;《新聞週刊》"
       }
     ]
   }
