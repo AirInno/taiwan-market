@@ -1,5 +1,165 @@
 [
   {
+    "date": "20261227",
+    "fetchTime": "2026-12-27 07:49",
+    "count": 17,
+    "articles": [
+      {
+        "title": "Why are tensions high between the US and Cuba right now?",
+        "desc": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+        "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+        "pubTime": "2026-12-27 01:10",
+        "source": "feeds.bbci.co.uk",
+        "titleZh": "為什麼目前美國與古巴之間的緊張局勢如此高漲？",
+        "descZh": "一連串的經濟制裁，加上川普不斷升級的軍事行動威脅，已將與古巴之間的緊張局勢推向新高點。"
+      },
+      {
+        "title": "Cuba's Cobalt Reserves Fuel Marjorie Taylor Greene's Theory That AI Race With China Is Driving Trump's Military Posture - Foreign Policy Journal",
+        "desc": "Cuba's Cobalt Reserves Fuel Marjorie Taylor Greene's Theory That AI Race With China Is Driving Trump's Military Posture&nbsp;&nbsp;Foreign Policy Journal",
+        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNU0M2NERXVmlvbDcySmNMMko2a3JaeldobFdvVmJQZk9pSGh4dHNDaTdYZWp1SmhvZW1NOG04M19EM0hFUXNHcUpVTkhreUQybFpIT3dYcThjZi1vMDRsSEY3YnBEQnVZeUdYQ3dtS1o1bW5EdHduSEN2UDltdldDODVWVU9FbG4xcWswU29xa2pzWjhweHpHVjROZHd0azluVUg2VzNpSy1Ha0pKMnFjQk9qX0ljcE4wbzZqck84bW44WndOSWxXbjFlVWJkTlc4bmdiaVp6QUpaWWZHN2plUmR2RXpoZnQ1SjBvbXFaSzRUaWRISXRBdQ?oc=5",
+        "pubTime": "2026-12-27 00:42",
+        "source": "news.google.com",
+        "titleZh": "古巴的鈷儲量佐證了瑪喬麗·泰勒·格林的論點：與中國的人工智慧競賽正驅動川普的軍事姿態——《外交政策期刊》",
+        "descZh": "古巴的鈷儲量佐證了瑪喬麗·泰勒·格林的論點：與中國的人工智慧競賽正驅動川普的軍事姿態&nbsp;&nbsp;《外交政策》期刊"
+      },
+      {
+        "title": "Meet President Donald Trump's 3 Largest Stock Holdings - The Motley Fool",
+        "desc": "Meet President Donald Trump's 3 Largest Stock Holdings&nbsp;&nbsp;The Motley Fool",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZ1FDZVNLeC1OSjl6b3pmRl9GcHlMNUtOUjNoZTNXSUg2VHNCWXpmdEZpWjlleGxlTDZ3SDh1MTFaWG5iTVJlX25kYThfWTN6bG1ZRjNnVE56bk1UbEd5TWxLX29TX3FIUFpSRU9JYjN2RFNmc1B1MFJQOWF3UENxd1YtTEtlWG8wQVB1U0UxcTZHTFlHdXg2RlQ3TQ?oc=5",
+        "pubTime": "2026-12-27 00:06",
+        "source": "news.google.com",
+        "titleZh": "認識唐納德·川普總統持有的三大股票——The Motley Fool",
+        "descZh": "認識唐納德·川普總統持有的三大股票&nbsp;&nbsp;The Motley Fool"
+      },
+      {
+        "title": "Donald Trump Says ‘I Don’t Want to Preside over a Depression’ When Asked if He Bet on the Wrong Horse by Backing Nvidia CEO Jensen Huang’s Return - Yahoo Finance",
+        "desc": "Donald Trump Says ‘I Don’t Want to Preside over a Depression’ When Asked if He Bet on the Wrong Horse by Backing Nvidia CEO Jensen Huang’s Return&nbsp;&nbsp;Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ3hUbDJRWmdmc08yMVIzYlpJRzhuSUV6LXN6WmNZUkhpZEcyUU9jWmlxdzAzbWh2NXI3SktzWUJ3dFhxWk9aMDNWVDQ1VmJYSEVyQkZvbU14X0hVMnBDaXBOSm0yMWN5YnE0VVhPenNHbVdMSHpmN19TekpZR0x5aDZGS1ZPZmNBOUw0YWloSWhuZw?oc=5",
+        "pubTime": "2026-12-26 18:45",
+        "source": "news.google.com",
+        "titleZh": "當被問及是否因支持英偉達執行長黃仁勳回歸而押錯寶時，唐納德·川普表示：「我不想在經濟大蕭條期間擔任總統」——雅虎財經",
+        "descZh": "當被問及是否因支持英偉達執行長黃仁勳回歸而「押錯寶」時，唐納德·川普表示：「我不想在經濟大蕭條期間擔任總統」&nbsp;&nbsp;雅虎財經"
+      },
+      {
+        "title": "Trump to Sign Chip Export Control Law; Limited Impact on TSMC, New Compliance Challenges for Taiwan Firms - International Business Times",
+        "desc": "Trump to Sign Chip Export Control Law; Limited Impact on TSMC, New Compliance Challenges for Taiwan Firms&nbsp;&nbsp;International Business Times",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGUDVfQXh2b3pSQ0lOQ2FQUVZqVzl6cWRsMlRPaERTWWtoaFpFMEUzY2pld2dWT3pWTk9EUDRKSlhueVZ3MHBNRjBpQ1p3N2xFamcxbDFRRkdlYzF6NFJtamJONDRzYmtu?oc=5",
+        "pubTime": "2026-12-26 12:06",
+        "source": "news.google.com",
+        "titleZh": "川普將簽署晶片出口管制法案；對台積電影響有限，台灣企業面臨新的合規挑戰——《國際商業時報》",
+        "descZh": "川普將簽署晶片出口管制法案；對台積電影響有限，台灣企業面臨新的合規挑戰&nbsp;&nbsp;《國際商業時報》"
+      },
+      {
+        "title": "What Has Trump’s Trade War Ever Done For Us? - Foreign Policy",
+        "desc": "What Has Trump’s Trade War Ever Done For Us?&nbsp;&nbsp;Foreign Policy",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTmlUcFJLSlRTcVhJUFE1M1VwVW9EZVB4RHlJYWJCVDc3ZzJzSXRidGhyWHoyS20yUEpDNUdsV1VqZ19RZzRfeFI2cVZ3ZWc0WnB1Mmg5bnZ0aVEyYjZrNjVOS1pHM1pUVWdCTUVFYXFpaEhvbU9FRUJWYWJ5UVB6aGUzcVdmZzFBREY5M01nY1A?oc=5",
+        "pubTime": "2026-12-26 04:55",
+        "source": "news.google.com",
+        "titleZh": "川普的貿易戰究竟為我們帶來了什麼？——《外交政策》",
+        "descZh": "川普的貿易戰究竟為我們帶來了什麼好處？&nbsp;&nbsp;《外交政策》"
+      },
+      {
+        "title": "China to retaliate over Trump’s AI chips export control bill - The Times",
+        "desc": "China to retaliate over Trump’s AI chips export control bill&nbsp;&nbsp;The Times",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPa182RDhkaUtpN1BRN2VxOXZnNk54MDJPcnR4eXd4cnZsWnVOU19ibHM5Y2otNEJ2bHNTc0VEend0ejJfVWd6REpoeGptWDFPdXdRREsyN2wtRXVuM1RYb0JJWk55Z0JYc1ZqODFnTld6QUtsQTAxMGhwSzNtZkZCbDNFYkVCeTZSZFZNQzh5RnFrLURQNklSclJZMTBTN2d4QS1v?oc=5",
+        "pubTime": "2026-12-26 01:18",
+        "source": "news.google.com",
+        "titleZh": "中國將針對川普的AI晶片出口管制法案採取反制措施——《泰晤士報》",
+        "descZh": "中國將針對川普的AI晶片出口管制法案採取反制措施&nbsp;&nbsp;《泰晤士報》"
+      },
+      {
+        "title": "Donald Trump downplays discovery of Nvidia chips in Iranian drones, threatens Tehran - The Jerusalem Post",
+        "desc": "Donald Trump downplays discovery of Nvidia chips in Iranian drones, threatens Tehran&nbsp;&nbsp;The Jerusalem Post",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5XemZYZDlISVU5UXJyekJnd0QxbWF0STVGRWJGbUFCbTZFRF8xVHlkNlBkMkFGWHZ2X3dvcXRJVDY3QkVxa0tGSzVKU0xNdlB3V19qbVZNNVZ2eXJrZnU0?oc=5",
+        "pubTime": "2026-12-25 20:57",
+        "source": "news.google.com",
+        "titleZh": "唐納德·川普淡化在伊朗無人機中發現英偉達晶片一事，並對德黑蘭發出威脅——《耶路撒冷郵報》",
+        "descZh": "唐納德·川普淡化在伊朗無人機中發現英偉達晶片的事件，並對德黑蘭發出威脅&nbsp;&nbsp;《耶路撒冷郵報》"
+      },
+      {
+        "title": "\"I'm Going to Sign It\": Trump Folds on the China Chip Bill He Said Was Crashing Chip Stocks - 24/7 Wall St.",
+        "desc": "\"I'm Going to Sign It\": Trump Folds on the China Chip Bill He Said Was Crashing Chip Stocks&nbsp;&nbsp;24/7 Wall St.",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVnR3QmZqSk5mUlFGNm9iTnJkMTFBdWJocXBvejBtOW5GMExTa041WENyaG0tOGRUWjQteWNOdnplVTd5dDNRZnhmZ1c2UWx6cTZ3eEVFMnVGNUNpaV8wSlVKWVpaQTBFUWxscjFPeUJPQUhDNWphSlFzVDBKWU1mZjV1c0o3OGxKMFZVMEpXaWhmanNxOE0xOUJKVDV2aWVHQ1VnM1FORWZ4UlpxeUQ3TElLaWxTMHlVNlNtV1RIUlV3b0lIQWdlczM5VQ?oc=5",
+        "pubTime": "2026-12-25 20:17",
+        "source": "news.google.com",
+        "titleZh": "「我將簽署該法案」：川普在中國晶片法案上讓步，此前他曾表示該法案正導致晶片股暴跌——24/7 Wall St.",
+        "descZh": "「我將簽署該法案」：川普對中國晶片法案讓步，此前他曾表示該法案將導致晶片股暴跌&nbsp;&nbsp;24/7 Wall St."
+      },
+      {
+        "title": "Trump Says He Will Sign Chip Export Control Legislation - Bloomberg.com",
+        "desc": "Trump Says He Will Sign Chip Export Control Legislation&nbsp;&nbsp;Bloomberg.com",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcDRqOElzaFlLNl8xUFdlUGxJZ0JLWm12Rk9QeVdlX1diREd0OVdxbjJMNXZCNHFvSUhJeXBIVHlUX1VUT2pnOXRxd1BEamwtSGM4OGo3UURDYUVwV1cwVEw1VzlrMWJxUW5IN01iYkx1Z2hhMktDWHhxNEU0dFlOQ1B0YmwzR2o2V01UZXBiVlRJd2NSbmRNSmhCdXZoRVY4dGZ0Rmx2V3E0cEljZ21jTDlBNA?oc=5",
+        "pubTime": "2026-12-25 20:04",
+        "source": "news.google.com",
+        "titleZh": "川普表示將簽署晶片出口管制法案 - Bloomberg.com",
+        "descZh": "川普表示將簽署晶片出口管制法案&nbsp;&nbsp;Bloomberg.com"
+      },
+      {
+        "title": "Trump says he is weighing military action against Cuba - Semafor",
+        "desc": "Trump says he is weighing military action against Cuba&nbsp;&nbsp;Semafor",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcWpCRjFac3lubmtqcUlNSmRianh1ZWprZVFOcTRQVHhpVkFua01FSzBKeWtzYi1nLTNRZmZRb1pWRUZKbEVkUDkwS2tFYXdjZ25YcnNZMUlOZVF1OHgyYzJESkc0S0VMTndYbVkwNmJ2bFBnUm9pcjFHUVdCOHNmS05vbENkdVhkSGs4Sk9mQzhydmlMa3JybUJhWEdhdw?oc=5",
+        "pubTime": "2026-12-25 19:20",
+        "source": "news.google.com",
+        "titleZh": "川普表示正在考慮對古巴採取軍事行動——Semafor",
+        "descZh": "川普表示正在考慮對古巴採取軍事行動&nbsp;&nbsp;Semafor"
+      },
+      {
+        "title": "Trump set to sign bill seeking AI chip curbs on China: What we know - Al Jazeera",
+        "desc": "Trump set to sign bill seeking AI chip curbs on China: What we know&nbsp;&nbsp;Al Jazeera",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbmZKNGFPOWNSZ19ZMEFLZHozR00xNjF6dlBCR29DZkNWN1VHZmp4NWcwQ3YyTDNsSHFPWEE0bGxudVlRVWdJMFo0Y2wzTWVGRWJSdThJNjJVbkc0cDdHSUxBR2JFRHhld3J1WlRMeDQ3VzNpT1A1OGRFVlRuYnZXU2M1X3E0TzREcG9OeWpzaTNMMVFIM3UwcFhEcmUtQTNXOEpQWkswSXBneFhm0gGyAUFVX3lxTE5vLS1mU3J4Z3dKOG9TeUN5Ul8xS0RqNE5MVjh2YkpoNW00S1ZoUXFkcEFZamJqQmNjY1czNjZMa3pUenVabk9xbzkwTFkzWVV4QWkyYUNlS1prSENMb0gxOTB0VGZaOFJ3NHRxYU15V3RuTkpvbTY0RGx6OU9YY0NaZHplUW9meVlvSzZMWGZMMF9mY01OTFNlZm13QklFenJPQVhUc0lxeUZqdkgyZVc5ZGc?oc=5",
+        "pubTime": "2026-12-25 17:03",
+        "source": "news.google.com",
+        "titleZh": "川普即將簽署針對中國的人工智慧晶片限制法案：目前已知情況 - 半島電視台",
+        "descZh": "川普即將簽署針對中國的人工智慧晶片限制法案：目前所知情況&nbsp;&nbsp;半島電視台"
+      },
+      {
+        "title": "China urges US to 'cease threats of force' against Cuba as Trump weighs military action - France 24",
+        "desc": "China urges US to 'cease threats of force' against Cuba as Trump weighs military action&nbsp;&nbsp;France 24",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSE5ZczV1OEhyeVB1OFFhbExTZFU3S1p2N1NIZkNVX3pTYmJUZzNYNXZLZFJxR21pNTJaUXVHblpHdEVTcl9nbGtHZGdpVFBzZi1ORkhpU1EzelRuZGpicXpFb3EyZGc4SHRTejQ4WERFVHZvbnBrbWlWelhZLU9QWlR0TWNQV0lTMTdtTWs4T0hJc1I0NVNDRXFKQTJwX0gxaUZEREZMczBTQW5hYzFhbk9LSk5TWFlqWnlCcThWVWhKLUJuVElGc3VKdw?oc=5",
+        "pubTime": "2026-12-25 16:22",
+        "source": "news.google.com",
+        "titleZh": "在川普考慮採取軍事行動之際，中國敦促美國「停止對古巴的武力威脅」——法國24台",
+        "descZh": "在川普考慮採取軍事行動之際，中國敦促美國「停止對古巴的武力威脅」&nbsp;&nbsp;法國24台"
+      },
+      {
+        "title": "Trump clarifies chips made in Taiwan after recent ‘part of China’ statement-News-Radio Taiwan International - Rti 中央廣播電臺",
+        "desc": "Trump clarifies chips made in Taiwan after recent ‘part of China’ statement-News-Radio Taiwan International&nbsp;&nbsp;Rti 中央廣播電臺",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBBNmtmTUtYZnFOaDdVaUgtQVQybXYyaGw0OTVWT3RKdXoxYUx3S0FRY1ItVklaRmw2NmViMEhuc1Jfbnl3b0xiWUFHaFdaMGUwTTVfSWtkNlVHV3pn?oc=5",
+        "pubTime": "2026-12-25 15:45",
+        "source": "news.google.com",
+        "titleZh": "川普就近期「屬於中國的一部分」言論後，澄清台灣製造的晶片一事－新聞－台灣國際廣播電台 - Rti 中央廣播電台",
+        "descZh": "川普就近期「屬於中國的一部分」言論，澄清台灣製造的晶片一事——新聞——台灣國際廣播電台（Rti）中央廣播電台"
+      },
+      {
+        "title": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill - Al Jazeera",
+        "desc": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill&nbsp;&nbsp;Al Jazeera",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUWRkc3p0bmRnLVNJU1E3VHA2eDRoVHBKYXdiTlp6dWxrSmtPLUdUTVp6ZG9FVG5XVkt2b2d0ZEU0STRIb1JWV1U4aTF1OG1vZUFweUI5RVBWWDNna1o0TFdUcm1ySERJNWdRUFVuSm5UUEFPWUF5em1jLUlXdkdEQ21sT1RWWVZDdnVYNzBqUzhhZWFrc2l3WE1USVZMaUxYM1MzWGVuUHBZdHNZdGpRTnU5SdIBuAFBVV95cUxNdFhfQVFtUVNnME9YYlJRUHZnSXBuU0RpR1pPOVlQN01SclpNTlVYMmlpQ0ZTOHhMV2c3MC16aWhLOEtoaWhlUVJScjEyaE1QYW93c24tVEFaRUltQ0FHXzNPUXhXX25nZGw0SHVSNUN2Mm9CdFhsdDVBZzExcHU2VHJBb0ZDdHF2cE9kUHNvMGVCZnZpYUhETnFLbzd6ZjFjaTZlUlpsMU80SVNEaG1MYjhILUlJYk9t?oc=5",
+        "pubTime": "2026-12-25 13:06",
+        "source": "news.google.com",
+        "titleZh": "中國指責美國將貿易「武器化」，特朗普即將簽署晶片出口法案——半島電視台",
+        "descZh": "中國指責美國將貿易「武器化」，特朗普即將簽署晶片出口法案&nbsp;&nbsp;半島電視台"
+      },
+      {
+        "title": "Trump says he'll sign chip export control bill that Congress passed unanimously - ABC News - Breaking News, Latest News and Videos",
+        "desc": "Trump says he'll sign chip export control bill that Congress passed unanimously&nbsp;&nbsp;ABC News - Breaking News, Latest News and Videos",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbW1ET2FlQUhOS1dyTkhtVmdJOEZQdEtYaF9ITlRxVTRROEZ5ODVOa3pNZi1HbkR1X2RrOVMwdkNaVHpUZmRLR01SbmJSYVhIS0J4ajB3ZFZQb0MyMUEtMlNMekM4S0lkRVJaU2k3bl9ILVlGN05iQlJpQzMtMThTSWQxbkh0WXVlTElKQ0lXajVTUHAwdEVQX3NNdi1rd9IBowFBVV95cUxNa1FFT0RNcVp1cDU2QUhrZGxsd2JxMW9ldEtXeTVwT1oxOFpKVGZfNm9uVG45NjNvM0tfRlBvbVljN3dUWDJYTXl2Mm1kNi16VlljOXRvMVJyTDdQdWltWkpKcEV4OS1NbldfN3lfYV9abThGV1owRXdHcjIwOEJDM295NGF3emktYkZrUUdBYWJURS1PYjlqbWM5WnBfTWFJRTRR?oc=5",
+        "pubTime": "2026-12-25 08:25",
+        "source": "news.google.com",
+        "titleZh": "川普表示將簽署國會全票通過的晶片出口管制法案 - ABC新聞 - 突發新聞、最新新聞與影片",
+        "descZh": "川普表示將簽署國會全票通過的晶片出口管制法案&nbsp;&nbsp;ABC新聞——突發新聞、最新消息與影片"
+      },
+      {
+        "title": "Trump to Sign Bill Tightening Semiconductor Export Controls on China: Beijing Vows Response - 파이낸셜뉴스",
+        "desc": "Trump to Sign Bill Tightening Semiconductor Export Controls on China: Beijing Vows Response&nbsp;&nbsp;파이낸셜뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5RVDJPTm5CSGZHUTVWUTV5NjI3NDR1MjZQZFJqWGV3aXppS3N3a2QtUnB4dndLXzBMckxpcFY0MFFXRU9YWTNTOXBxQXlSY0pleG0yUFdVQmU?oc=5",
+        "pubTime": "2026-12-25 07:53",
+        "source": "news.google.com",
+        "titleZh": "川普將簽署法案，加強對中國的半導體出口管制：北京誓言將採取反制措施 - 《金融新聞》",
+        "descZh": "川普將簽署法案，加強對中國的半導體出口管制：北京誓言將採取反制措施&nbsp;&nbsp;《金融新聞》"
+      }
+    ]
+  },
+  {
     "date": "20261226",
     "fetchTime": "2026-12-26 08:19",
     "count": 27,
@@ -7300,373 +7460,6 @@
         "source": "news.google.com",
         "titleZh": "川普宣布新的貿易關稅：哪些國家受到影響？——半島電視台",
         "descZh": "川普宣布新的貿易關稅：哪些國家受到影響？&nbsp;&nbsp;半島電視台"
-      }
-    ]
-  },
-  {
-    "date": "20261126",
-    "fetchTime": "2026-11-26 10:55",
-    "count": 40,
-    "articles": [
-      {
-        "title": "Trump’s New Tariff Offensive Tests EU–US Trade Agreement - EU Today",
-        "desc": "Trump’s New Tariff Offensive Tests EU–US Trade Agreement&nbsp;&nbsp;EU Today",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjSWk4WHZPUFN2UHVaQjFJQkZDVDBZOC0taEFYWm5Sa0d5akZqUDlSaTBmeGRMQzFZLUVnbTFlTDhvTHl5M1RuVUxyazJVNFNsYUs0N0NIbzVMYVc4cmNZcmlidEZnVlk?oc=5",
-        "pubTime": "2026-11-26 10:19",
-        "source": "news.google.com",
-        "titleZh": "川普的新一輪關稅攻勢考驗歐美貿易協定 - 《今日歐盟》",
-        "descZh": "川普的新一輪關稅攻勢考驗歐美貿易協定&nbsp;&nbsp;《今日歐盟》"
-      },
-      {
-        "title": "Major Economies Scramble Over 'Trump Tariffs' as Trade Tensions Resurface - news.sbs.co.kr",
-        "desc": "Major Economies Scramble Over 'Trump Tariffs' as Trade Tensions Resurface&nbsp;&nbsp;news.sbs.co.kr",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9iZFJxeExwZUc2SXpWOXZxMFYtQ2hFR0lYNGtmdl84WWdwOTlpLUZpc2pmS3g3dVdlNENfYlNZM19Pd2MyZm84MElfSG5TYW4yWV9lNjhRMTZiV0hiREFzakFtdUxYSWVRcmNyU0Fn?oc=5",
-        "pubTime": "2026-11-26 09:47",
-        "source": "news.google.com",
-        "titleZh": "貿易緊張局勢再度升溫，「川普關稅」引發主要經濟體爭相應對 - news.sbs.co.kr",
-        "descZh": "貿易緊張局勢再度升溫，「川普關稅」引發主要經濟體爭相應對&nbsp;&nbsp;news.sbs.co.kr"
-      },
-      {
-        "title": "Trump proposes new tariffs on China, Europe and other trade partners - The Washington Post",
-        "desc": "Trump proposes new tariffs on China, Europe and other trade partners&nbsp;&nbsp;The Washington Post",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRG9IZXZjbjBEQ2tzam5pT0FPZWNFc2hac3ZURjRUaTJITlQwQmt4RElZVGlnM0luQndHeXdRaGRwTUVVbHVqQlcyZC01OC1adzBLT3JWWlNadmw2N01zR3JZT1VwWG1mVVNaSkNUSWExNTlYRWtCejNRUE1KSXk0TFpjaUt5X0Z4LUFLMzB1c3QtRXNpUVc5UzNMeHY4d2paMjVEVGpveFlpM1BvZWRlZzFR?oc=5",
-        "pubTime": "2026-11-26 09:24",
-        "source": "news.google.com",
-        "titleZh": "川普提議對中國、歐洲及其他貿易夥伴加徵新關稅——《華盛頓郵報》",
-        "descZh": "川普提議對中國、歐洲及其他貿易夥伴加徵新關稅&nbsp;&nbsp;《華盛頓郵報》"
-      },
-      {
-        "title": "Trump to Attend Taiwanese Chipmaker's Arizona Groundbreaking - Newsmax",
-        "desc": "Trump to Attend Taiwanese Chipmaker's Arizona Groundbreaking&nbsp;&nbsp;Newsmax",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBUUXhZckJTZWZzZ0hBRWxlRTBST2E3VFNiZy14TGxfZnM0Y1Q5blY1NjZfSGo0cVRIYW9EdVhyU1NxTXR3YmVsMDlwYU5WMnp1WVhLbkFjcGQtZDhKSFlkNy1uaVluWnRSZFRrcm54SjMwNGt0eldjczVYaWs?oc=5",
-        "pubTime": "2026-11-26 07:52",
-        "source": "news.google.com",
-        "titleZh": "川普將出席台灣晶片製造商在亞利桑那州的動工典禮 - Newsmax",
-        "descZh": "川普將出席台灣晶片製造商在亞利桑那州的動工典禮&nbsp;&nbsp;Newsmax"
-      },
-      {
-        "title": "Trump heads to Arizona next week for a high-stakes expansion of TSMC's computer chip factories - ABC News - Breaking News, Latest News and Videos",
-        "desc": "Trump heads to Arizona next week for a high-stakes expansion of TSMC's computer chip factories&nbsp;&nbsp;ABC News - Breaking News, Latest News and Videos",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObXhGeVpjVWRmeUxuRFBQLXhjVVVRYVQtLXlRQVNERFd2Q25zVC1nNTk5T0pMeFVTVThOVGpUZ1I0ZEN5dFdYWlpzbV82ZDdGdDd3dTFCbjNVdWJHd0MxR2dZRFJHOGc1ZVI2eE12S0NwWjhWQ3EyV2R1UTZIVHk0YlNlWm4ySkhJMDllY1FXYzlYTUc5cGZqRnJ6ONIBoAFBVV95cUxORjNBREdoeVNiZm9qYU01TUFINmNIX0VDX2pmcEt0Q1Bac3pjU2xCN2k0QXplYTBSUXg1SXJNU2dtS0RYZmZrQXh6VkNTZllBOXRqVk5TN05QckVCVkJEOEVaNTY5UVFVWkJvQ0hDZUM0TEpxTG9kMVN4UVNBOWtfMW9iT0tZVDhpY0Z1WG1oVjBSR1BOM2FlSW5ERzZUdVJ2?oc=5",
-        "pubTime": "2026-11-26 07:39",
-        "source": "news.google.com",
-        "titleZh": "川普下週將前往亞利桑那州，推動台積電電腦晶片工廠這項至關重要的擴建計畫——ABC新聞——突發新聞、最新消息與影片",
-        "descZh": "川普將於下週前往亞利桑那州，推動台積電電腦晶片工廠這項至關重要的擴建計畫&nbsp;&nbsp;ABC新聞——突發新聞、最新消息與影片"
-      },
-      {
-        "title": "Tariff Man Strikes Again - Foreign Policy",
-        "desc": "Tariff Man Strikes Again&nbsp;&nbsp;Foreign Policy",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQeW12QVhUWDljbktWam5sdDFYdUxXaU12WnlWeTctdzFLcU91VGZUMUxlNXEza2dkR0pyWWdhTGpndHhaOW5RdnZpWkFzWVZqTzFvaDdOOFM0T093MzdXMHMtZWhqaURfaFlmaEI0RGlhUmVMQ3hxY19QRmlWWUt3bXh6cVd2U0l0WTRFY1ZLUm9fZm9mVElrdzByaVVOd2dDSFVkOGFjVHQzSmtWWTZhcWpjTlFrd0tJTnlzRjFYcXdFOVNYRk5yS1NpYThzeFZpWTlwV3hB?oc=5",
-        "pubTime": "2026-11-26 07:08",
-        "source": "news.google.com",
-        "titleZh": "「關稅先生」再度出手——《外交政策》",
-        "descZh": "「關稅先生」再度出手&nbsp;&nbsp;《外交政策》"
-      },
-      {
-        "title": "Trump admin proposes new tariffs on China, EU and 12 other trading partners - ABC News - Breaking News, Latest News and Videos",
-        "desc": "Trump admin proposes new tariffs on China, EU and 12 other trading partners&nbsp;&nbsp;ABC News - Breaking News, Latest News and Videos",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN3dSZHFTVnZVU1IxNk0ydWl4QjJTdUF3dTRuckhxSUNwMGI5enBLWEFyZHVGRGlILTN6OXNibmFnLVNWNGhBcFgtR2Vfd3hUX3Nmc0VjdnJvdEdERktyUnVKRW1tejhHLXVhY056YVFvbzR3Vy1wdGRPLWJYbm5EanBkdHJfdFRrQ2doTkh1SEkzTUVQMWZJ0gGcAUFVX3lxTE5NQ2dvX1lVT2Z3ZXUtUGgxcHdYMUE0VTZQZzNGd3V0amdGOEdMd2hWeEJYMl94dE9KUVRKY3pBQnJ2NzhNZTZQTXFPSjlqamtaenBiRE5FR1VvTEFCV2c1UXFoZk5YbHpsRzY0Z1Vmal9BZ3NxYjVOeXppMVJRd092STNQQjZZLUsxMmVDWWd4b2F4QkJ2ZTlPa1hJUw?oc=5",
-        "pubTime": "2026-11-26 06:07",
-        "source": "news.google.com",
-        "titleZh": "川普政府提議對中國、歐盟及另外12個貿易夥伴加徵新關稅 — ABC新聞 — 突發新聞、最新消息與影片",
-        "descZh": "川普政府提議對中國、歐盟及另外 12 個貿易夥伴加徵新關稅&nbsp;&nbsp;ABC 新聞——突發新聞、最新消息與影片"
-      },
-      {
-        "title": "Trump, dismissing Chinese espionage, adds to national security concerns - Los Angeles Times",
-        "desc": "Trump, dismissing Chinese espionage, adds to national security concerns&nbsp;&nbsp;Los Angeles Times",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSjhjTFVWNHdNdVpFMm1mcUhkVFhvYTRPY2R4c3NVTWUtUXZIOXJRVEI1aXJKUmluMWVmMndtQ1RUWFRxOEkxRjB3bW9tcDVvVkNVT0FveXRCODZEVm0xdDF6MnJJUXUybThUcWYwTTYwTnk2em9CZ01TM2JXSllJSmloSG96dXB6NzRibkFkM0NObm82UzhHajI2cm9aRUhOZXRzRUNBY2owVVZKQU1hSTJJMkhjSEpBY05GMnVR?oc=5",
-        "pubTime": "2026-11-26 05:30",
-        "source": "news.google.com",
-        "titleZh": "川普輕描淡寫中國間諜活動，加劇國家安全隱憂——《洛杉磯時報》",
-        "descZh": "川普輕描淡寫地駁斥中國間諜活動，加劇了國家安全隱憂&nbsp;&nbsp;《洛杉磯時報》"
-      },
-      {
-        "title": "News / Trump’s tariffs to return - Autofile",
-        "desc": "News / Trump’s tariffs to return&nbsp;&nbsp;Autofile",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1yOXY1RjhiWUZiTjNMbkhIQ1FoLUhYZDk5V0ZHRm5BcUQ0bm1FV2FZaEFxQjNnMEd4ZGh5dm9wcExuM2YxbGM4VG1XTDFwdm01Y0twaHhaQmdiWFkx?oc=5",
-        "pubTime": "2026-11-26 04:33",
-        "source": "news.google.com",
-        "titleZh": "新聞 / 川普的關稅將重啟 - Autofile",
-        "descZh": "新聞 / 川普的關稅將重啟&nbsp;&nbsp;Autofile"
-      },
-      {
-        "title": "Kilmar Ábrego García arrives in Spain, ending Trump deportation battle",
-        "desc": "His deportation to and return from El Salvador became a flashpoint in the debate the US president's immigration agenda.",
-        "url": "https://www.bbc.co.uk/news/articles/c6808pyy5dl9o?at_medium=RSS&at_campaign=rss",
-        "pubTime": "2026-11-26 03:22",
-        "source": "feeds.bbci.co.uk",
-        "titleZh": "基爾馬·阿布雷戈·加西亞抵達西班牙，結束了與川普的驅逐出境之爭",
-        "descZh": "他被遣返至薩爾瓦多以及從該國返回一事，成為圍繞美國總統移民議程辯論中的焦點。"
-      },
-      {
-        "title": "Trump Administration Unveils New Tariffs for China, the European Union, and More - Time Magazine",
-        "desc": "Trump Administration Unveils New Tariffs for China, the European Union, and More&nbsp;&nbsp;Time Magazine",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcFhtMHlCRmo0RXBTdk9ObEE1X3RickdBOUwydnhxN25sbjBubGM4eE9qZlBaTTBmOW5IbWVQNUw5MXBvVlg0TlduTmJuR1lrLW1zRV9NaXRzcXBaRGlxMHUxS1luN1htcndZaGpBNl9yZU8tU1ptbjA0WG1yV2wwRW03M0ViODMzRHZ2WEY5RnpaTUJYSWk3T0lOdU4?oc=5",
-        "pubTime": "2026-11-26 03:02",
-        "source": "news.google.com",
-        "titleZh": "川普政府公布針對中國、歐盟等地的新的關稅措施——《時代》雜誌",
-        "descZh": "川普政府公布針對中國、歐盟等地區的新關稅措施&nbsp;&nbsp;《時代》雜誌"
-      },
-      {
-        "title": "How Democrats Could—Or Could Not—Impact Trump’s New Tariffs - Forbes",
-        "desc": "How Democrats Could—Or Could Not—Impact Trump’s New Tariffs&nbsp;&nbsp;Forbes",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVkkyRXlvVFhDaE9hbGVXQzZnTklSRlVrLU5qMDdITUttQ3k0MzhlbG1CZFdaWHNoWGpQR2NGNlBRWGhtUU1tazE4UndVVmVCOEVCYlFaaXZ1WkF6dE8tZHppMnJ2dElhUDZrWjctdktnMzZaa1Q0SHRRYVc5UGZ1cDF5WjRGM3lNakRZdTcxMHRGSndfRU1nbml5dFRUYjc5N2hJRU5xbjlETVc4cU5TNFB2amRoRE1HLW1TV0h3TFYzOG02R1VvQw?oc=5",
-        "pubTime": "2026-11-26 02:10",
-        "source": "news.google.com",
-        "titleZh": "民主黨人如何——或無法——影響川普的新關稅措施 - 《富比士》",
-        "descZh": "民主黨人如何——或無法——影響川普的新關稅&nbsp;&nbsp;《富比士》"
-      },
-      {
-        "title": "Trump prepares a new round of targeted tariffs - Axios",
-        "desc": "Trump prepares a new round of targeted tariffs&nbsp;&nbsp;Axios",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9IOXZTRnJTd1pRNzd0dUhFN0pGM3p5Vmcyc2kzT1BmZDMyNmxNWUV5RWFYUmNMdE5OblIxRFZyODdiaFdmWnFBWTdjYzMwX2c0d0NSSXNsSlhlTDl4S2xXTXJON1hkbDczcEw2RXFTZjROdGxO?oc=5",
-        "pubTime": "2026-11-26 02:09",
-        "source": "news.google.com",
-        "titleZh": "川普籌備新一輪針對性關稅 — Axios",
-        "descZh": "川普籌備新一輪針對性關稅&nbsp;&nbsp;Axios"
-      },
-      {
-        "title": "Trump is expected to visit TSMC's Phoenix campus, where they make Nvidia chips - KJZZ",
-        "desc": "Trump is expected to visit TSMC's Phoenix campus, where they make Nvidia chips&nbsp;&nbsp;KJZZ",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWk0yQzQ4a2FQV0RzZlhGd2c0TkMtMHgwVDE2dzlYX1dSTjc3d3NJNkZxVG1SQjExaGwzQWJJYVVNa000UEFRUmNCcGJLaW5wSDAxampxNXIxZGtqS2lMOFhaZ1VkdzZQUGZNQjdVbkFYYl9tRDdEem1na0EyQkVlc1hQOGh0WUJCTHVPRnVxYUpZNzNPMkVvRW5VNF92WmoyVGp3SVJhYzF3bEVscjFCbzlfSWtwX1dr?oc=5",
-        "pubTime": "2026-11-26 01:51",
-        "source": "news.google.com",
-        "titleZh": "川普預計將造訪台積電的鳳凰城園區，該處生產 Nvidia 晶片 —— KJZZ",
-        "descZh": "川普預計將造訪台積電的鳳凰城園區，該處生產 Nvidia 晶片&nbsp;&nbsp;KJZZ"
-      },
-      {
-        "title": "President Donald Trump expected to attend TSMC Arizona groundbreaking event next week - KTAR News 92.3 FM",
-        "desc": "President Donald Trump expected to attend TSMC Arizona groundbreaking event next week&nbsp;&nbsp;KTAR News 92.3 FM",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1KVmF3Q1BiRkxXY1RGbWFXSlVTYmU5OVFIRm1rVjRHUktfSGppUGJPcDE0QlFSVkwteThzakVZdmgxZERzT0Z1dFhBM2dHaWpNN2QtWFktT3JHdDJYQldybUJORWFxR2F6VXVaMmRCTG5MczU1UzRBRjB3c1I?oc=5",
-        "pubTime": "2026-11-26 01:26",
-        "source": "news.google.com",
-        "titleZh": "唐納德·川普總統預計將於下週出席台積電亞利桑那州動工典禮 - KTAR News 92.3 FM",
-        "descZh": "總統唐納德·川普預計將於下週出席台積電亞利桑那州動工典禮&nbsp;&nbsp;KTAR News 92.3 FM"
-      },
-      {
-        "title": "Trump Tariffs on 14 Economies: Can Section 301 Survive WTO Law? - Diplomacy and Law",
-        "desc": "Trump Tariffs on 14 Economies: Can Section 301 Survive WTO Law?&nbsp;&nbsp;Diplomacy and Law",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfaXQxTjFmN1NxVG1Va3dybzJSYzV3TW9JYXNaSWxJcVRBV0RpNXlYbHlWakQ0WUxCN3g2cG83a1VFeHNvRm9Nak0ycnZVM1FUOVRZaXc0MEtOSlhRUEs0?oc=5",
-        "pubTime": "2026-11-26 01:10",
-        "source": "news.google.com",
-        "titleZh": "川普對14個經濟體徵收關稅：《301條款》能否符合世貿組織法規？——外交與法律",
-        "descZh": "川普對14個經濟體徵收關稅：《301條》能否符合世貿組織法規？&nbsp;&nbsp;外交與法律"
-      },
-      {
-        "title": "Trump set to add new sweeping tariffs, undeterred by midterms defeat - Yahoo Finance",
-        "desc": "Trump set to add new sweeping tariffs, undeterred by midterms defeat&nbsp;&nbsp;Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNndyR0VJNnlJZm5UR2tJRjUzalBvR1E0R245TVNfU0xWT3NxNk1pOU1SZkRJd2ZaTkY4T1RzZ1VLZ0V3SmpQZDZpeGhwcmVVRFFsekl0RE9pUkJ3Q2t5UUpXZkhRWkRlM2hzUVgtaE5GRDlfUWVZODR0cmlJamFQMHNkZXp0RFJQeHlFQ0tiTjlkcWczdjJ4ZVlzQXRxYjVfQ0VMX01sWQ?oc=5",
-        "pubTime": "2026-11-26 01:08",
-        "source": "news.google.com",
-        "titleZh": "川普準備加徵新一輪全面關稅，中期選舉失利未動搖其決心 - 雅虎財經",
-        "descZh": "川普準備加徵新一輪全面性關稅，中期選舉失利未動搖其決心&nbsp;&nbsp;雅虎財經"
-      },
-      {
-        "title": "Trump unveils new tariffs to fight excess factory capacity, undeterred by midterms defeat - Yahoo Finance",
-        "desc": "Trump unveils new tariffs to fight excess factory capacity, undeterred by midterms defeat&nbsp;&nbsp;Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPd2xKRmRzZDNmal8xNUpjUHM3ZWE1b21WaElHaHctbjhEdlJpZ2l1Um1MTFNoc3BYRU8wb241c3ktd2RCYkwtR3FoSTMxd3BDdS1MYUIxU0lvc0ZSaHpCNXg5cDdmTG0yRWVfa0gxLWk0X2ZienREaXRaaFRGbTZUSk1xdjBLcl9WSGIxR3Q2UE43RVJseXhoMmk5cw?oc=5",
-        "pubTime": "2026-11-26 01:07",
-        "source": "news.google.com",
-        "titleZh": "川普宣布實施新關稅以對抗工廠產能過剩，中期選舉失利未動搖其決心 - 雅虎財經",
-        "descZh": "川普宣布實施新關稅以對抗工廠產能過剩，儘管在中期選舉中落敗仍毫不退縮&nbsp;&nbsp;Yahoo Finance"
-      },
-      {
-        "title": "Trump defies midterm backlash to restart his global trade war - AFR",
-        "desc": "Trump defies midterm backlash to restart his global trade war&nbsp;&nbsp;AFR",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSzB5Sl8zb3V6UGJCdWVwajl3UDMzVERpdkVkeXl2SHMwbnAzT0FGbXh4RzZaWGt2QVRwVkYyYllUQkw0cDU4ejBYY0poTWVxUXJxN3djek5fcnN2c3M2bWlwcVZmUGJnNUJ6SzVmUmpDZDZqbXRRR1pLeEtkYkR3cTRRQlFxN0s4ZFQwSEtRYWZVZ2xrelMtUXN1ZXc2bGtVcHhfM2IyRFV6NGtwdTVfT0tEeElLV0Jl?oc=5",
-        "pubTime": "2026-11-26 01:02",
-        "source": "news.google.com",
-        "titleZh": "川普不顧中期選舉引發的反彈，重啟全球貿易戰——《澳洲金融評論報》",
-        "descZh": "川普不顧中期選舉後的反彈，重啟全球貿易戰&nbsp;&nbsp;AFR"
-      },
-      {
-        "title": "Trump to Headline TSMC Phoenix Expansion Kickoff - Wisevoter",
-        "desc": "Trump to Headline TSMC Phoenix Expansion Kickoff&nbsp;&nbsp;Wisevoter",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQY0g5RlY3TGZ1aDh4Z2lBNTFhaXp6Mk8zM0NGWW55cE1TQjZ6b0J0MzlNR3dYWGx4ZUJwOUZldFBMNHdlZkJJeTRfTTVJU0J0bkV0Uks2TTVUTDVIZmxmd0xjSFg0LWlBZlBiT2QtejMwQ29ycnNXY0JLY25mcTg0OUY3eVJjNllzUDlkNkRjSDlQS1BsSklzTDdKM1hEOWc?oc=5",
-        "pubTime": "2026-11-26 01:02",
-        "source": "news.google.com",
-        "titleZh": "川普將擔任台積電鳳凰城擴建計畫啟動儀式的重頭戲 - Wisevoter",
-        "descZh": "川普將擔任台積電鳳凰城擴建計畫啟動儀式的壓軸嘉賓&nbsp;&nbsp;Wisevoter"
-      },
-      {
-        "title": "Trump's accounts traded Nvidia shares 44 times this year, records show",
-        "desc": "A review of the US president's financial disclosures shows Donald Trump's investment portfolios have regularly traded shares in the tech giant.",
-        "url": "https://www.bbc.co.uk/news/articles/cq772vk664yvo?at_medium=RSS&at_campaign=rss",
-        "pubTime": "2026-11-26 00:42",
-        "source": "feeds.bbci.co.uk",
-        "titleZh": "紀錄顯示，川普名下的帳戶今年共交易了 44 次 Nvidia 股票",
-        "descZh": "經審閱美國總統的財務申報資料後發現，唐納德·川普的投資組合中，經常買賣這家科技巨頭的股票。"
-      },
-      {
-        "title": "President Trump to attend event at TSMC Arizona next week - KGUN 9",
-        "desc": "President Trump to attend event at TSMC Arizona next week&nbsp;&nbsp;KGUN 9",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaFBtcVd4Ul92elNaLXBtemRXdUFrUlFYb1VxR0dxWGRhcEtZdUZlTzlKWDdwMlNkMnFHaHJZTTRIbkFMR25GdVRXMUhHalRRSlhuNlZJWEVLWkpiaHdNd1ZXeUE3d2w5d2FjN3F5OWxUZmJhOHVOMnlIM2hta1pENXdPZDItRElpNUlHQ2YxWV9lcGVMUXNzaWNVaw?oc=5",
-        "pubTime": "2026-11-26 00:22",
-        "source": "news.google.com",
-        "titleZh": "川普總統下週將出席台積電亞利桑那州廠區的活動 - KGUN 9",
-        "descZh": "川普總統將於下週出席台積電亞利桑那州廠區的活動&nbsp;&nbsp;KGUN 9"
-      },
-      {
-        "title": "Donald Trump’s Biggest Thanksgiving Pardon of All - Bloomberg",
-        "desc": "Donald Trump’s Biggest Thanksgiving Pardon of All&nbsp;&nbsp;Bloomberg",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNN1g4Q0kyWE1XNXZFT3IyTWxmUzdQM3phNTZZYkRfeldFLThSb0FROXJac1M2Uk1MVUlSdU4ydUlGMXU1RmV3Qm4xVzhQTTBUZFhwcU9SRlI0UnJFcWwxVjA2R200bTVHYkhUZDEzR0l3Y2JBd09Cd1d0aGt6MllBNlhDTDVKZExGNnJ5TWVpbmxBTzlfMWZ5MllLUzRPNkJTUVE?oc=5",
-        "pubTime": "2026-11-26 00:09",
-        "source": "news.google.com",
-        "titleZh": "唐納德·川普有史以來最重大的感恩節特赦 —— 彭博社",
-        "descZh": "唐納德·川普有史以來規模最大的感恩節特赦&nbsp;&nbsp;彭博社"
-      },
-      {
-        "title": "Trump Administration Unveils New Tariffs for China, EU and More, Citing Unfair Practices - The New York Times",
-        "desc": "Trump Administration Unveils New Tariffs for China, EU and More, Citing Unfair Practices&nbsp;&nbsp;The New York Times",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBkN05tSHVLN1V3cFRSaUY1d0l6MGkyY1dhRnN6R08tWW5uSm91eXlXQ1VHXzhnMEZpNHQtR0QzYWI5NHlFcjg4bFBhN0ZyMXZZQU9oQUJlVzNwUERxRFFWQThTOXMzM1laQjQzSXNjeXNlUnNGT3Zv?oc=5",
-        "pubTime": "2026-11-25 23:58",
-        "source": "news.google.com",
-        "titleZh": "川普政府以不公平貿易行為為由，對中國、歐盟等地區公布新關稅措施——《紐約時報》",
-        "descZh": "川普政府以不公平貿易行為為由，對中國、歐盟等地區公布新關稅措施&nbsp;&nbsp;《紐約時報》"
-      },
-      {
-        "title": "Trump prepares new round of tariffs on China, other U.S. trading partners - Axios",
-        "desc": "Trump prepares new round of tariffs on China, other U.S. trading partners&nbsp;&nbsp;Axios",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1zLTBLcVRHTWZCNy11bHI0NEl4S0FiYVoydFZHQVJ6VUxSNUNqR2hLQ0NoQ05ZSEJxX3I1ZjhQZFJ1R2VPcWF2eXlreU1wZWpmMFRiQjJpeTVRUVVfN3h4akhB?oc=5",
-        "pubTime": "2026-11-25 23:39",
-        "source": "news.google.com",
-        "titleZh": "川普準備對中國及其他美國貿易夥伴實施新一輪關稅 —— Axios",
-        "descZh": "川普準備對中國及其他美國貿易夥伴實施新一輪關稅&nbsp;&nbsp;Axios"
-      },
-      {
-        "title": "Fresh 25% Trump tariff threat with a carrot of 17% duty: What it means for India - The Times of India",
-        "desc": "Fresh 25% Trump tariff threat with a carrot of 17% duty: What it means for India&nbsp;&nbsp;The Times of India",
-        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPUkpadnpxZWtsdjVlSEs3Q3o4N1BXNTF3aHNPMlAyT0w5Zm9xTHlRbXhIUlVud1hyVnBtS2tndUM3RkpYMkZ3RnpFTUhid2pYbFQyUGFGUE9TOUVjNnFhbkM3S3lkWG1hSTBqdkRzd2pOOTl3MmI0RkU1OS1UNnVMRHNNS3hWWUNPM3h2NFVuNVMwMVU1X1FEZWgwZDB3elJqT3ZjeThmLVJfdjZlQXZHak1fRjFDMzZnOExPcHdMa2x5SEgwbllLVjBnS0xqZjN6a0FJaUlTaFRReGhmTFJUSDRpLWJ2SXBaOF91VThYamR2TjU0d1E?oc=5",
-        "pubTime": "2026-11-25 23:26",
-        "source": "news.google.com",
-        "titleZh": "川普再度威脅加徵 25% 關稅，同時以 17% 關稅作為誘餌：這對印度意味著什麼——《印度時報》",
-        "descZh": "川普再度威脅加徵 25% 關稅，同時以 17% 關稅作為誘因：這對印度意味著什麼？&nbsp;&nbsp;《印度時報》"
-      },
-      {
-        "title": "Trump announces new trade tariffs: Which countries are affected? - Al Jazeera",
-        "desc": "Trump announces new trade tariffs: Which countries are affected?&nbsp;&nbsp;Al Jazeera",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeEJUV292VEZ6TjdJalc2UkRBWGVDaUVVa1ZyMFZGbE5kakN2VTA2bnNuSUFsNVJSZE9jMTdnVDFEZExLbEhLcy1oTHRkbV9GYzdzV05vREFrNXM5RWRTS1lGdTZzMUhTQzRoQ2FqNW9oakZNT0l0R3RyTjZrMkZkeDlKVjFiaFB2a09wRWp4Q050eXNib1M1U3hLNndVQW12cE9KbFBtYWRyaGJj0gGyAUFVX3lxTE1zaEVXa2ZXOGhyOHJ1Yk1SSENISGhHZVpwekNrMGpkaENvVTNuT1lmN01ESWZSeUVCelJKbGlEV203eWRXLTdjRGU3Ny1vOG85OVBOSklDN1dPRWdpSHRrQ2JmWlNxR2FNYTF4V19mRjhPemsxcnJsZkJqU2haVkRoNzNkdFFRdkI5YzRRcVBVbV9VUzRmVFdPaThCQVNHTXdxaGFkVmJJLWNMOXRqZzN5UXc?oc=5",
-        "pubTime": "2026-11-25 23:00",
-        "source": "news.google.com",
-        "titleZh": "川普宣布新的貿易關稅：哪些國家受到影響？——半島電視台",
-        "descZh": "川普宣布新的貿易關稅：哪些國家受到影響？&nbsp;&nbsp;半島電視台"
-      },
-      {
-        "title": "Trade tensions return as Trump proposes new tariffs - Bangkok Post",
-        "desc": "Trade tensions return as Trump proposes new tariffs&nbsp;&nbsp;Bangkok Post",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVnFRejN2QW9kWVNzNUR5QnYzQ2tROEtTWDVNb19qN3RnS3lXUFgwbENwUjdIUDZjM1Z0TXRjS3RVTnRrU0MwQ3ZpcmdVd1BNMnJtd1o2WDFaQmYzRFhsbk9kbG8wdkJZb1lYWmJpdVA2cFlDUEt3UC1sT0Q3bXpVaF9vSE40QTNKd21tY0J0ODBla2k0SW9HOXlrYjQ0enhnMzZ2WDV5RQ?oc=5",
-        "pubTime": "2026-11-25 22:20",
-        "source": "news.google.com",
-        "titleZh": "川普提議加徵新關稅，貿易緊張局勢再度升溫——《曼谷郵報》",
-        "descZh": "川普提議加徵新關稅　貿易緊張局勢再度升溫&nbsp;&nbsp;《曼谷郵報》"
-      },
-      {
-        "title": "Trump’s tariff list: India faces 17% duty under trade deal, Vietnam 20%; Check country-wise rates - Moneycontrol.com",
-        "desc": "Trump’s tariff list: India faces 17% duty under trade deal, Vietnam 20%; Check country-wise rates&nbsp;&nbsp;Moneycontrol.com",
-        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZHBTLTdYeGZPbXZyQURQUkRSTjFERS13Tkh0VUdCUk5WSHJoaS0zWjE3WWd3WXZHQWhnU01XZ1NQZmZsMjU2d0wwX3daSjZYR0h0MzdEOXVTdkhURUwzbGxYaUNLRmZ4N01HbDJGUUdlZU01emlRMTYtY0ltYWFrRnB6SlhZaHp2Sy1GdjZ1cGNiR18tSW53SlFtSVdVVE05Z1NZZ2NWTzAtYnNUdG1YdHQwRkJlaHFNWWd0YnlkVjRWOXhqWTRMeWlqbmVuTEFCWmtnSF9fcU52aVVRX0RNOURlMllaSVhiVVR3?oc=5",
-        "pubTime": "2026-11-25 22:03",
-        "source": "news.google.com",
-        "titleZh": "川普的關稅清單：根據貿易協議，印度將面臨 17% 的關稅，越南則為 20%；查看各國稅率 - Moneycontrol.com",
-        "descZh": "川普的關稅清單：根據貿易協議，印度將面臨 17% 的關稅，越南則為 20%；查看各國關稅率&nbsp;&nbsp;Moneycontrol.com"
-      },
-      {
-        "title": "What's driving up the cost of your Thanksgiving turkey?",
-        "desc": "BBC Verify has looked into how prices compare with previous years as Democrats blame President Trump for recent rises.",
-        "url": "https://www.bbc.co.uk/news/videos/cw99e4x4x84no?at_medium=RSS&at_campaign=rss",
-        "pubTime": "2026-11-25 21:59",
-        "source": "feeds.bbci.co.uk",
-        "titleZh": "是什麼因素導致您的感恩節火雞價格上漲？",
-        "descZh": "鑑於民主黨人將近期物價上漲歸咎於川普總統，BBC Verify 針對當前物價與往年相比的情況進行了調查。"
-      },
-      {
-        "title": "Trump targets China, EU in new round of tariffs - CNN",
-        "desc": "Trump targets China, EU in new round of tariffs&nbsp;&nbsp;CNN",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5maU9qZ1VMR3l0TDI5UlgyQzBBLUF5a2UwYUUyQjFtZDY4QXdyTXg0cjNSajdVSThyS2xuSEIzMkZ4WEdRaHNTcjFnMjFYNXlmWEtvYjFYdWRjcWlUZUN2bXIweHlyaU0?oc=5",
-        "pubTime": "2026-11-25 21:14",
-        "source": "news.google.com",
-        "titleZh": "川普針對中國與歐盟實施新一輪關稅 - CNN",
-        "descZh": "川普針對中國與歐盟實施新一輪關稅&nbsp;&nbsp;CNN"
-      },
-      {
-        "title": "U.S. proposes new tariffs on 14 trading partners, including China and the EU - CNBC",
-        "desc": "U.S. proposes new tariffs on 14 trading partners, including China and the EU&nbsp;&nbsp;CNBC",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9MeWZxZF9LSEQtWThHY3lxNm81dzVSbFZqaU9XVGdaX0hycUlWc2NKWm9zamxtVF9zd2ZwTlJNenYwWXRSUTVuQjJwQ0pOMEVYMW40MTF4MkdVNEU4TkVKSzhIaW1RS0h1TXhLVkJHWVdHUk3SAXhBVV95cUxOZnBfeEVLaTREWmhNMEZESE9FS2pjYkpiNGk4ZFl1QURIV3Z5UXR5SVBLNHZtMzBrR3hsZTFOTGkzWGdvTUdpR3N4VXY0X05VREZ1cEtiY0hGN0NSTDNIMmg4bVVKa1pwNThKenIyOFdQbjhpdkRFUGI?oc=5",
-        "pubTime": "2026-11-25 21:11",
-        "source": "news.google.com",
-        "titleZh": "美國提議對包括中國和歐盟在內的14個貿易夥伴加徵新關稅——CNBC",
-        "descZh": "美國提議對包括中國和歐盟在內的14個貿易夥伴加徵新關稅&nbsp;&nbsp;CNBC"
-      },
-      {
-        "title": "Trump to Preside Over Taiwan Semiconductor Plant Expansion Ceremony in Arizona - marketscreener.com",
-        "desc": "Trump to Preside Over Taiwan Semiconductor Plant Expansion Ceremony in Arizona&nbsp;&nbsp;marketscreener.com",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOeUsxYTIzbGROMDhmSGlZaHR5LXh3NnlGdkk4Tm9MNDJvQlNhZUdaMWV6MzhqOFFXanoxZ0U5QjdTOW4zNUkyX3ROVmwxZ1lxRHdkVTVENDh6aGV0ZjdlRm5zVDhBaTAySUh5UnNQYk5iTHUtZXJkT1NfTlVtTlN5T1NKWVdibkR3MlBzODFwNkJBc2R6NFZ4WUxqWHJoeTNPaEZOZldvQ1psV28tc1k4cjBkSnBKZHBtWHpwY0Z2a05sWDdYeVVmbWU5WQ?oc=5",
-        "pubTime": "2026-11-25 21:05",
-        "source": "news.google.com",
-        "titleZh": "川普將主持亞利桑那州台積電廠區擴建儀式 - marketscreener.com",
-        "descZh": "川普將主持亞利桑那州台積電廠區擴建儀式&nbsp;&nbsp;marketscreener.com"
-      },
-      {
-        "title": "Did Trump, Xi and Putin make a deal over Iran? Tehran is divided - Iran International",
-        "desc": "Did Trump, Xi and Putin make a deal over Iran? Tehran is divided&nbsp;&nbsp;Iran International",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE15MGVIZ0k3VGpQTnVob3Q2eTBPRktZRzBYdUZDUEFFdEpaazc0NW0zMkZMUkU3QVUyYzlfWEQ1am02MjVwQWFmdXJoUlJ3SlF5bkE?oc=5",
-        "pubTime": "2026-11-25 19:42",
-        "source": "news.google.com",
-        "titleZh": "川普、習近平和普丁就伊朗問題達成協議了嗎？德黑蘭內部意見分歧——伊朗國際",
-        "descZh": "川普、習近平和普丁就伊朗問題達成協議了嗎？德黑蘭輿論分歧&nbsp;&nbsp;伊朗國際"
-      },
-      {
-        "title": "Trump to Lead TSMC Groundbreaking in Arizona After Nvidia Gambit - Bloomberg",
-        "desc": "Trump to Lead TSMC Groundbreaking in Arizona After Nvidia Gambit&nbsp;&nbsp;Bloomberg",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbDNXQmZYQ3VSX1plNFl4Y1pPbVR5elFiNUprUGx6aDRTdkxSS3V3d1NETjM0eEtVZFRaeDU4TnNyME1lY0ViYTk2MmVUWWxvOTg5elk4ajRtTDljczR5TGlNT1otaXVWYzJtR3hWaXhBVFRFVnJCRGVJQXRHN0xpVVVGMzF5eGVUYVZjTl9zb0V1RnA5UEZyaEJlUVZzMWRNaWotTHN6Z2ZGa2xEaVh0YmV0N1phQQ?oc=5",
-        "pubTime": "2026-11-25 19:00",
-        "source": "news.google.com",
-        "titleZh": "在英偉達策略佈局後，川普將主持台積電亞利桑那州廠區動工典禮——彭博社",
-        "descZh": "在英偉達策略佈局後　川普將主持台積電亞利桑那州廠區動土儀式&nbsp;&nbsp;彭博社"
-      },
-      {
-        "title": "‘Rejection Will Have Consequences’: Inside Team Trump’s Takeover of a Chips Giant - WIRED",
-        "desc": "‘Rejection Will Have Consequences’: Inside Team Trump’s Takeover of a Chips Giant&nbsp;&nbsp;WIRED",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5zOXV1dVBzQnQ0ZlZ1UHdFOEI5Tk1KTWVYVWFfbGVMMnFJb01NakNOYVQ3ODFjOEY4bDNoT05LSVpWRlhfUnJTeFphQ091SWI1TWxvWlltS3c0Vm1MMWFOSDdtOHNPTTMtM0doY3pkd2MtSm95UFozQVZsNA?oc=5",
-        "pubTime": "2026-11-25 18:00",
-        "source": "news.google.com",
-        "titleZh": "「拒絕將招致後果」：深入探秘川普團隊如何接管晶片巨頭 - 《連線》",
-        "descZh": "「拒絕將招致後果」：深入探討川普團隊如何接管一家晶片巨頭&nbsp;&nbsp;《連線》"
-      },
-      {
-        "title": "Will Trump Impose New Tariffs on 16 Trading Partners to Replace Court-Blocked Duties? - Modern Diplomacy",
-        "desc": "Will Trump Impose New Tariffs on 16 Trading Partners to Replace Court-Blocked Duties?&nbsp;&nbsp;Modern Diplomacy",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObzRaYl9Rbm1teTZscFQwVHVxWm9MdVk2b1k4LWt6QzZNcWVoZ2RtbXlLVV9ZNm02cThEeGVYSHI2YzluLUFrVXdnRVltN1VtZTJSeWFMWVo1QUVXV2JUMUpJemdZbnM1UGgzTjV1UC1KRGJCRmhBUERhZGxwZDZMV094bnNNN0xCVVRQTzUxR2NZSkhFQzU0WE9JY1FMMHp0cFVyanFNVi1RSDUydF9acTJZdTRzSHdsS3RnS0FvNlM?oc=5",
-        "pubTime": "2026-11-25 16:14",
-        "source": "news.google.com",
-        "titleZh": "川普會對 16 個貿易夥伴國徵收新關稅，以取代遭法院阻止的關稅嗎？——《現代外交》",
-        "descZh": "川普會對 16 個貿易夥伴國徵收新關稅，以取代遭法院阻止的關稅嗎？&nbsp;&nbsp;《現代外交》"
-      },
-      {
-        "title": "Tariffs are Trump's 'primary tool' in his America First trade policy: Expert - CNBC",
-        "desc": "Tariffs are Trump's 'primary tool' in his America First trade policy: Expert&nbsp;&nbsp;CNBC",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9KSmhnQjA5d3RuX1p5TkxEbXhyby1ITkt5ZFlJa1BaUWV3VnlXQlNWMzlpenZ0MXJRRVB0SENYX050X1dtbi14d3lvN3M2c09TUzZ3aU9QdVVtQmdGeGJiNmxkYzQ?oc=5",
-        "pubTime": "2026-11-25 14:33",
-        "source": "news.google.com",
-        "titleZh": "專家指出：關稅是川普「美國優先」貿易政策中的「主要工具」——CNBC",
-        "descZh": "專家指出，關稅是川普「美國優先」貿易政策中的「主要工具」&nbsp;&nbsp;CNBC"
-      },
-      {
-        "title": "Trump Tariff Shock Hits Taiwan Stocks: Intraday Plunge Tops 3,400 Points, TSMC Briefly Sheds NT$210 - BigGo Finance",
-        "desc": "Trump Tariff Shock Hits Taiwan Stocks: Intraday Plunge Tops 3,400 Points, TSMC Briefly Sheds NT$210&nbsp;&nbsp;BigGo Finance",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBCcElfTlRJNV85LTBPSmxxa0d6NjVLc2lQemFDTDZKYzFqajFhYnVXeEpkNjFOR1gya2F5eUdPU3RQZExVXzI4NjJkM2t3YVUxVllqSDhRWlZzbnFUZm4tc0VaWTVTMHJKczhWRHJ0X2dYNjdKTUE?oc=5",
-        "pubTime": "2026-11-25 09:35",
-        "source": "news.google.com",
-        "titleZh": "川普關稅衝擊重創台灣股市：盤中暴跌逾3,400點，台積電一度重挫210新台幣 - BigGo Finance",
-        "descZh": "川普關稅衝擊重創台灣股市：盤中暴跌逾3,400點，台積電股價一度下跌210新台幣&nbsp;&nbsp;BigGo Finance"
-      },
-      {
-        "title": "Trump's rescue of Nvidia's Huang brings political risks",
-        "desc": "The US president's intercession to reinstate CEO Jensen Huang has inextricably linked their fates.",
-        "url": "https://www.bbc.co.uk/news/articles/ckj05m2zdyryo?at_medium=RSS&at_campaign=rss",
-        "pubTime": "2026-11-25 09:03",
-        "source": "feeds.bbci.co.uk",
-        "titleZh": "川普出手相助英偉達執行長黃仁勳，帶來政治風險",
-        "descZh": "美國總統為讓執行長黃仁勳復職而進行的斡旋，已使兩人的命運緊密相繫。"
       }
     ]
   }
