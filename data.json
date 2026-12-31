@@ -57288,22 +57288,32 @@
       }
     ],
     "global": {
-      "nasdaq": 24944.23,
-      "nasdaq_chg": 0.8,
-      "sox": 9603.81,
-      "sox_chg": -0.61,
+      "qqq": 669.63,
+      "qqq_chg": 0.07,
+      "us10y": 5.06,
+      "us10y_chg": 0.56,
+      "sox": 9491.35,
+      "sox_chg": -1.77,
+      "usdtwd": 33.11,
+      "usdtwd_chg": 0.39,
       "jpytwd": 0.2,
-      "jpytwd_chg": -1.37,
-      "usdtwd": 33.06,
-      "usdtwd_chg": 0.03,
-      "gold": 3560.2,
-      "gold_chg": -1.61,
-      "vix": 15.46,
-      "vix_chg": 4.32,
-      "sp500": 7390.24,
-      "sp500_chg": 0.99,
-      "us10y": 5.07,
-      "us10y_chg": 0.8
+      "jpytwd_chg": -1.08,
+      "nasdaq": 24729.82,
+      "nasdaq_chg": -0.07,
+      "gold": 3521.6,
+      "gold_chg": -2.68,
+      "smh": 437.14,
+      "smh_chg": -1.51,
+      "oil": 77.74,
+      "oil_chg": -4.37,
+      "sp500": 7331.44,
+      "sp500_chg": 0.18,
+      "vix": 16.82,
+      "vix_chg": 13.5,
+      "tsm_adr": 341.38,
+      "tsm_adr_chg": -1.65,
+      "xle": 62.67,
+      "xle_chg": 1.99
     },
     "futures": {
       "自營": -3416,
@@ -57340,6 +57350,7 @@
     "tsmc_hold": {
       "張數": 17474015,
       "比率": 67.38
-    }
+    },
+    "us_close_date": "12/31"
   }
 ]
